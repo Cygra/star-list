@@ -92,7 +92,7 @@ div.ellipsis {
         <h2>Repos Starred(By Topic)</h2>
         <div>
           <span class="progress">
-          <span style="background-color: #73d13d; width: 18.64%;" class="progress-item"></span><span style="background-color: #ffc53d; width: 13.73%;" class="progress-item"></span><span style="background-color: #ffec3d; width: 9.26%;" class="progress-item"></span><span style="background-color: #bae637; width: 6.36%;" class="progress-item"></span><span style="background-color: #ff4d4f; width: 6.14%;" class="progress-item"></span><span style="background-color: #ff7a45; width: 4.02%;" class="progress-item"></span><span style="background-color: #9254de; width: 4.02%;" class="progress-item"></span><span style="background-color: #ffa940; width: 3.79%;" class="progress-item"></span><span style="background-color: #36cfc9; width: 3.79%;" class="progress-item"></span><span style="background-color: #40a9ff; width: 3.79%;" class="progress-item"></span><span style="background-color: #f759ab; width: 3.13%;" class="progress-item"></span><span style="background-color: #597ef7; width: 3.13%;" class="progress-item"></span><span style="background-color: #73d13d; width: 2.79%;" class="progress-item"></span><span style="background-color: #ffc53d; width: 2.79%;" class="progress-item"></span><span style="background-color: #ffec3d; width: 2.68%;" class="progress-item"></span><span style="background-color: #bae637; width: 2.68%;" class="progress-item"></span><span style="background-color: #ff4d4f; width: 2.57%;" class="progress-item"></span><span style="background-color: #ff7a45; width: 2.34%;" class="progress-item"></span><span style="background-color: #9254de; width: 2.23%;" class="progress-item"></span><span style="background-color: #ffa940; width: 2.12%;" class="progress-item"></span>
+          <span style="background-color: #73d13d; width: 18.56%;" class="progress-item"></span><span style="background-color: #ffc53d; width: 13.70%;" class="progress-item"></span><span style="background-color: #ffec3d; width: 9.39%;" class="progress-item"></span><span style="background-color: #bae637; width: 6.41%;" class="progress-item"></span><span style="background-color: #ff4d4f; width: 6.08%;" class="progress-item"></span><span style="background-color: #ff7a45; width: 4.09%;" class="progress-item"></span><span style="background-color: #9254de; width: 3.98%;" class="progress-item"></span><span style="background-color: #ffa940; width: 3.87%;" class="progress-item"></span><span style="background-color: #36cfc9; width: 3.76%;" class="progress-item"></span><span style="background-color: #40a9ff; width: 3.76%;" class="progress-item"></span><span style="background-color: #f759ab; width: 3.09%;" class="progress-item"></span><span style="background-color: #597ef7; width: 3.09%;" class="progress-item"></span><span style="background-color: #73d13d; width: 2.87%;" class="progress-item"></span><span style="background-color: #ffc53d; width: 2.76%;" class="progress-item"></span><span style="background-color: #ffec3d; width: 2.76%;" class="progress-item"></span><span style="background-color: #bae637; width: 2.65%;" class="progress-item"></span><span style="background-color: #ff4d4f; width: 2.54%;" class="progress-item"></span><span style="background-color: #ff7a45; width: 2.32%;" class="progress-item"></span><span style="background-color: #9254de; width: 2.21%;" class="progress-item"></span><span style="background-color: #ffa940; width: 2.10%;" class="progress-item"></span>
           </span>
         </div>
         <ul>
@@ -102,28 +102,28 @@ div.ellipsis {
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
   <span class="topic">javascript</span>
-  <span class="count">167</span>
+  <span class="count">168</span>
 </li>
 <li>
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #ffc53d;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
   <span class="topic">react</span>
-  <span class="count">123</span>
+  <span class="count">124</span>
 </li>
 <li>
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #ffec3d;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
   <span class="topic">typescript</span>
-  <span class="count">83</span>
+  <span class="count">85</span>
 </li>
 <li>
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #bae637;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
   <span class="topic">nodejs</span>
-  <span class="count">57</span>
+  <span class="count">58</span>
 </li>
 <li>
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #ff4d4f;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -137,7 +137,7 @@ div.ellipsis {
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
   <span class="topic">ai</span>
-  <span class="count">36</span>
+  <span class="count">37</span>
 </li>
 <li>
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #9254de;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -150,14 +150,14 @@ div.ellipsis {
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #ffa940;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
-  <span class="topic">macos</span>
-  <span class="count">34</span>
+  <span class="topic">vue</span>
+  <span class="count">35</span>
 </li>
 <li>
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #36cfc9;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
-  <span class="topic">vue</span>
+  <span class="topic">macos</span>
   <span class="count">34</span>
 </li>
 <li>
@@ -186,21 +186,21 @@ div.ellipsis {
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
   <span class="topic">llm</span>
-  <span class="count">25</span>
+  <span class="count">26</span>
 </li>
 <li>
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #ffc53d;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
-  <span class="topic">rust</span>
+  <span class="topic">claude-code</span>
   <span class="count">25</span>
 </li>
 <li>
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #ffec3d;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
-  <span class="topic">claude-code</span>
-  <span class="count">24</span>
+  <span class="topic">rust</span>
+  <span class="count">25</span>
 </li>
 <li>
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #bae637;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -234,7 +234,7 @@ div.ellipsis {
   <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill: #ffa940;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
     <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
   </svg>
-  <span class="topic">html</span>
+  <span class="topic">ai-agents</span>
   <span class="count">19</span>
 </li>
         </ul>
