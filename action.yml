@@ -2,7 +2,7 @@ name: "Star List"
 description: "Render all my starred repos in README.md"
 inputs:
   pat:
-    description: "Github Person Access Token"
+    description: "GitHub token used to read starred repositories and update the target files"
     required: true
     default: ""
   user:
@@ -22,5 +22,5 @@ inputs:
     required: true
     default: ""
 runs:
-  using: "node16"
+  using: "node24"
   main: "dist/index.js"

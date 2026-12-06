@@ -2,17 +2,41 @@ on:
   schedule:
     - cron: 0 0 */7 * *
   workflow_dispatch:
+  pull_request:
   push:
     paths-ignore:
       - 'README.md'
+      - 'topTopics.svg'
+
+permissions:
+  contents: read
 
 jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - name: Check the committed action bundle
+        run: |
+          git diff --exit-code -- dist
+          test -z "$(git ls-files --others --exclude-standard -- dist)"
+
   star_list_job:
+    needs: validate
+    if: github.event_name != 'pull_request'
+    concurrency:
+      group: star-list-update
     runs-on: ubuntu-latest
     name: A job to get starred repos and update README
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
       - name: Run index.js
         uses: ./
         id: star-list
