@@ -14,17 +14,17 @@
 ## Repo with the most stars:
 
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome)
-  - ⭐: 548,136
+  - ⭐: 548,137
   - 📖: 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
   - 💡: `awesome` `awesome-list` `lists` `resources` `unicorns`
 
 - [morluto/rea](https://github.com/morluto/rea)
-  - ⭐: 490,618
+  - ⭐: 490,620
   - 📖: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
   - 💡: `agent-skills` `ai` `android` `claude-code` `cli` `cpp` `dsh-plugin` `html` `java` `javascript` `linux` `mcp` `nodejs` `python` `rea` `react` `rust` `security` `touhou` `typescript`
 
 - [openclaw/openclaw](https://github.com/openclaw/openclaw)
-  - ⭐: 395,709
+  - ⭐: 395,708
   - 📖: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
   - 💡: `ai` `assistant` `crustacean` `molty` `openclaw` `own-your-data` `personal`
 
@@ -36,7 +36,7 @@
 ## The whole list: 
 
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
-  - ⭐: 134,983
+  - ⭐: 134,989
   - 📖: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
   - 💡: `awesome-list` `design-md` `design-system` `design-tokens` `figma` `landing-page` `vibe-coding` `vibe-design` `vibecoding`
 
@@ -51,7 +51,7 @@
   - 💡: `acceleration` `bounds` `bounds-hierarchy` `bvh` `distance` `geometry` `graphics` `intersection` `mesh` `pathtracing` `performance` `point-cloud` `pointcloud` `raycast` `raytracing` `three-js` `three-mesh-bvh` `threejs` `tree` `webvr`
 
 - [yetone/magpie](https://github.com/yetone/magpie)
-  - ⭐: 46,019
+  - ⭐: 46,020
   - 📖: Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
   - 💡: `ai-agents` `chatgpt` `claude` `claude-code` `codex` `deepseek` `gemini-cli` `github-copilot` `glm` `kimi` `linux` `llm` `llm-gateway` `macos` `windows`
 
@@ -65,7 +65,7 @@
   - 💡: `clojure` `clojurescript` `design` `prototyping` `ui` `ux-design` `ux-experience`
 
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
-  - ⭐: 126,033
+  - ⭐: 126,035
   - 📖: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
   - 💡: `agent-skills` `ai-agents` `anti-slop` `claude-code` `codex` `cursor` `design-system` `frontend` `landing-page` `ui-design` `web-design`
 
@@ -104,7 +104,7 @@
   - 📖: I wanted expression like lenticular cards. so I tried to make app and express
 
 - [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit)
-  - ⭐: 39,145
+  - ⭐: 39,146
   - 📖: The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol
   - 💡: `agent` `agent-native` `agentic-ai` `agents` `ai` `ai-agent` `ai-assistant` `assistant` `assistant-chat-bots` `copilot` `copilot-chat` `generative-ui` `js` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript`
 
@@ -118,11 +118,11 @@
   - 📖: Anthropic's Interactive Prompt Engineering Tutorial
 
 - [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay)
-  - ⭐: 14,499
+  - ⭐: 14,501
   - 📖: Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.
 
 - [morluto/rea](https://github.com/morluto/rea)
-  - ⭐: 490,618
+  - ⭐: 490,620
   - 📖: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
   - 💡: `agent-skills` `ai` `android` `claude-code` `cli` `cpp` `dsh-plugin` `html` `java` `javascript` `linux` `mcp` `nodejs` `python` `rea` `react` `rust` `security` `touhou` `typescript`
 
@@ -155,7 +155,7 @@
   - 📖: 
 
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
-  - ⭐: 79,607
+  - ⭐: 79,608
   - 📖: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
   - 💡: `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg`
 
@@ -165,7 +165,7 @@
   - 💡: `gguf` `llm` `localai` `mlx` `skill` `unsloth`
 
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
-  - ⭐: 64,702
+  - ⭐: 64,703
   - 📖: A skill to stop your coding agent from burying the answer. ADHD-friendly output.
   - 💡: `adhd` `claude-` `claude-code-plugin` `claude-skills` `developer-tools` `productivity`
 
@@ -175,7 +175,7 @@
   - 💡: `ai-arena` `ai-vs-ai` `command-and-conquer` `game-ai` `mental-omega` `multiplayer-game` `ra2` `real-time-strategy` `red-alert` `red-alert-2` `rts` `strategy-game` `yuris-revenge`
 
 - [MoonTechLab/LunaTV](https://github.com/MoonTechLab/LunaTV)
-  - ⭐: 11,059
+  - ⭐: 11,060
   - 📖: 本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源
 
 - [OpenMOSS/MOSS-VL](https://github.com/OpenMOSS/MOSS-VL)
@@ -184,7 +184,7 @@
   - 💡: `llms` `long-video-understanding` `multimodal` `multimodal-ai` `real-time-ai` `streaming-video` `video-question-answering` `video-understanding` `video-understanding-vlm` `vision` `vision-language` `vision-language-model` `vision-language-models` `vision-llm` `vlm`
 
 - [tt-a1i/archify](https://github.com/tt-a1i/archify)
-  - ⭐: 103,831
+  - ⭐: 103,837
   - 📖: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
   - 💡: `agent-skills` `ai-agents` `architecture-diagram` `claude-code` `claude-skills` `code-analysis` `codex` `coding-agents` `deepseek-harness` `developer-tools` `diagrams` `diagrams-as-code` `dsh-plugin` `flowchart` `llm` `mermaid` `opencode` `software-architecture` `system-design` `visualization`
 
@@ -194,12 +194,12 @@
   - 💡: `boards` `bug-tracker` `django` `docker` `gantt` `issue-tracker` `jira` `jira-alternative` `kanban` `linear` `postgresql` `product-management` `project-management` `project-planning` `python` `react` `redis` `typescipt` `vite` `work-management`
 
 - [immich-app/immich](https://github.com/immich-app/immich)
-  - ⭐: 120,928
+  - ⭐: 120,930
   - 📖: High performance self-hosted photo and video management solution.
   - 💡: `backup-tool` `flutter` `google-photos` `google-photos-alternative` `javascript` `mobile-app` `nestjs` `nodejs` `photo-gallery` `photos` `photos-management` `self-hosted` `svelte` `sveltekit` `typescript` `videos`
 
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
-  - ⭐: 291,317
+  - ⭐: 291,320
   - 📖: DeepSeek Harness: Everything is a Plugin.
   - 💡: `ai-agents` `cordis` `dsh` `dsh-plugin`
 
@@ -217,7 +217,7 @@
   - 📖: AI-friendly PPT builder skill: 17 hand-polished Chinese PPTX templates + non-destructive text-only editing tools (python-pptx based). Pick a template, write edits.json, build a real .pptx with the layout intact. Personal/research use only.
 
 - [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
-  - ⭐: 79,615
+  - ⭐: 79,617
   - 📖: Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
 
 - [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope)
@@ -231,12 +231,12 @@
   - 💡: `agent` `agent-harness` `agentscope` `ai-agent` `ai-agents` `chatbot` `harness-engineering` `llm-tools` `llms` `loop-engineering` `mcp` `personal-ai-assistant` `self-hosted` `skills` `super-agent` `webui`
 
 - [nexu-io/open-design](https://github.com/nexu-io/open-design)
-  - ⭐: 111,190
+  - ⭐: 111,191
   - 📖: The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
   - 💡: `agent-skills` `ai-design` `byok` `claude-code-for-design` `claude-design` `codex-design` `cursor-design` `deepseek` `deepseek-harness` `design-systems` `desktop-app` `desktop-apps` `dsh` `dsh-plugin` `figma-alternative` `hermes-agent` `local-first` `prototyping` `ui-generator` `vibe-coding`
 
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
-  - ⭐: 76,193
+  - ⭐: 76,194
   - 📖: LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
   - 💡: `a-stock` `ai-agent` `aigc` `llm` `quant` `quantitative-finance` `quantitative-trading`
 
@@ -246,11 +246,11 @@
   - 💡: `agentic-coding` `ai-agents` `automation` `claude` `claude-code` `multi-agent-systems` `oh-my-opencode` `opencode` `parallel-execution` `vibe-coding`
 
 - [mattpocock/skills](https://github.com/mattpocock/skills)
-  - ⭐: 340,600
+  - ⭐: 340,603
   - 📖: Skills for Real Engineers. Straight from my .agents directory.
 
 - [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
-  - ⭐: 77,393
+  - ⭐: 77,397
   - 📖: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 
 - [zilliztech/claude-context](https://github.com/zilliztech/claude-context)
@@ -353,7 +353,7 @@
   - 📖: AutoCLI is a  Blazing fast, memory-safe command-line tool — Fetch information from any website with a single command. Covers Twitter/X, Reddit, YouTube, HackerNews, Bilibili, Zhihu, Xiaohongshu, and 55+ sites, with support for controlling Electron desktop apps, integrating local CLI tools (gh, docker, kubectl), now powered by AutoCLI.ai .
 
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
-  - ⭐: 31,787
+  - ⭐: 31,788
   - 📖: Make Any Website into CLI & Use your logged-in browser by AI agent. 
   - 💡: `ai-agent` `ai-agents` `ai-tools` `browser-automation` `browser-use` `cli` `playwright`
 
@@ -436,12 +436,12 @@
   - 📖: The Generative UI framework
 
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
-  - ⭐: 159,364
+  - ⭐: 159,366
   - 📖: A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
   - 💡: `ai-tools` `claude-code` `codex` `deepseek-harness` `desktop-app` `grok` `grokbuild` `hermes` `kimi-code` `mcp` `open-source` `opencode` `pi` `provider-management` `rust` `skills` `skills-management` `tauri` `wsl-support`
 
 - [garrytan/gstack](https://github.com/garrytan/gstack)
-  - ⭐: 142,623
+  - ⭐: 142,624
   - 📖: Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
   - 💡: `agent-skills` `ai-agents` `claude-code` `code-review` `codex`
 
@@ -455,7 +455,7 @@
   - 📖: 
 
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
-  - ⭐: 55,671
+  - ⭐: 55,672
   - 📖: Browser automation CLI for AI agents
 
 - [farouqaldori/vibe-notch](https://github.com/farouqaldori/vibe-notch)
@@ -463,12 +463,12 @@
   - 📖: Claude Code notifications without the context switch. A minimal, always-present session manager for macOS.
 
 - [blader/humanizer](https://github.com/blader/humanizer)
-  - ⭐: 77,407
+  - ⭐: 77,408
   - 📖: Agent skill that removes signs of AI-generated writing from text
   - 💡: `agent-skills` `ai-humanizer` `ai-writing` `chatgpt` `claude` `claude-code` `codex` `cursor` `humanize-ai-text` `humanizer` `llm` `prompt-engineering` `writing-tools`
 
 - [anthropics/skills](https://github.com/anthropics/skills)
-  - ⭐: 204,820
+  - ⭐: 204,823
   - 📖: Public repository for Agent Skills
   - 💡: `agent-skills`
 
@@ -521,7 +521,7 @@
   - 💡: `macos` `macos-app` `menu-bar` `menubar` `menubar-app` `status-bar` `statusbar` `swift` `swiftui` `utility`
 
 - [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
-  - ⭐: 173,275
+  - ⭐: 173,278
   - 📖: A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 
 - [alibaba/page-agent](https://github.com/alibaba/page-agent)
@@ -530,7 +530,7 @@
   - 💡: `agent` `ai` `ai-agents` `browser-automation` `javascript` `mcp` `typescript` `web`
 
 - [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
-  - ⭐: 81,072
+  - ⭐: 81,073
   - 📖: A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
   - 💡: `agent-skills` `ai-agents` `antigravity` `automation` `claude` `claude-code` `codex` `composio` `cursor` `developer-tools` `gemini-cli` `mcp` `openai-codex` `rube` `saas` `skill` `workflow-automation`
 
@@ -550,7 +550,7 @@
   - 💡: `opensource` `trending-repositories`
 
 - [ruvnet/RuView](https://github.com/ruvnet/RuView)
-  - ⭐: 106,236
+  - ⭐: 106,238
   - 📖: π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
   - 💡: `claude` `claude-code` `esp32` `firmware` `home-assistant` `home-automation` `iot` `mcp` `monitoring` `networking` `pose-estimation` `react` `rf` `self-learning` `spatial-intelligence` `typescript` `webassembly` `wifi` `wifi-security`
 
@@ -612,7 +612,7 @@
   - 💡: `zlib` `zlib-port`
 
 - [openclaw/openclaw](https://github.com/openclaw/openclaw)
-  - ⭐: 395,709
+  - ⭐: 395,708
   - 📖: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
   - 💡: `ai` `assistant` `crustacean` `molty` `openclaw` `own-your-data` `personal`
 
@@ -627,7 +627,7 @@
   - 💡: `agentic-workflow` `ai-agent` `ai-runtime` `ai-sandbox` `dev-tools` `sandbox`
 
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
-  - ⭐: 121,890
+  - ⭐: 121,891
   - 📖: Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
   - 💡: `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `chromadb` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `embeddings` `long-term-memory` `mem0` `memory-engine` `openmemory` `rag` `sqlite` `supermemory`
 
@@ -646,11 +646,11 @@
   - 📖: JavaScript Performance Monitor
 
 - [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)
-  - ⭐: 24,412
+  - ⭐: 24,413
   - 📖: Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。
 
 - [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
-  - ⭐: 35,498
+  - ⭐: 35,499
   - 📖: Vercel's official collection of agent skills
 
 - [pandas-dev/pandas](https://github.com/pandas-dev/pandas)
@@ -723,7 +723,7 @@
   - 📖: n8n-飞书模块
 
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
-  - ⭐: 217,291
+  - ⭐: 217,295
   - 📖: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
   - 💡: `ai` `ai-agents` `ai-crawler` `ai-scraping` `ai-search` `crawler` `data-extraction` `html-to-markdown` `llm` `markdown` `scraper` `scraping` `web-crawler` `web-data` `web-data-extraction` `web-scraper` `web-scraping` `web-search` `webscraping`
 
@@ -883,7 +883,7 @@
   - 💡: `apple` `brew` `cakebrew-alternative` `go` `gui` `homebrew` `homebrew-cask` `homebrew-formula` `homebrew-gui` `macos` `macos-app` `package-manager` `react` `tailwindcss` `typescript` `wails`
 
 - [typeorm/typeorm](https://github.com/typeorm/typeorm)
-  - ⭐: 36,685
+  - ⭐: 36,686
   - 📖: TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.
   - 💡: `active-record` `cockroachdb` `data-mapper` `database` `hacktoberfest` `javascript` `mariadb` `mysql` `orm` `postgresql` `sqlite` `sqlserver` `typeorm` `typescript`
 
@@ -1049,7 +1049,7 @@
   - 📖: Look for the longest chain of Japanese song titles of the format "●の○"
 
 - [nvm-sh/nvm](https://github.com/nvm-sh/nvm)
-  - ⭐: 96,389
+  - ⭐: 96,390
   - 📖: Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.
   - 💡: `bash` `install` `lts` `node` `node-js` `nodejs` `nvm` `nvmrc` `posix` `posix-compliant` `shell` `version-manager` `zsh`
 
@@ -1124,7 +1124,7 @@
   - 💡: `ai` `llm` `mmd` `pose`
 
 - [Eugeny/tabby](https://github.com/Eugeny/tabby)
-  - ⭐: 75,726
+  - ⭐: 75,725
   - 📖: A terminal for a more modern age
   - 💡: `serial` `ssh-client` `telnet-client` `terminal` `terminal-emulators`
 
@@ -1165,7 +1165,7 @@
   - 📖: all of the workflows of n8n i could find (also from the site itself)
 
 - [n8n-io/n8n](https://github.com/n8n-io/n8n)
-  - ⭐: 213,217
+  - ⭐: 213,218
   - 📖: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
   - 💡: `ai` `apis` `automation` `cli` `data-flow` `development` `integration-framework` `integrations` `ipaas` `low-code` `low-code-platform` `mcp` `mcp-client` `mcp-server` `n8n` `no-code` `self-hosted` `typescript` `workflow` `workflow-automation`
 
@@ -1334,7 +1334,7 @@
   - 📖: PDF Reader in JavaScript
 
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
-  - ⭐: 121,373
+  - ⭐: 121,375
   - 📖: Hunt down social media accounts by username across social networks
   - 💡: `cli` `cti` `cybersecurity` `forensics` `hacktoberfest` `information-gathering` `infosec` `linux` `osint` `pentesting` `python` `python3` `reconnaissance` `redteam` `sherlock` `tools`
 
@@ -1732,7 +1732,7 @@
   - 💡: `drag` `drag-and-drop` `draggable` `droppable` `react` `sortable`
 
 - [heroui-inc/heroui](https://github.com/heroui-inc/heroui)
-  - ⭐: 31,362
+  - ⭐: 31,361
   - 📖: 🚀 Beautiful, fast and modern React UI library. (Previously NextUI)
   - 💡: `component-library` `components` `library` `reactjs`
 
@@ -1794,7 +1794,7 @@
   - 💡: `bilibili` `googleai` `machinelearning` `mediapipe` `nextjs`
 
 - [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe)
-  - ⭐: 38,039
+  - ⭐: 38,038
   - 📖: Cross-platform, customizable ML solutions for live and streaming media.
   - 💡: `android` `audio-processing` `c-plus-plus` `calculator` `computer-vision` `deep-learning` `framework` `graph-based` `graph-framework` `inference` `machine-learning` `mediapipe` `mobile-development` `perception` `pipeline-framework` `stream-processing` `video-processing`
 
@@ -1919,7 +1919,7 @@
   - 💡: `ai` `ai-tools` `canvas` `design` `image` `moveable` `nodejs` `poster` `puppeteer` `vue3`
 
 - [remotion-dev/remotion](https://github.com/remotion-dev/remotion)
-  - ⭐: 77,852
+  - ⭐: 77,854
   - 📖: 🎥      Make videos programmatically with React
   - 💡: `javascript` `react` `video`
 
@@ -1967,7 +1967,7 @@
   - 💡: `collaboration` `collaborative-editing` `crdt` `decentralized` `offline-first` `p2p` `peer-to-peer` `realtime` `shared-editing` `yjs`
 
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui)
-  - ⭐: 130,043
+  - ⭐: 130,044
   - 📖: Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
   - 💡: `ai` `base-ui` `components` `gen-ui` `generative-ai` `generative-ui` `laravel` `nextjs` `radix-ui` `react` `react-aria` `react-aria-components` `shadcn` `tailwindcss` `tanstack` `ui` `vite`
 
@@ -2006,7 +2006,7 @@
   - 📖: 🛫 一套为被动收入打造的 iOS 应用启动模板 | A ready-to-launch iOS app template for creating passive income assets
 
 - [microsoft/markitdown](https://github.com/microsoft/markitdown)
-  - ⭐: 199,952
+  - ⭐: 199,953
   - 📖: Python tool for converting files and office documents to Markdown.
   - 💡: `autogen` `autogen-extension` `langchain` `markdown` `microsoft-office` `openai` `pdf`
 
@@ -2059,7 +2059,7 @@
   - 💡: `go` `grpc` `grpc-gateway` `openapi` `rest-api` `restful-api` `swagger`
 
 - [openai/whisper](https://github.com/openai/whisper)
-  - ⭐: 114,265
+  - ⭐: 114,266
   - 📖: Robust Speech Recognition via Large-Scale Weak Supervision
 
 - [lizongying/my-tv](https://github.com/lizongying/my-tv)
@@ -2170,7 +2170,7 @@
   - 💡: `mediapipe` `opencv` `python`
 
 - [pmndrs/zustand](https://github.com/pmndrs/zustand)
-  - ⭐: 59,210
+  - ⭐: 59,211
   - 📖: 🐻 Bear necessities for state management in React
   - 💡: `hacktoberfest` `hooks` `react` `react-context` `reactjs` `redux` `state-management`
 
@@ -2478,7 +2478,7 @@
   - 💡: `iframe` `micro-frontend` `react` `typescript` `vite` `vue` `web-components`
 
 - [kkndmetianya/kkndme_tianya](https://github.com/kkndmetianya/kkndme_tianya)
-  - ⭐: 19,498
+  - ⭐: 19,497
   - 📖: 天涯 kkndme 神贴聊房价
 
 - [adityatelange/hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod)
@@ -2877,7 +2877,7 @@
   - 💡: `163music` `cli` `cli-tools` `command-line` `command-line-tool` `free` `free-download` `music` `music-download` `music-downloader` `netease-cloud-music` `netease-music` `node-tool` `nodejs`
 
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
-  - ⭐: 213,209
+  - ⭐: 213,213
   - 📖: A feature-rich command-line audio/video downloader
   - 💡: `cli` `downloader` `python` `sponsorblock` `youtube-dl` `youtube-downloader` `yt-dlp`
 
@@ -2934,7 +2934,7 @@
   - 💡: `javascript-plugin` `live2d`
 
 - [chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)
-  - ⭐: 54,682
+  - ⭐: 54,683
   - 📖: The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。
   - 💡: `chinese` `chinese-poetry` `ci` `json` `poetry` `tangshi`
 
@@ -3320,7 +3320,7 @@
   - 💡: `canvas` `css` `dom` `html` `image` `javascript` `raster` `render` `svg` `vector`
 
 - [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN)
-  - ⭐: 119,763
+  - ⭐: 119,764
   - 📖: :books: 免费的计算机编程类中文书籍，欢迎投稿
   - 💡: `android` `angular` `books` `free` `ios` `javascript` `kotlin` `pdf` `programming` `python` `react` `react-native` `swift` `vue`
 
@@ -3798,7 +3798,7 @@
   - 💡: `android` `app` `dart` `flutter` `ios` `mobile` `wanandroid`
 
 - [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes)
-  - ⭐: 186,662
+  - ⭐: 186,661
   - 📖: :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计
   - 💡: `algorithm` `computer-science` `cpp` `interview` `java` `leetcode` `python` `system-design`
 
@@ -3812,7 +3812,7 @@
   - 💡: `beautifier` `chrome-extension` `css` `highlight` `javascript` `medium`
 
 - [axios/axios](https://github.com/axios/axios)
-  - ⭐: 109,549
+  - ⭐: 109,550
   - 📖: Promise based HTTP client for the browser and node.js
   - 💡: `hacktoberfest` `http-client` `javascript` `nodejs` `promise`
 
@@ -3949,7 +3949,7 @@
   - 📖: 贵校课程资料民间整理
 
 - [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub)
-  - ⭐: 193,229
+  - ⭐: 193,231
   - 📖: :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.
   - 💡: `awesome` `github` `hellogithub` `python`
 
@@ -3982,7 +3982,7 @@
   - 💡: `dictionary` `front-end` `russian` `translation`
 
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome)
-  - ⭐: 548,136
+  - ⭐: 548,137
   - 📖: 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
   - 💡: `awesome` `awesome-list` `lists` `resources` `unicorns`
 
@@ -4229,7 +4229,7 @@
   - 💡: `chinese-programmers` `documentation` `pronunciation` `spelling`
 
 - [doocs/advanced-java](https://github.com/doocs/advanced-java)
-  - ⭐: 79,204
+  - ⭐: 79,205
   - 📖: 😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers | 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识
   - 💡: `advanced-java` `distributed-search-engine` `distributed-systems` `doocs` `dubbo` `elasticsearch` `eureka` `feign` `high-availability` `high-concurrency` `hystrix` `java` `message-queue` `microservices-architecture` `redis` `ribbon` `rpc` `spring-cloud` `springcloud-config` `zookeeper`
 
@@ -4267,7 +4267,7 @@
   - 💡: `javascript` `ramda`
 
 - [sharkdp/bat](https://github.com/sharkdp/bat)
-  - ⭐: 61,806
+  - ⭐: 61,807
   - 📖: A cat(1) clone with wings.
   - 💡: `cli` `command-line` `git` `hacktoberfest` `rust` `syntax-highlighting` `terminal` `tool`
 
@@ -4765,7 +4765,7 @@
   - 💡: `computer-science` `fullstack-developer` `interview` `java` `java-interview` `skill-tree`
 
 - [ruanyf/weekly](https://github.com/ruanyf/weekly)
-  - ⭐: 109,352
+  - ⭐: 109,353
   - 📖: 科技爱好者周刊，每周五发布
 
 - [shengxinjing/programmer-job-blacklist](https://github.com/shengxinjing/programmer-job-blacklist)
@@ -4835,7 +4835,7 @@
   - 💡: `framework` `icejs` `microfrontends` `mpa` `nodejs` `react` `react-router` `serverless` `spa` `ssr` `typescript` `vite` `webpack`
 
 - [react/react](https://github.com/react/react)
-  - ⭐: 252,442
+  - ⭐: 252,443
   - 📖: The library for web and native user interfaces.
   - 💡: `declarative` `frontend` `javascript` `library` `react` `ui`
 
@@ -5021,7 +5021,7 @@
   - 💡: `bash` `ruby` `ruby-installation` `ruby-versions` `shell`
 
 - [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)
-  - ⭐: 191,151
+  - ⭐: 191,154
   - 📖: 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.
   - 💡: `cli` `cli-app` `oh-my-zsh` `oh-my-zsh-plugin` `oh-my-zsh-theme` `ohmyzsh` `plugin-framework` `plugins` `productivity` `shell` `terminal` `theme` `themes` `zsh` `zsh-configuration`
 
