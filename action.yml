@@ -21,6 +21,9 @@ inputs:
     description: "Target File"
     required: true
     default: ""
+  site-data:
+    description: "Optional path for the public GitHub Pages data file"
+    required: false
 runs:
   using: "node24"
   main: "dist/index.js"

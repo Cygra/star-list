@@ -1,0 +1,29 @@
+name: Publish GitHub Pages
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'site/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-gh-pages
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: master
+          fetch-depth: 0
+          # GitHub Pages builds are triggered by PAT pushes to the publishing branch.
+          token: ${{ secrets.pat }}
+      - name: Publish the static site
+        run: git subtree push --prefix=site origin gh-pages

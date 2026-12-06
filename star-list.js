@@ -97,7 +97,7 @@ const generateSvg = async (topTopics) => {
   return template.replace("{{ bar }}", bar).replace("{{ topics }}", topics);
 };
 
-const generateFiles = async (list, user, readmePath) => {
+const generateFiles = async (list, user, readmePath, siteDataPath) => {
   const largest = [...list]
     .sort((a, b) => b.stargazers_count - a.stargazers_count)
     .slice(0, 3);
@@ -136,10 +136,22 @@ const generateFiles = async (list, user, readmePath) => {
     ...list.map(getDisplay),
   ].join("\n");
 
-  return {
+  const files = {
     [TOPIC_SVG_PATH]: await generateSvg(topTopics),
     [readmePath]: readme,
   };
+  if (siteDataPath) {
+    const entries = list.map((repo) => JSON.stringify({
+      name: repo.full_name,
+      description: repo.description,
+      stars: repo.stargazers_count,
+      language: repo.language,
+      topics: repo.topics,
+      archived: repo.archived,
+    }));
+    files[siteDataPath] = `{\n  "user": ${JSON.stringify(user)},\n  "repositories": [\n${entries.map((entry) => `    ${entry}`).join(",\n")}\n  ]\n}\n`;
+  }
+  return files;
 };
 
 const publishFiles = async (request, user, repo, email, files) => {

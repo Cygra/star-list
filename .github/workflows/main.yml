@@ -4,9 +4,12 @@ on:
   workflow_dispatch:
   pull_request:
   push:
+    branches-ignore:
+      - 'gh-pages'
     paths-ignore:
       - 'README.md'
       - 'topTopics.svg'
+      - 'site/data.json'
 
 permissions:
   contents: read
@@ -46,3 +49,4 @@ jobs:
           email: sjtuwbh@gmail.com
           repo: star-list
           file: README.md
+          site-data: site/data.json

@@ -49,6 +49,21 @@ test("the ranking includes real repositories with zero stars", async () => {
   assert.match(svg, /class="count">2<\/span>/);
 });
 
+test("the optional Pages snapshot preserves star order and exposes only the catalog fields", async () => {
+  const list = [
+    repository("recent", { description: "Quotes: \"hi\"", language: null, archived: true }),
+    repository("older", { language: "JavaScript", topics: ["cli"], archived: false }),
+  ];
+  const files = await generateFiles(list, "owner", "README.md", "site/data.json");
+  assert.deepEqual(JSON.parse(files["site/data.json"]), {
+    user: "owner",
+    repositories: [
+      { name: "owner/recent", description: "Quotes: \"hi\"", stars: 0, language: null, topics: [], archived: true },
+      { name: "owner/older", description: "older", stars: 0, language: "JavaScript", topics: ["cli"], archived: false },
+    ],
+  });
+});
+
 test("API failures report the request and status without exposing the token", async (t) => {
   t.mock.method(globalThis, "fetch", async (url, options) => {
     assert.equal(url, "https://api.github.com/example");

@@ -9,7 +9,8 @@ const main = async () => {
   const readmePath = dev ? "README.md" : core.getInput("file", { required: true });
   const request = createGitHubClient(token);
   const list = await getFullList(request, user);
-  const files = await generateFiles(list, user, readmePath);
+  const siteDataPath = core.getInput("site-data");
+  const files = await generateFiles(list, user, readmePath, siteDataPath);
 
   if (dev) {
     for (const [path, content] of Object.entries(files)) {
