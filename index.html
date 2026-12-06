@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search and explore Cygra’s public GitHub stars by language and topic.">
+  <title>GitHub Stars · Cygra</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <nav class="wrap nav" aria-label="Site">
+      <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">✦</span> Star List</a>
+      <a class="source" href="https://github.com/Cygra/star-list">Source on GitHub</a>
+    </nav>
+    <div class="wrap intro">
+      <div>
+        <h1>Starred repositories</h1>
+        <p>Explore <a id="owner" href="https://github.com/Cygra">Cygra</a>’s public GitHub stars.</p>
+        <a class="browse" href="#catalog">Browse repositories</a>
+      </div>
+      <dl class="totals">
+        <div><dt>Repositories</dt><dd id="repo-total">–</dd></div>
+        <div><dt>Languages</dt><dd id="language-total">–</dd></div>
+        <div><dt>Topics</dt><dd id="topic-total">–</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="insights">
+      <section class="panel" aria-labelledby="languages-title">
+        <h2 id="languages-title">Top languages</h2>
+        <ol class="chart language-chart" id="languages"></ol>
+      </section>
+      <section class="panel" aria-labelledby="topics-title">
+        <h2 id="topics-title">Top topics</h2>
+        <ol class="chart topic-chart" id="topics"></ol>
+      </section>
+    </div>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-header">
+        <h2 id="catalog-title" tabindex="-1">Repositories</h2>
+        <button id="reset" class="text-button" type="button" hidden>Clear filters</button>
+      </div>
+      <form class="filters" id="filters" role="search">
+        <label class="search"><span>Search</span>
+          <input id="search" type="search" placeholder="Name, description, or topic" autocomplete="off">
+        </label>
+        <label><span>Language</span>
+          <select id="language"><option value="">All languages</option></select>
+        </label>
+        <label><span>Topic</span>
+          <select id="topic"><option value="">All topics</option></select>
+        </label>
+        <label><span>Sort by</span>
+          <select id="sort">
+            <option value="recent">Recently starred</option>
+            <option value="stars">Most stars</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </label>
+        <label class="archived"><input id="archived" type="checkbox"> Hide archived</label>
+      </form>
+
+      <div class="result-bar"><p id="results" role="status">Loading repositories…</p></div>
+      <ul class="repository-list" id="repositories"></ul>
+      <nav class="pager" id="pager" aria-label="Result pages" hidden>
+        <button id="previous" type="button">Previous</button>
+        <span id="page-number"></span>
+        <button id="next" type="button">Next</button>
+      </nav>
+    </section>
+  </main>
+  <noscript><p class="wrap">Enable JavaScript to search and filter the repository list.</p></noscript>
+</body>
+</html>
