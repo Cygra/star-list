@@ -14,17 +14,17 @@
 ## Repo with the most stars:
 
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome)
-  - ⭐: 556,479
+  - ⭐: 560,311
   - 📖: 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
   - 💡: `awesome` `awesome-list` `lists` `resources` `unicorns`
 
 - [morluto/rea](https://github.com/morluto/rea)
-  - ⭐: 506,981
+  - ⭐: 514,416
   - 📖: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-  - 💡: `agent-skills` `ai` `android` `claude-code` `cli` `cpp` `dsh-plugin` `html` `java` `javascript` `linux` `mcp` `nodejs` `python` `rea` `react` `rust` `security` `touhou` `typescript`
+  - 💡: `agent-skills` `ai` `android` `blood` `claude-code` `cli` `cpp` `dsh-plugin` `html` `java` `javascript` `linux` `mcp` `nodejs` `python` `rea` `react` `rust` `touhou` `typescript`
 
 - [openclaw/openclaw](https://github.com/openclaw/openclaw)
-  - ⭐: 396,586
+  - ⭐: 397,005
   - 📖: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
   - 💡: `ai` `assistant` `crustacean` `molty` `openclaw` `own-your-data` `personal`
 
@@ -35,78 +35,93 @@
 
 ## The whole list: 
 
+- [fqscfqj/Y2A-Auto](https://github.com/fqscfqj/Y2A-Auto)
+  - ⭐: 5,691
+  - 📖: YouTube到AcFun和bilibili自动化搬运工具，支持AI翻译、字幕生成、内容审核、智能监控
+  - 💡: `acfun` `bilibili`
+
+- [biliup/biliup](https://github.com/biliup/biliup)
+  - ⭐: 5,792
+  - 📖: 自动直播录制、投稿、twitch、ytb频道搬运工具。命令行投稿(B站)和视频下载工具，提供多种登录方式，支持多p。边录边传0落盘
+  - 💡: `bilibili` `douyin` `douyu` `huya` `twitch` `youtube`
+
+- [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload)
+  - ⭐: 17,896
+  - 📖: 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili
+  - 💡: `agent-skills` `bilibili` `douyin` `tiktok` `xiaohongshu` `youtube`
+
 - [google/GNM](https://github.com/google/GNM)
-  - ⭐: 7,073
+  - ⭐: 11,143
   - 📖: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
   - 💡: `3dmm` `digital-human` `gnm` `parametric-model`
 
 - [zhojyu/nedo](https://github.com/zhojyu/nedo)
-  - ⭐: 2,536
+  - ⭐: 2,718
   - 📖: Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.
-  - 💡: `neural-network` `optimization` `simulation` `solver`
+  - 💡: `neural-network` `simulation` `solver`
 
 - [rabeeh-ta/herdr-git-graph](https://github.com/rabeeh-ta/herdr-git-graph)
-  - ⭐: 61
+  - ⭐: 62
   - 📖: Herdr mod: a Git Graph for the desktop app. Commit lanes, branch and tag labels, double-click checkout, right-click git actions.
   - 💡: `git-graph` `herdr` `herdr-mod`
 
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
-  - ⭐: 143,935
+  - ⭐: 148,103
   - 📖: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
   - 💡: `awesome-list` `design-md` `design-system` `design-tokens` `figma` `landing-page` `vibe-coding` `vibe-design` `vibecoding`
 
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
-  - ⭐: 77,678
+  - ⭐: 78,026
   - 📖: 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
   - 💡: `artificial-intelligence` `large-language-model`
 
 - [gkjohnson/three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh)
-  - ⭐: 3,669
+  - ⭐: 3,685
   - 📖: A BVH implementation to speed up raycasting and enable spatial queries against three.js meshes.
   - 💡: `acceleration` `bounds` `bounds-hierarchy` `bvh` `distance` `geometry` `graphics` `intersection` `mesh` `pathtracing` `performance` `point-cloud` `pointcloud` `raycast` `raytracing` `three-js` `three-mesh-bvh` `threejs` `tree` `webvr`
 
 - [yetone/magpie](https://github.com/yetone/magpie)
-  - ⭐: 51,135
+  - ⭐: 53,152
   - 📖: Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
   - 💡: `ai-agents` `chatgpt` `claude` `claude-code` `codex` `deepseek` `gemini-cli` `github-copilot` `glm` `kimi` `linux` `llm` `llm-gateway` `macos` `windows`
 
 - [Nutlope/bygga](https://github.com/Nutlope/bygga)
-  - ⭐: 771
+  - ⭐: 773
   - 📖: IKEA assembly, step by step: animated, manual-style 3D guides. Scan any paper manual with Together AI.
 
 - [penpot/penpot](https://github.com/penpot/penpot)
-  - ⭐: 63,679
+  - ⭐: 63,892
   - 📖: Penpot: The open-source design platform for Product teams that need scalable collaboration.
   - 💡: `clojure` `clojurescript` `design` `prototyping` `ui` `ux-design` `ux-experience`
 
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
-  - ⭐: 132,143
+  - ⭐: 134,704
   - 📖: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
   - 💡: `agent-skills` `ai-agents` `anti-slop` `claude-code` `codex` `cursor` `design-system` `frontend` `landing-page` `ui-design` `web-design`
 
 - [Leonxlnx/golden-temple](https://github.com/Leonxlnx/golden-temple)
-  - ⭐: 161
+  - ⭐: 163
   - 📖: A golden-hour Japanese temple built entirely in code with three.js. No models, no textures, no HDRIs. Rendered offline into a 70s 1080p60 film
   - 💡: `claude-code` `generative-art` `glsl` `procedural-generation` `rendering` `threejs` `webgl`
 
 - [wesbos/3d-model-anything](https://github.com/wesbos/3d-model-anything)
-  - ⭐: 3,680
+  - ⭐: 3,761
   - 📖: Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explore them in a browser.
 
 - [ankitects/anki](https://github.com/ankitects/anki)
-  - ⭐: 33,650
+  - ⭐: 33,795
   - 📖: Anki is a smart spaced repetition flashcard program
 
 - [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki)
-  - ⭐: 22,393
+  - ⭐: 22,523
   - 📖: LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。
 
 - [bruno-collections/bruno-agent-skills](https://github.com/bruno-collections/bruno-agent-skills)
-  - ⭐: 27
+  - ⭐: 28
   - 📖: Agent skills for Bruno workflows
 
 - [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion)
-  - ⭐: 3,812
+  - ⭐: 3,930
   - 📖: 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
   - 💡: `agent-skills` `animation` `claude-code` `claude-code-skills` `claude-skills` `codex` `explainer-video` `gsap` `huashu-skills` `launch-video` `motion-graphics` `skills` `video`
 
@@ -119,266 +134,266 @@
   - 📖: I wanted expression like lenticular cards. so I tried to make app and express
 
 - [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit)
-  - ⭐: 39,364
+  - ⭐: 39,444
   - 📖: The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol
   - 💡: `agent` `agent-native` `agentic-ai` `agents` `ai` `ai-agent` `ai-assistant` `assistant` `assistant-chat-bots` `copilot` `copilot-chat` `generative-ui` `js` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript`
 
 - [gkurt/tegaki](https://github.com/gkurt/tegaki)
-  - ⭐: 3,514
+  - ⭐: 3,565
   - 📖: Handwriting animation for the web. Supports any font or text.
   - 💡: `animation` `calligraphy` `cursive` `font` `handwriting` `react` `stroke-order` `text-animation`
 
 - [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)
-  - ⭐: 40,917
+  - ⭐: 41,038
   - 📖: Anthropic's Interactive Prompt Engineering Tutorial
 
 - [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay)
-  - ⭐: 14,854
+  - ⭐: 15,072
   - 📖: Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.
 
 - [morluto/rea](https://github.com/morluto/rea)
-  - ⭐: 506,981
+  - ⭐: 514,416
   - 📖: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-  - 💡: `agent-skills` `ai` `android` `claude-code` `cli` `cpp` `dsh-plugin` `html` `java` `javascript` `linux` `mcp` `nodejs` `python` `rea` `react` `rust` `security` `touhou` `typescript`
+  - 💡: `agent-skills` `ai` `android` `blood` `claude-code` `cli` `cpp` `dsh-plugin` `html` `java` `javascript` `linux` `mcp` `nodejs` `python` `rea` `react` `rust` `touhou` `typescript`
 
 - [jaywcjlove/awesome-swift-macos-apps](https://github.com/jaywcjlove/awesome-swift-macos-apps)
-  - ⭐: 1,849
+  - ⭐: 1,861
   - 📖: A curated collection of open-source macOS applications built with Swift
   - 💡: `awesome` `awesome-list` `desktop-app` `macos` `macos-app` `macos-application` `macos-menubar` `macos-setup` `macos-swift` `macosx` `open-source-project` `swift` `swift-app` `swift-application` `swift-macros` `swiftui`
 
 - [Kuddev/pebrel](https://github.com/Kuddev/pebrel)
-  - ⭐: 4,153
+  - ⭐: 4,188
   - 📖: A fast, GPU-accelerated cross-platform terminal, SSH workspace, and native home for AI CLI workflows, written in Rust.
   - 💡: `ai-agents` `ai-terminal` `android` `claude-code` `codex` `cross-platform` `gpu-accelerated` `gpui` `linux` `lua` `macos` `multiplexer` `rust` `sftp` `split-panes` `ssh` `ssh-client` `terminal` `terminal-emulator` `windows`
 
 - [legions-developer/evilcharts](https://github.com/legions-developer/evilcharts)
-  - ⭐: 3,320
+  - ⭐: 3,386
   - 📖: EvilCharts is an open-source chart UI website built with shadcn and Recharts, beautifully designed and handcrafted.
 
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-  - ⭐: 59,770
+  - ⭐: 62,284
   - 📖: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
   - 💡: `agent` `agent-skills` `code-review` `code-review-assistant` `harness` `repository-level-context`
 
 - [Nicolepcx/ai-agents-the-definitive-guide](https://github.com/Nicolepcx/ai-agents-the-definitive-guide)
-  - ⭐: 3,130
+  - ⭐: 3,141
   - 📖: Repo for AI Agents The Definitive Guide
   - 💡: `agents` `ai-agents` `benchmarks` `deployment` `evaluation-framework` `langchain` `langgraph` `llms` `multi-agent-systems` `production` `security` `test-time-compute`
 
 - [anthropics/fermats-last-theorem](https://github.com/anthropics/fermats-last-theorem)
-  - ⭐: 1,352
+  - ⭐: 1,359
   - 📖: 
 
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
-  - ⭐: 83,447
+  - ⭐: 84,583
   - 📖: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
   - 💡: `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg`
 
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
-  - ⭐: 41,804
+  - ⭐: 42,089
   - 📖: Hundreds of models & providers. One command to find what runs on your hardware.
   - 💡: `gguf` `llm` `localai` `mlx` `skill` `unsloth`
 
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
-  - ⭐: 67,370
+  - ⭐: 68,085
   - 📖: A skill to stop your coding agent from burying the answer. ADHD-friendly output.
   - 💡: `adhd` `claude-` `claude-code-plugin` `claude-skills` `developer-tools` `productivity`
 
 - [rust-alert/ra2.exe](https://github.com/rust-alert/ra2.exe)
-  - ⭐: 345
+  - ⭐: 346
   - 📖: 使用 Rust 对《红色警戒 2》进行了现代化重写，现已支持高分辨率，窗口化，跨平台等特性，且额外支持《尤里的复仇》、《心灵终结》等 DLC。
   - 💡: `ai-arena` `ai-vs-ai` `command-and-conquer` `game-ai` `mental-omega` `multiplayer-game` `ra2` `real-time-strategy` `red-alert` `red-alert-2` `rts` `strategy-game` `yuris-revenge`
 
 - [MoonTechLab/LunaTV](https://github.com/MoonTechLab/LunaTV)
-  - ⭐: 11,138
+  - ⭐: 11,171
   - 📖: 本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源
 
 - [OpenMOSS/MOSS-VL](https://github.com/OpenMOSS/MOSS-VL)
-  - ⭐: 864
+  - ⭐: 878
   - 📖: An open-weight 11B model series for long-form and real-time video understanding
   - 💡: `llms` `long-video-understanding` `multimodal` `multimodal-ai` `real-time-ai` `streaming-video` `video-question-answering` `video-understanding` `video-understanding-vlm` `vision` `vision-language` `vision-language-model` `vision-language-models` `vision-llm` `vlm`
 
 - [tt-a1i/archify](https://github.com/tt-a1i/archify)
-  - ⭐: 113,080
+  - ⭐: 115,091
   - 📖: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
   - 💡: `agent-skills` `ai-agents` `architecture-diagram` `claude-code` `claude-skills` `code-analysis` `codex` `coding-agents` `deepseek-harness` `developer-tools` `diagrams` `diagrams-as-code` `dsh-plugin` `flowchart` `llm` `mermaid` `opencode` `software-architecture` `system-design` `visualization`
 
 - [makeplane/plane](https://github.com/makeplane/plane)
-  - ⭐: 64,514
+  - ⭐: 64,781
   - 📖: 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.
   - 💡: `boards` `bug-tracker` `django` `docker` `gantt` `issue-tracker` `jira` `jira-alternative` `kanban` `linear` `postgresql` `product-management` `project-management` `project-planning` `python` `react` `redis` `typescipt` `vite` `work-management`
 
 - [immich-app/immich](https://github.com/immich-app/immich)
-  - ⭐: 123,468
+  - ⭐: 124,682
   - 📖: High performance self-hosted photo and video management solution.
   - 💡: `backup-tool` `flutter` `google-photos` `google-photos-alternative` `javascript` `mobile-app` `nestjs` `nodejs` `photo-gallery` `photos` `photos-management` `self-hosted` `svelte` `sveltekit` `typescript` `videos`
 
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
-  - ⭐: 298,460
+  - ⭐: 301,844
   - 📖: DeepSeek Harness: Everything is a Plugin.
   - 💡: `ai-agents` `cordis` `dsh` `dsh-plugin`
 
 - [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro)
-  - ⭐: 14,881
+  - ⭐: 14,938
   - 📖: macOS video editor built for AI
   - 💡: `ai-video` `claude` `macos` `mcp` `seedance2` `swift` `video-editor`
 
 - [projectlombok/lombok](https://github.com/projectlombok/lombok)
-  - ⭐: 13,480
+  - ⭐: 13,479
   - 📖: Very spicy additions to the Java programming language.
 
 - [GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill)
-  - ⭐: 4,651
+  - ⭐: 4,724
   - 📖: AI-friendly PPT builder skill: 17 hand-polished Chinese PPTX templates + non-destructive text-only editing tools (python-pptx based). Pick a template, write edits.json, build a real .pptx with the layout intact. Personal/research use only.
 
 - [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
-  - ⭐: 80,762
+  - ⭐: 81,393
   - 📖: Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
 
 - [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope)
-  - ⭐: 37,859
+  - ⭐: 38,131
   - 📖: Build and run agents you can see, understand and trust.
   - 💡: `agent` `chatbot` `large-language-models` `llm` `llm-agent` `mcp` `multi-agent` `multi-modal` `react-agent` `realtime-agent` `voice-agent` `voice-assistant`
 
 - [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)
-  - ⭐: 38,638
+  - ⭐: 38,814
   - 📖: Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.
   - 💡: `agent` `agent-harness` `agentscope` `ai-agent` `ai-agents` `chatbot` `harness-engineering` `llm-tools` `llms` `loop-engineering` `mcp` `personal-ai-assistant` `self-hosted` `skills` `super-agent` `webui`
 
 - [nexu-io/open-design](https://github.com/nexu-io/open-design)
-  - ⭐: 113,054
+  - ⭐: 113,897
   - 📖: The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
   - 💡: `agent-skills` `ai-design` `byok` `claude-code-for-design` `claude-design` `codex-design` `cursor-design` `deepseek` `deepseek-harness` `design-systems` `desktop-app` `desktop-apps` `dsh` `dsh-plugin` `figma-alternative` `hermes-agent` `local-first` `prototyping` `ui-generator` `vibe-coding`
 
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
-  - ⭐: 78,279
+  - ⭐: 78,924
   - 📖: LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
   - 💡: `a-stock` `ai-agent` `aigc` `desktop-app` `electron` `equity-research` `hk-stock` `llm` `mcp` `quant` `quantitative-finance` `quantitative-trading` `stock-analysis` `taiwan-stock` `us-stock`
 
 - [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)
-  - ⭐: 41,411
+  - ⭐: 41,456
   - 📖: Teams-first Multi-agent orchestration for Claude Code
   - 💡: `agentic-coding` `ai-agents` `automation` `claude` `claude-code` `multi-agent-systems` `oh-my-opencode` `opencode` `parallel-execution` `vibe-coding`
 
 - [mattpocock/skills](https://github.com/mattpocock/skills)
-  - ⭐: 354,811
+  - ⭐: 359,662
   - 📖: Skills for Real Engineers. Straight from my .agents directory.
 
 - [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
-  - ⭐: 81,492
+  - ⭐: 82,611
   - 📖: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 
 - [zilliztech/claude-context](https://github.com/zilliztech/claude-context)
-  - ⭐: 12,791
+  - ⭐: 12,803
   - 📖: Code search MCP for Claude Code. Make entire codebase the context for any coding agent.
   - 💡: `agent` `agentic-rag` `ai-coding` `claude-code` `code-generation` `code-search` `cursor` `embedding` `gemini-cli` `mcp` `merkle-tree` `nodejs` `openai` `rag` `semantic-search` `typescript` `vector-database` `vibe-coding` `voyage-ai` `vscode-extension`
 
 - [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool)
-  - ⭐: 82,870
+  - ⭐: 82,969
   - 📖: ALL IN ONE Hacking Tool For Hackers
   - 💡: `ai-all-in-one-hackingtool` `ai-hacking` `ai-security-tool` `ai-security-tools` `allinonehackingtool` `besthackingtool` `ctf-tools` `ddos-attack-tool` `hacker` `hacking` `linux` `password-attack` `steganography` `web-attack` `wireless-attack` `xss-attacks` `xss-detection`
 
 - [vercel-labs/skills](https://github.com/vercel-labs/skills)
-  - ⭐: 44,593
+  - ⭐: 45,574
   - 📖: The open agent skills tool - npx skills
 
 - [wallmama/best-vpn-china](https://github.com/wallmama/best-vpn-china)
-  - ⭐: 163
+  - ⭐: 172
   - 📖: 长期评测翻墙软件，推荐适合中国的VPN
   - 💡: `clash-meta` `github-proxy` `hysteria2` `proxy-tools` `sing-box` `vless-reality` `vpn-china`
 
 - [lidangzzz/goal-driven](https://github.com/lidangzzz/goal-driven)
-  - ⭐: 1,780
+  - ⭐: 1,779
   - 📖: A multi-agent system that keeps running for ~100 hours and solve a very complicated coding or math problem that can be verified
 
 - [TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook)
-  - ⭐: 86,085
+  - ⭐: 86,299
   - 📖: 所有小初高、大学PDF教材。
 
 - [Cocoon-AI/architecture-diagram-generator](https://github.com/Cocoon-AI/architecture-diagram-generator)
-  - ⭐: 7,785
+  - ⭐: 7,805
   - 📖: Generate beautiful dark-themed system architecture diagrams as standalone HTML/SVG files. Works as a Claude AI skill.    
 
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk)
-  - ⭐: 90,675
+  - ⭐: 91,571
   - 📖: CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
   - 💡: `agentic-coding` `ai-coding` `anthropic` `claude-code` `cli` `command-line-tool` `cost-reduction` `developer-tools` `llm` `open-source` `productivity` `rust` `token-optimization`
 
 - [browser-use/browser-use](https://github.com/browser-use/browser-use)
-  - ⭐: 124,078
-  - 📖: Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
+  - ⭐: 124,604
+  - 📖: Stealth browser infrastructure for AI agents.
   - 💡: `ai-agents` `ai-tools` `browser-agent` `browser-automation` `browser-infrastructure` `browser-use` `cdp` `cloud-browser` `computer-use` `headless-browser` `llm` `mcp` `playwright` `python` `remote-browser` `stealth-browser` `web-automation` `web-scraping`
 
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template)
-  - ⭐: 41,393
+  - ⭐: 41,611
   - 📖: Clone any website with one command using AI coding agents
   - 💡: `ai` `ai-agents` `ai-tools` `automation` `boilerplate` `claude` `claude-code` `clone` `developer-tools` `nextjs` `react` `reverse-engineering` `shadcn-ui` `skills` `tailwindcss` `template` `typescript` `web-scraping` `website-clone`
 
 - [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue)
-  - ⭐: 5,314
+  - ⭐: 5,326
   - 📖: A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story.
   - 💡: `cli` `cli-tool` `code-animation` `commit-history` `developer-tools` `git` `git-history` `git-visualization` `productivity` `ratatui` `rust` `screensaver` `syntax-highlighting` `terminal` `terminal-app` `terminal-based` `terminal-screensaver` `tree-sitter` `tui` `visualization`
 
 - [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot)
-  - ⭐: 12,573
+  - ⭐: 12,577
   - 📖: Create Reddit Videos with just✨ one command ✨
 
 - [usebruno/bruno](https://github.com/usebruno/bruno)
-  - ⭐: 48,954
+  - ⭐: 49,063
   - 📖: Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
   - 💡: `api-client` `api-testing` `automation` `developer-tools` `git` `graphql-client` `http-client` `javascript` `openapi` `openapi3` `opensource` `rest-api` `testing` `testing-tools`
 
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-  - ⭐: 275,269
+  - ⭐: 277,050
   - 📖: The agent that grows with you
   - 💡: `ai` `ai-agent` `ai-agents` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `llm` `nous-research` `openai`
 
 - [accomplish-ai/coworker](https://github.com/accomplish-ai/coworker)
-  - ⭐: 10,758
+  - ⭐: 10,746
   - 📖: 
 
 - [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy)
-  - ⭐: 47,822
+  - ⭐: 48,175
   - 📖: An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
   - 💡: `debugging` `http` `http2` `man-in-the-middle` `mitmproxy` `proxy` `python` `security` `ssl` `tls` `websocket`
 
 - [simple10/agents-observe](https://github.com/simple10/agents-observe)
-  - ⭐: 749
+  - ⭐: 755
   - 📖: Real-time observability of claude code sessions & multi-agents.
 
 - [drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient)
-  - ⭐: 6,353
+  - ⭐: 6,385
   - 📖: One CLAUDE.md file. Keeps Claude responses terse. Reduces output verbosity on heavy workflows. Drop-in, no code changes.
 
 - [openai/codex](https://github.com/openai/codex)
-  - ⭐: 139,556
+  - ⭐: 140,487
   - 📖: Coding agent that runs in your terminal
 
 - [mrdoob/three.wasm](https://github.com/mrdoob/three.wasm)
-  - ⭐: 538
+  - ⭐: 539
   - 📖: 8x Faster JavaScript 3D Library.
 
 - [lynkco01/jichangtuijian](https://github.com/lynkco01/jichangtuijian)
-  - ⭐: 3,877
+  - ⭐: 3,893
   - 📖: 2026 好用的付费机场推荐
   - 💡: `clash` `hysteria` `shadowrocket` `shadowsocks` `sing-box`
 
 - [nashsu/AutoCLI](https://github.com/nashsu/AutoCLI)
-  - ⭐: 3,044
+  - ⭐: 3,048
   - 📖: AutoCLI is a  Blazing fast, memory-safe command-line tool — Fetch information from any website with a single command. Covers Twitter/X, Reddit, YouTube, HackerNews, Bilibili, Zhihu, Xiaohongshu, and 55+ sites, with support for controlling Electron desktop apps, integrating local CLI tools (gh, docker, kubectl), now powered by AutoCLI.ai .
 
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
-  - ⭐: 33,701
+  - ⭐: 33,905
   - 📖: Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
   - 💡: `agent-browser` `ai-agent` `ai-agents` `ai-tools` `automation` `browser-automation` `browser-use` `chrome-extension` `claude-code` `cli` `cursor` `developer-tools` `mcp` `opencli` `playwright` `web-automation`
 
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)
-  - ⭐: 81,905
+  - ⭐: 82,143
   - 📖: Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
   - 💡: `agent` `agent-development` `ai-agent` `claude` `claude-code` `educational` `llm` `python` `teaching` `tutorial`
 
 - [larksuite/cli](https://github.com/larksuite/cli)
-  - ⭐: 18,459
+  - ⭐: 18,516
   - 📖: The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.
 
 - [cacjs/cac](https://github.com/cacjs/cac)
@@ -387,43 +402,43 @@
   - 💡: `cli` `command-line` `commander` `deno` `framework` `minimist` `node`
 
 - [qufei1993/skills-hub](https://github.com/qufei1993/skills-hub)
-  - ⭐: 1,939
+  - ⭐: 1,947
   - 📖: A cross-platform desktop app to manage Agent Skills in one place and sync them to multiple AI coding tools’ global skills directories — “Install once, sync everywhere”.
   - 💡: `agent-skills` `ai-agent` `claude-code` `codex` `cursor` `desktop-app` `react` `rust` `skill-management` `skills-hub` `skills-manager` `tauri`
 
 - [yetone/voice-input-src](https://github.com/yetone/voice-input-src)
-  - ⭐: 2,431
+  - ⭐: 2,429
   - 📖: 
 
 - [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad)
-  - ⭐: 45,939
+  - ⭐: 46,337
   - 📖: Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.
 
 - [wm94i/Work-Review](https://github.com/wm94i/Work-Review)
-  - ⭐: 1,873
+  - ⭐: 1,876
   - 📖:  Automatically tracks which apps you used, which websites you visited, and how much time you spent in each app throughout the day.
   - 💡: `ai` `daily-report` `dashboard` `privacy` `productivity` `time-tracking` `timetracker` `timetracking` `work-log`
 
 - [Wilfred/difftastic](https://github.com/Wilfred/difftastic)
-  - ⭐: 26,423
+  - ⭐: 26,438
   - 📖: a structural diff that understands syntax 🟥🟩
   - 💡: `diff` `tree-sitter`
 
 - [zzsting88/relayAPI](https://github.com/zzsting88/relayAPI)
-  - ⭐: 6,033
+  - ⭐: 6,128
   - 📖: AI API中转站推荐与评测
 
 - [chenglou/pretext](https://github.com/chenglou/pretext)
-  - ⭐: 51,225
+  - ⭐: 51,251
   - 📖: Fast, accurate & comprehensive text measurement & layout
   - 💡: `canvas` `javascript` `line-breaking` `occlusion` `text-layout` `text-measurement` `typescript` `typography` `virtualization`
 
 - [SaladDay/cc-switch-cli](https://github.com/SaladDay/cc-switch-cli)
-  - ⭐: 5,734
+  - ⭐: 5,758
   - 📖: ⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.
 
 - [icurtis1/off-axis-sneaker](https://github.com/icurtis1/off-axis-sneaker)
-  - ⭐: 440
+  - ⭐: 442
   - 📖: A real-time head-tracking 3D viewer that creates an immersive "Johnny Chung Lee" style head-coupled perspective effect.
 
 - [haixinsong/otld](https://github.com/haixinsong/otld)
@@ -435,33 +450,33 @@
   - 📖: 
 
 - [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN)
-  - ⭐: 33,384
+  - ⭐: 33,493
   - 📖: 基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版
 
 - [microsoft/RustTraining](https://github.com/microsoft/RustTraining)
-  - ⭐: 15,181
+  - ⭐: 15,211
   - 📖: Beginner, advanced, expert level Rust training material
 
 - [badlogic/cchistory](https://github.com/badlogic/cchistory)
-  - ⭐: 501
+  - ⭐: 502
   - 📖: Extract and compare system prompts and tools from different Claude Code versions
 
 - [vercel-labs/json-render](https://github.com/vercel-labs/json-render)
-  - ⭐: 20,178
+  - ⭐: 20,244
   - 📖: The Generative UI framework
 
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
-  - ⭐: 163,045
+  - ⭐: 164,786
   - 📖: A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
   - 💡: `ai-tools` `claude-code` `codex` `deepseek-harness` `desktop-app` `grok` `grokbuild` `hermes` `kimi-code` `mcp` `open-source` `opencode` `pi` `provider-management` `rust` `skills` `skills-management` `tauri` `wsl-support`
 
 - [garrytan/gstack](https://github.com/garrytan/gstack)
-  - ⭐: 145,316
+  - ⭐: 146,262
   - 📖: Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
   - 💡: `agent-skills` `ai-agents` `claude-code` `code-review` `codex`
 
 - [nullclaw/nullclaw](https://github.com/nullclaw/nullclaw)
-  - ⭐: 8,267
+  - ⭐: 8,281
   - 📖: Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig
   - 💡: `ai` `assistant` `personal` `zig`
 
@@ -470,25 +485,25 @@
   - 📖: 
 
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
-  - ⭐: 56,657
+  - ⭐: 56,997
   - 📖: Browser automation CLI for AI agents
 
 - [farouqaldori/vibe-notch](https://github.com/farouqaldori/vibe-notch)
-  - ⭐: 2,532
+  - ⭐: 2,535
   - 📖: Claude Code notifications without the context switch. A minimal, always-present session manager for macOS.
 
 - [blader/humanizer](https://github.com/blader/humanizer)
-  - ⭐: 83,330
+  - ⭐: 85,465
   - 📖: Agent skill that removes signs of AI-generated writing from text
   - 💡: `agent-skills` `ai-humanizer` `ai-writing` `chatgpt` `claude` `claude-code` `codex` `cursor` `humanize-ai-text` `humanizer` `llm` `prompt-engineering` `writing-tools`
 
 - [anthropics/skills](https://github.com/anthropics/skills)
-  - ⭐: 210,631
+  - ⭐: 213,250
   - 📖: Public repository for Agent Skills
   - 💡: `agent-skills`
 
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
-  - ⭐: 30,747
+  - ⭐: 30,818
   - 📖: PDF Parser for AI-ready data. Open-source.
   - 💡: `ai` `bounding-box` `document-parsing` `html` `java` `json` `llm` `markdown` `ocr` `opendataloader` `opendataloader-pdf` `pdf` `pdf-converter` `pdf-extraction` `pdf-parser` `python` `rag`
 
@@ -498,22 +513,22 @@
   - 💡: `automation` `cli` `iterm2` `macos` `python` `terminal`
 
 - [deusyu/translate-book](https://github.com/deusyu/translate-book)
-  - ⭐: 2,619
-  - 📖: An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents.
-  - 💡: `agent-skills` `ai-translation` `book-translation` `claude-code` `codex` `cursor` `ebook` `epub` `llm` `openclaw` `translation`
+  - ⭐: 2,649
+  - 📖: Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.
+  - 💡: `agent-skills` `ai-translation` `bilingual` `book-translation` `claude-code` `cli` `codex` `cursor` `docx` `ebook` `epub` `epub-translator` `llm` `markdown` `openclaw` `pdf` `pdf-translator` `translation`
 
 - [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills)
-  - ⭐: 28,616
+  - ⭐: 28,808
   - 📖: 
   - 💡: `agent-skills` `claude-skills` `codex-skills` `openclaw-skills`
 
 - [zai-org/GLM-OCR](https://github.com/zai-org/GLM-OCR)
-  - ⭐: 7,640
+  - ⭐: 7,647
   - 📖: GLM-OCR: Accurate ×  Fast × Comprehensive
   - 💡: `glm` `image2text` `ocr`
 
 - [anthropics/claude-code](https://github.com/anthropics/claude-code)
-  - ⭐: 160,054
+  - ⭐: 160,841
   - 📖: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
 
 - [owengetinfo-design/PokieTicker](https://github.com/owengetinfo-design/PokieTicker)
@@ -521,41 +536,41 @@
   - 📖: 
 
 - [cft0808/edict](https://github.com/cft0808/edict)
-  - ⭐: 17,183
+  - ⭐: 17,176
   - 📖: 🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails
   - 💡: `ai-agents` `ai-orchestration` `autonomous-agents` `claude` `dashboard` `kanban` `llm` `multi-agent` `openai` `openclaw` `orchestration` `python` `workflow-automation`
 
 - [badges/shields](https://github.com/badges/shields)
-  - ⭐: 27,543
+  - ⭐: 27,556
   - 📖: Concise, consistent, and legible badges in SVG and raster format
   - 💡: `badge` `badge-maker` `github` `metadata` `status` `svg`
 
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice)
-  - ⭐: 30,280
+  - ⭐: 30,301
   - 📖: Powerful menu bar manager for macOS
   - 💡: `macos` `macos-app` `menu-bar` `menubar` `menubar-app` `status-bar` `statusbar` `swift` `swiftui` `utility`
 
 - [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
-  - ⭐: 177,218
+  - ⭐: 178,751
   - 📖: A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 
 - [alibaba/page-agent](https://github.com/alibaba/page-agent)
-  - ⭐: 29,809
+  - ⭐: 29,828
   - 📖: JavaScript in-page GUI agent. Control web interfaces with natural language.
   - 💡: `agent` `ai` `ai-agents` `browser-automation` `javascript` `mcp` `typescript` `web`
 
 - [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
-  - ⭐: 82,048
+  - ⭐: 82,430
   - 📖: A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
   - 💡: `agent-skills` `ai-agents` `antigravity` `automation` `claude` `claude-code` `codex` `composio` `cursor` `developer-tools` `gemini-cli` `mcp` `openai-codex` `rube` `saas` `skill` `workflow-automation`
 
 - [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud)
-  - ⭐: 29,427
+  - ⭐: 29,454
   - 📖: A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress
   - 💡: `anthropic` `claude` `claude-code` `cli` `plugin` `statusline` `typescript`
 
 - [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
-  - ⭐: 95,972
+  - ⭐: 96,387
   - 📖: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
   - 💡: `agent` `ai` `dashboard` `gemini-cli-extension` `geopolitics` `mcp` `mcp-server` `monitoring` `news` `opensource` `osint` `palantir` `situation`
 
@@ -565,17 +580,17 @@
   - 💡: `opensource` `trending-repositories`
 
 - [ruvnet/RuView](https://github.com/ruvnet/RuView)
-  - ⭐: 108,821
+  - ⭐: 110,738
   - 📖: π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
   - 💡: `claude` `claude-code` `esp32` `firmware` `home-assistant` `home-automation` `iot` `mcp` `monitoring` `networking` `pose-estimation` `react` `rf` `self-learning` `spatial-intelligence` `typescript` `webassembly` `wifi` `wifi-security`
 
 - [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
-  - ⭐: 55,061
+  - ⭐: 55,407
   - 📖: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
   - 💡: `ai-penetration-testing` `ai-security` `api-security` `appsec` `ci-cd` `cybersecurity` `devsecops` `ethical-hacking` `offensive-security` `owasp` `penetration-testing` `pentesting` `pentesting-tools` `red-teaming` `sarif` `security` `security-audit` `security-automation` `security-testing` `security-tools`
 
 - [Cygra/google-map-cn-correction](https://github.com/Cygra/google-map-cn-correction)
-  - ⭐: 12
+  - ⭐: 14
   - 📖: 修正谷歌地图在中国大陆地区（GCJ-02 坐标系）的偏移。Fix the offset of Goolgle map in mainland China.
   - 💡: `tempermonkey`
 
@@ -589,131 +604,131 @@
   - 📖: feishu-cli 是一个功能完整的飞书开放平台命令行工具。它将飞书文档、知识库、电子表格、消息、日历、任务等操作封装为简洁的命令行接口，核心能力是 Markdown ↔ 飞书文档双向无损转换。
 
 - [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases)
-  - ⭐: 31,613
+  - ⭐: 31,608
   - 📖: A community collection of OpenClaw use cases for making life easier.
   - 💡: `awesome-list` `clawdbot` `moltbot` `openclaw` `openclaw-plugin` `openclaw-setup` `openclaw-skills` `usecase`
 
 - [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)
-  - ⭐: 32,151
+  - ⭐: 32,291
   - 📖: The batteries-included agent harness.
   - 💡: `ai` `deepagents` `harness` `harness-engineering` `langchain` `langgraph` `python` `typescript`
 
 - [Textualize/rich](https://github.com/Textualize/rich)
-  - ⭐: 58,139
+  - ⭐: 58,241
   - 📖: Rich is a Python library for rich text and beautiful formatting in the terminal.
   - 💡: `ansi-colors` `emoji` `markdown` `progress-bar` `progress-bar-python` `python` `python-library` `python3` `rich` `syntax-highlighting` `tables` `terminal` `terminal-color` `traceback` `tracebacks-rich` `tui`
 
 - [upstash/context7](https://github.com/upstash/context7)
-  - ⭐: 66,791
+  - ⭐: 67,100
   - 📖: Context7 Platform -- Up-to-date docs for AI agents
   - 💡: `llm` `mcp` `mcp-server` `vibe-coding`
 
 - [jgraph/drawio-mcp](https://github.com/jgraph/drawio-mcp)
-  - ⭐: 6,016
+  - ⭐: 6,053
   - 📖: 
 
 - [cloudflare/vinext](https://github.com/cloudflare/vinext)
-  - ⭐: 9,483
+  - ⭐: 9,487
   - 📖: Vite plugin that reimplements the Next.js API surface — deploy anywhere
 
 - [oxc-project/oxc](https://github.com/oxc-project/oxc)
-  - ⭐: 23,965
+  - ⭐: 24,075
   - 📖: ⚓ A collection of high-performance JavaScript tools.
   - 💡: `compiler` `javascript` `linter` `minifier` `parser` `transpiler` `typescript`
 
 - [nodeca/pako](https://github.com/nodeca/pako)
-  - ⭐: 6,152
+  - ⭐: 6,153
   - 📖: high speed zlib port to javascript, works in browser & node.js
   - 💡: `zlib` `zlib-port`
 
 - [openclaw/openclaw](https://github.com/openclaw/openclaw)
-  - ⭐: 396,586
+  - ⭐: 397,005
   - 📖: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
   - 💡: `ai` `assistant` `crustacean` `molty` `openclaw` `own-your-data` `personal`
 
 - [kovidgoyal/calibre](https://github.com/kovidgoyal/calibre)
-  - ⭐: 26,816
+  - ⭐: 26,900
   - 📖: The official source code repository for the calibre ebook manager
   - 💡: `calibre` `ebook` `ebook-formats` `ebook-manager` `ebook-reader` `ebooks` `epub` `epub-generation` `kindle` `python`
 
 - [okou-ai/okou](https://github.com/okou-ai/okou)
-  - ⭐: 1,170
+  - ⭐: 1,172
   - 📖: Okou connects to the tools your team already uses and does the work — across marketing, sales, engineering, and operations, under your control.
   - 💡: `agentic-development-environment` `agentic-workflow` `ai-agent` `ai-runtime` `ai-sandbox` `dev-tools` `sandbox`
 
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
-  - ⭐: 123,762
+  - ⭐: 124,464
   - 📖: Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
   - 💡: `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `chromadb` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `embeddings` `long-term-memory` `mem0` `memory-engine` `openmemory` `rag` `sqlite` `supermemory`
 
 - [gastownhall/beads](https://github.com/gastownhall/beads)
-  - ⭐: 29,767
+  - ⭐: 29,925
   - 📖: Beads - A memory upgrade for your coding agent
   - 💡: `agents` `claude-code` `coding`
 
 - [Free-TV/IPTV](https://github.com/Free-TV/IPTV)
-  - ⭐: 22,777
+  - ⭐: 22,916
   - 📖: M3U Playlist for free TV channels
   - 💡: `help-wanted` `looking-for-contributors`
 
 - [mrdoob/stats.js](https://github.com/mrdoob/stats.js)
-  - ⭐: 9,163
+  - ⭐: 9,164
   - 📖: JavaScript Performance Monitor
 
 - [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)
-  - ⭐: 25,365
+  - ⭐: 25,841
   - 📖: Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。
 
 - [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
-  - ⭐: 36,206
+  - ⭐: 36,491
   - 📖: Vercel's official collection of agent skills
 
 - [pandas-dev/pandas](https://github.com/pandas-dev/pandas)
-  - ⭐: 50,897
+  - ⭐: 51,000
   - 📖: Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more
   - 💡: `alignment` `data-analysis` `data-science` `flexible` `pandas` `python`
 
 - [lovell/sharp](https://github.com/lovell/sharp)
-  - ⭐: 32,944
+  - ⭐: 32,970
   - 📖: High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF images. Uses the libvips library.
   - 💡: `avif` `crop` `exif` `icc` `image` `image-processing` `javascript` `jpeg` `libvips` `nodejs` `performance` `png` `resize` `sharp` `svg` `tiff` `webp`
 
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr)
-  - ⭐: 23,717
+  - ⭐: 23,766
   - 📖: Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. 
   - 💡: `cli` `containers` `devops` `docker` `freebsd` `go` `golang` `incident-response` `kubernetes` `linux` `macos` `monitoring` `observability` `process-management` `sysadmin` `systemd` `terminal` `troubleshooting` `tui` `windows`
 
 - [niklas-heer/speed-comparison](https://github.com/niklas-heer/speed-comparison)
-  - ⭐: 753
+  - ⭐: 754
   - 📖: Single-threaded Leibniz π microbenchmark across 75 implementations, with the source, pinned toolchain and raw samples behind every timing.
   - 💡: `benchmark` `c` `clojure` `elixir` `golang` `javascript` `julia` `leibniz-formula` `microbenchmark` `nim-lang` `nix` `php` `pi` `programming-languages` `python` `ruby` `rust` `speed-comparison` `swift`
 
 - [Yuri-NagaSaki/CattoPic](https://github.com/Yuri-NagaSaki/CattoPic)
-  - ⭐: 358
+  - ⭐: 359
   - 📖: ImageFlow Serverless Version
   - 💡: `cloudflare-workers` `image` `image-processing` `imageflow` `vercel`
 
 - [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
-  - ⭐: 77,564
+  - ⭐: 78,014
   - 📖: Spec-driven development (SDD) for AI coding assistants.
   - 💡: `ai` `context-engineering` `engineering` `planning` `prd` `sdd` `sdlc` `spec` `spec-driven-development` `specification`
 
 - [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
-  - ⭐: 37,656
+  - ⭐: 37,757
   - 📖: Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
   - 💡: `ai` `architecture-diagram` `claude-code` `deepseek-harness` `diagram-generator` `diagrams` `draw-io` `drawio` `dsh-plugin` `electron` `flowchart` `gemini-cli-extension` `llm` `mcp` `mcp-server` `nextjs`
 
 - [afkarxyz/Twitter-X-Media-Batch-Downloader](https://github.com/afkarxyz/Twitter-X-Media-Batch-Downloader)
-  - ⭐: 592
+  - ⭐: 595
   - 📖: Downloads original-quality images and videos from Twitter/X accounts.
   - 💡: `egui` `rust` `twitter` `twitter-downloader`
 
 - [iamcheyan/fudoki](https://github.com/iamcheyan/fudoki)
-  - ⭐: 905
+  - ⭐: 906
   - 📖: An interactive Japanese text analysis and speech synthesis web app
 
 - [Warren2060/ChillMovableType](https://github.com/Warren2060/ChillMovableType)
-  - ⭐: 233
+  - ⭐: 236
   - 📖: 活字印刷字体项目。 Movable type printing font project.
 
 - [simonwong/redbook-text2img](https://github.com/simonwong/redbook-text2img)
@@ -721,16 +736,16 @@
   - 📖: 小红书 markdown 转成 图片
 
 - [aidenybai/react-grab](https://github.com/aidenybai/react-grab)
-  - ⭐: 7,792
+  - ⭐: 7,806
   - 📖: Copy any UI element for your agent
   - 💡: `ai` `coding` `react` `react-grab`
 
 - [tobi/try](https://github.com/tobi/try)
-  - ⭐: 4,079
+  - ⭐: 4,087
   - 📖: fresh directories for every vibe
 
 - [n8n-io/n8n-docs](https://github.com/n8n-io/n8n-docs)
-  - ⭐: 1,896
+  - ⭐: 1,904
   - 📖: Documentation for n8n, a fair-code licensed automation tool with a free community edition and powerful enterprise options. Build AI functionality into your workflows.
 
 - [other-blowsnow/n8n-nodes-feishu-lite](https://github.com/other-blowsnow/n8n-nodes-feishu-lite)
@@ -738,7 +753,7 @@
   - 📖: n8n-飞书模块
 
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
-  - ⭐: 222,809
+  - ⭐: 225,120
   - 📖: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
   - 💡: `ai` `ai-agents` `ai-crawler` `ai-scraping` `ai-search` `crawler` `data-extraction` `html-to-markdown` `llm` `markdown` `scraper` `scraping` `web-crawler` `web-data` `web-data-extraction` `web-scraper` `web-scraping` `web-search` `webscraping`
 
@@ -748,15 +763,15 @@
   - 💡: `csdn` `html` `html-to-markdown` `javascript` `jsdom` `juejin` `markdown` `markdown-to-html` `md` `node` `nuxt` `vue`
 
 - [difyz9/ytb2bili](https://github.com/difyz9/ytb2bili)
-  - ⭐: 1,625
+  - ⭐: 1,626
   - 📖: A fully functional automated video processing system that supports downloading videos from platforms such as YouTube, automatically generating subtitles, translating content, creating metadata, and scheduling uploads to Bilibili.
 
 - [hellodigua/code996](https://github.com/hellodigua/code996)
-  - ⭐: 2,167
+  - ⭐: 2,165
   - 📖: 统计 Git 项目的 commit 时间分布，进而推导出项目的编码工作强度。  Analyzes the commit time distribution of Git projects to infer coding work intensity.
 
 - [mlc-ai/web-llm](https://github.com/mlc-ai/web-llm)
-  - ⭐: 19,504
+  - ⭐: 19,527
   - 📖: High-performance In-browser LLM Inference Engine 
   - 💡: `chatgpt` `deep-learning` `language-model` `llm` `tvm` `webgpu` `webml`
 
@@ -765,17 +780,17 @@
   - 📖: 
 
 - [tw93/Mole](https://github.com/tw93/Mole)
-  - ⭐: 78,764
+  - ⭐: 79,346
   - 📖: 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
   - 💡: `analyzer` `appcleaner` `clean` `cleaner` `cleanmymac` `command-line` `daisydisk` `deepseek-harness` `dsh-plugin` `dsh-skill` `gemini-cli-extension` `istat` `macos` `macos-app` `optimize` `pearcleaner` `sensei` `shell` `uninstall` `windows`
 
 - [docmd-io/docmd](https://github.com/docmd-io/docmd)
-  - ⭐: 2,597
+  - ⭐: 2,618
   - 📖: Documentation compiler for humans and AI agents. One Markdown source to website, search, AI context, and knowledge formats together.
   - 💡: `ai-agents` `ai-skills` `api` `context-api` `docker` `docmd` `documentation` `i18n` `javascript` `markdown` `mcp` `openapi` `plugins` `pwa` `semantic-search` `seo` `static-site-generator` `themes` `typescript` `version-control`
 
 - [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping)
-  - ⭐: 6,304
+  - ⭐: 6,339
   - 📖: ezBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use.
   - 💡: `accounting` `app` `bookkeeping` `docker` `expense-manager` `expense-tracker` `expenses` `finance` `finance-management` `finances` `financial` `golang` `homelab` `mobile` `money` `money-manager` `personal-finance` `self-hosted` `typescript` `vue`
 
@@ -784,7 +799,7 @@
   - 📖: A beautiful collection of copy-and-paste widgets for your next project.
 
 - [liujuntao123/smart-excalidraw-next](https://github.com/liujuntao123/smart-excalidraw-next)
-  - ⭐: 3,552
+  - ⭐: 3,551
   - 📖: A smart, powerful, and beautiful excalidraw drawing tool.Draw Professional Charts with Natural Language
   - 💡: `ai` `chart` `excalidraw`
 
@@ -798,20 +813,20 @@
   - 📖: Download a copy of your Garmin Connect data, including stats and GPX tracks.
 
 - [aldenhallak/fishes](https://github.com/aldenhallak/fishes)
-  - ⭐: 470
+  - ⭐: 471
   - 📖: 
 
 - [toon-format/toon](https://github.com/toon-format/toon)
-  - ⭐: 25,741
+  - ⭐: 25,781
   - 📖: 🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, benchmarks.
   - 💡: `data-format` `llm` `serialization` `tokenization`
 
 - [phiresky/isbn-visualization](https://github.com/phiresky/isbn-visualization)
-  - ⭐: 522
+  - ⭐: 526
   - 📖: 
 
 - [Olcmyk/HuChenFeng](https://github.com/Olcmyk/HuChenFeng)
-  - ⭐: 1,699
+  - ⭐: 1,701
   - 📖: 收集户晨风的所有内容
   - 💡: `archiving` `content-analysis` `datasets` `internet-culture` `livestream` `social-media` `speech-to-text` `text-analysis` `transcript`
 
@@ -820,57 +835,57 @@
   - 📖: The best way to learn from long videos
 
 - [latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm)
-  - ⭐: 4,779
+  - ⭐: 4,780
   - 📖: Open-source observability for AI agents. Find where your agents fail, dispatch your coding agent to fix it, and verify the fix against real traces.
   - 💡: `agent-monitoring` `agent-observability` `ai-error-monitor` `ai-monitoring` `ai-observability` `llm-error-tracing` `llm-observability` `llm-tools`
 
 - [kokonut-labs/kokonutui](https://github.com/kokonut-labs/kokonutui)
-  - ⭐: 2,514
-  - 📖: 100+ open-source React components for AI chat and agents. Tailwind CSS, Motion, shadcn/ui. Install with the shadcn CLI or MCP.
-  - 💡: `agents` `ai` `ai-components` `ai-sdk` `chat-ui` `components` `framer-motion` `library` `motion` `nextjs` `react` `react-components` `shadcn-registry` `shadcn-ui` `tailwindcss` `vercel`
+  - ⭐: 2,546
+  - 📖: 200+ UI and AI components for building apps with Claude, ChatGPT or any AI Agents
+  - 💡: `agents` `ai` `ai-components` `ai-sdk` `chat-ui` `chatgpt` `claude-code` `component-library` `components` `motion` `nextjs` `react` `react-components` `shadcn-registry` `shadcn-ui` `tailwindcss` `ui-library`
 
 - [librepods-org/librepods](https://github.com/librepods-org/librepods)
-  - ⭐: 31,351
+  - ⭐: 31,484
   - 📖: AirPods liberated from Apple's ecosystem.
   - 💡: `accessiblity` `airpods` `android` `battery-monitor` `conversational-awareness` `ear-detection` `hearing-aid` `hearing-aids` `linux` `reverse-engineering`
 
 - [tiny-craft/tiny-rdm](https://github.com/tiny-craft/tiny-rdm)
-  - ⭐: 13,200
+  - ⭐: 13,199
   - 📖: Tiny RDM (Tiny Redis Desktop Manager) - A modern, colorful, super lightweight Redis GUI client for Mac, Windows, and Linux. It also provides a web version that can be deployed via Docker.
   - 💡: `go` `golang` `icon-pack` `naive-ui` `redis` `redis-client` `redis-desktop` `redis-gui` `redis-manager` `redis-web` `vue` `wails` `wails-app` `web-view`
 
 - [itskovacs/trip](https://github.com/itskovacs/trip)
-  - ⭐: 1,980
+  - ⭐: 1,988
   - 📖: 🗺️ Minimalist POI Map Tracker and Trip Planner. Self-hosted.
   - 💡: `map` `map-visualization` `points-of-interest` `selfhosted` `travel` `travel-app` `trip` `trip-planner` `trip-planning` `trips` `wanderlog` `wanderlust`
 
 - [mangiucugna/json_repair](https://github.com/mangiucugna/json_repair)
-  - ⭐: 5,150
+  - ⭐: 5,152
   - 📖: Repair malformed JSON from LLMs, APIs, logs, and user input in Python.
   - 💡: `cli` `json` `json-repair` `json-schema` `llm` `llm-output` `malformed-json` `parser` `pydantic` `python` `streaming` `structured-output`
 
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
-  - ⭐: 80,964
+  - ⭐: 81,065
   - 📖: 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
   - 💡: `agent` `agents` `ai-agents` `chatgpt` `deep-learning` `generative-ai` `language-model` `llms` `openai` `prompt-engineering` `rag`
 
 - [iyinchao/liquid-glass-studio](https://github.com/iyinchao/liquid-glass-studio)
-  - ⭐: 906
+  - ⭐: 930
   - 📖: 🔮 The Ultimate Apple Liquid Glass UI — Recreated for the Web, powered by WebGL2 & WebGPU
   - 💡: `glsl` `liquid-glass` `liquid-glass-effect` `liquidglass` `react` `shader` `webgl` `webgl2` `webgpu`
 
 - [chatboxai/chatbox](https://github.com/chatboxai/chatbox)
-  - ⭐: 42,835
+  - ⭐: 42,894
   - 📖: Powerful AI Client
   - 💡: `assistant` `chatbot` `chatgpt` `claude` `claude-code` `copilot` `deepseek` `gemini` `gpt` `gpt-5` `ollama` `openai`
 
 - [easychen/openai-api-proxy](https://github.com/easychen/openai-api-proxy)
-  - ⭐: 1,601
+  - ⭐: 1,600
   - 📖: 一行Docker命令部署的 OpenAI/GPT API代理，支持SSE流式返回、腾讯云函数 。Simple proxy for OpenAi api via a one-line docker command
   - 💡: `gpt-3` `openai` `proxy`
 
 - [shadcnblocks/kibo](https://github.com/shadcnblocks/kibo)
-  - ⭐: 4,013
+  - ⭐: 4,017
   - 📖: A custom registry of composable, accessible and extensible components designed for use with shadcn/ui. Free and open source, forever.
   - 💡: `accessible` `components` `composable` `react` `shadcn-ui` `typescript` `ui`
 
@@ -879,34 +894,34 @@
   - 📖: The ultimate pasteboard debugger for macOS developers.
 
 - [lihaoyun6/AirBattery](https://github.com/lihaoyun6/AirBattery)
-  - ⭐: 3,015
+  - ⭐: 3,018
   - 📖: Get the battery usage of all your devices on your Mac and put them on the Dock / Menu Bar / Widget! && 在Mac上获取你所有设备的电量信息并显示在Dock / 状态栏 / 小组件上!
 
 - [hujiulong/gcoord](https://github.com/hujiulong/gcoord)
-  - ⭐: 3,329
+  - ⭐: 3,330
   - 📖: 地理坐标系转换工具
   - 💡: `bd-09` `gcj-02` `geojson` `javascript` `map` `wgs84`
 
 - [wickenico/WailBrew](https://github.com/wickenico/WailBrew)
-  - ⭐: 2,883
+  - ⭐: 2,896
   - 📖: A modern, native Homebrew GUI for macOS to install, update and manage packages, casks and services. An open-source Cakebrew alternative.
   - 💡: `apple` `brew` `cakebrew-alternative` `go` `gui` `homebrew` `homebrew-cask` `homebrew-formula` `homebrew-gui` `macos` `macos-app` `package-manager` `react` `tailwindcss` `typescript` `wails`
 
 - [typeorm/typeorm](https://github.com/typeorm/typeorm)
-  - ⭐: 36,714
+  - ⭐: 36,744
   - 📖: TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.
   - 💡: `active-record` `cockroachdb` `data-mapper` `database` `hacktoberfest` `javascript` `mariadb` `mysql` `orm` `postgresql` `sqlite` `sqlserver` `typeorm` `typescript`
 
 - [patrickmineault/ismyblue](https://github.com/patrickmineault/ismyblue)
-  - ⭐: 265
+  - ⭐: 266
   - 📖: Is my blue your blue?
 
 - [Done-0/fuck-u-code](https://github.com/Done-0/fuck-u-code)
-  - ⭐: 7,316
+  - ⭐: 7,315
   - 📖: Legacy-Mess Detector – assess the “legacy-mess level” of your code and output a beautiful report
 
 - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)
-  - ⭐: 374,275
+  - ⭐: 374,743
   - 📖: Interactive roadmaps, guides and other educational content to help developers grow in their careers.
   - 💡: `angular-roadmap` `backend-roadmap` `blockchain-roadmap` `computer-science` `dba-roadmap` `developer-roadmap` `devops-roadmap` `frontend-roadmap` `go-roadmap` `java-roadmap` `javascript-roadmap` `nodejs-roadmap` `python-roadmap` `qa-roadmap` `react-roadmap` `roadmap` `software-architect-roadmap` `vue-roadmap`
 
@@ -921,7 +936,7 @@
   - 💡: `carousel` `marquee` `react` `react-component` `reactjs` `slider` `ticker`
 
 - [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide)
-  - ⭐: 41,188
+  - ⭐: 41,337
   - 📖: A smarter cd command. Supports all major shells.
   - 💡: `autojump` `bash` `cli` `command-line` `command-line-tool` `elvish` `fasd` `fish` `fish-shell` `fzf` `hacktoberfest` `jump` `nushell` `powershell` `rust` `shell` `xonsh` `xontrib` `z` `zsh`
 
@@ -931,12 +946,12 @@
   - 💡: `astro` `cloudflare` `hacktoberfest` `url-longener` `url-shortener`
 
 - [miantiao-me/hacker-podcast](https://github.com/miantiao-me/hacker-podcast)
-  - ⭐: 2,613
+  - ⭐: 2,616
   - 📖: 一个基于 AI 的 Hacker News 中文播客项目，每天自动抓取 Hacker News 热门文章，通过 AI 生成中文总结并转换为播客内容。
   - 💡: `ai` `ai-agent` `ai-workflow` `cloudflare` `cloudflare-workers` `cloudflare-workflows` `hacker-news` `nextjs`
 
 - [volta-cli/volta](https://github.com/volta-cli/volta)
-  - ⭐: 13,051
+  - ⭐: 13,048
   - 📖: Volta: JS Toolchains as Code. ⚡
   - 💡: `node` `nodejs` `package-manager`
 
@@ -946,22 +961,22 @@
   - 💡: `ai` `ai-client` `sshai`
 
 - [everywall/ladder](https://github.com/everywall/ladder)
-  - ⭐: 9,489
+  - ⭐: 9,500
   - 📖: Selfhosted alternative to 12ft.io. and 1ft.io. Proxy to remove CORS headers and modify HTML
   - 💡: `bypass` `cors` `cors-proxy` `paywall` `paywall-blocker` `paywall-bypasser`
 
 - [umputun/remark42](https://github.com/umputun/remark42)
-  - ⭐: 5,665
+  - ⭐: 5,670
   - 📖: comment engine
   - 💡: `comment-system` `commenting` `commenting-engines` `comments-widget` `privacy` `remark42` `self-hosted`
 
 - [sveinbjornt/Platypus](https://github.com/sveinbjornt/Platypus)
-  - ⭐: 3,473
+  - ⭐: 3,470
   - 📖: Create native macOS applications from command line scripts.
   - 💡: `application` `cocoa` `command-line-app` `gui-application` `macos` `macos-app` `macos-application` `macos-commands` `macosx` `macosx-scripts` `native-mac-app` `objective-c` `osx` `platypus` `scripting` `scripts`
 
 - [plausible/analytics](https://github.com/plausible/analytics)
-  - ⭐: 30,201
+  - ⭐: 30,259
   - 📖: Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.
   - 💡: `analytics` `analytics-dashboard` `clickhouse` `elixir` `google-analytics` `marketing` `open-source-analytics` `phoenix` `plausible-analytics` `postgresql` `privacy` `privacy-friendly` `self-hosted` `simple-analytics` `statistics` `tailwindcss` `web-analytics` `website-analytics` `website-stats` `website-tracking`
 
@@ -970,12 +985,12 @@
   - 📖: The only AI app builder that knows backend
 
 - [hehonghui/awesome-english-ebooks](https://github.com/hehonghui/awesome-english-ebooks)
-  - ⭐: 40,634
+  - ⭐: 40,783
   - 📖: 经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新
   - 💡: `download` `ebooks` `economist` `economist-ebooks` `new-yorker` `pdf`
 
 - [Tencent/vConsole](https://github.com/Tencent/vConsole)
-  - ⭐: 17,548
+  - ⭐: 17,549
   - 📖: A lightweight, extendable front-end developer tool for mobile web page.
   - 💡: `console` `mobile` `wechat`
 
@@ -984,21 +999,21 @@
   - 📖: 世界上首个价值观纠正器，致力于纠正币圈赌徒们扭曲的价值观
 
 - [mmulet/term.everything](https://github.com/mmulet/term.everything)
-  - ⭐: 8,140
+  - ⭐: 8,137
   - 📖: Run any GUI app in the terminal❗
   - 💡: `alacritty` `cli` `foss` `iterm2` `kitty` `linux` `ssh` `terminal` `wayland` `wayland-compositor`
 
 - [FluentRead/FluentRead](https://github.com/FluentRead/FluentRead)
-  - ⭐: 11,633
+  - ⭐: 11,749
   - 📖: An open-source browser extension for bilingual translation. 一款开源的浏览器双语翻译插件。
 
 - [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
-  - ⭐: 4,041
+  - ⭐: 4,071
   - 📖: Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponsored by Vercel. Beginner-friendly with plenty of good first issues - all contributions are welcome!
   - 💡: `beginner` `beginner-friendly` `contribute` `contribution` `contributions-welcome` `first-contributions` `first-timers-only` `good-first-contribution` `good-first-issue` `good-first-pr` `hacktoberfest` `help-wanted` `japanese` `japanese-language` `language-learning` `learn-japanese` `nextjs` `open-source` `react` `up-for-grabs`
 
 - [BeaconBay/ck](https://github.com/BeaconBay/ck)
-  - ⭐: 1,775
+  - ⭐: 1,776
   - 📖: Local first semantic and hybrid BM25 grep / search tool for use by AI and humans! 
   - 💡: `grep` `grep-like` `rust` `semantic`
 
@@ -1008,26 +1023,26 @@
   - 💡: `ai` `gomoku` `gomoku-ai`
 
 - [codexu/note-gen](https://github.com/codexu/note-gen)
-  - ⭐: 13,156
+  - ⭐: 13,184
   - 📖: Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
   - 💡: `agent` `ai-notes` `knowledge-base` `knowledge-management` `llm` `local-first` `markdown` `markdown-editor` `mcp` `nextjs` `note-taking` `open-source` `personal-knowledge-management` `rag` `tauri` `webdav`
 
 - [colinhacks/zod](https://github.com/colinhacks/zod)
-  - ⭐: 44,643
+  - ⭐: 44,742
   - 📖: TypeScript-first schema validation with static type inference
   - 💡: `runtime-validation` `schema-validation` `static-types` `type-inference` `typescript`
 
 - [t3dotgg/stripe-recommendations](https://github.com/t3dotgg/stripe-recommendations)
-  - ⭐: 6,490
+  - ⭐: 6,497
   - 📖: How to implement Stripe without going mad
   - 💡: `fullstack` `nextjs` `node` `payments` `stripe` `typescript`
 
 - [t3dotgg/quickpic](https://github.com/t3dotgg/quickpic)
-  - ⭐: 1,309
+  - ⭐: 1,308
   - 📖: Turn SVGs into high resolution PNGs in 2 clicks
 
 - [SBoudrias/Inquirer.js](https://github.com/SBoudrias/Inquirer.js)
-  - ⭐: 21,649
+  - ⭐: 21,652
   - 📖: A collection of common interactive command line user interfaces.
   - 💡: `cli` `command-line` `javascript` `javascript-library` `node-js` `nodejs` `prompt` `typescript`
 
@@ -1037,7 +1052,7 @@
   - 💡: `chatgpt` `flux-kontext` `gemini-2-5-flash-image` `gpt-4o` `grok` `nano-banana`
 
 - [vadimdemedes/ink](https://github.com/vadimdemedes/ink)
-  - ⭐: 40,412
+  - ⭐: 40,432
   - 📖: 🌈 React for interactive command-line apps
   - 💡: `cli` `command-line` `flexbox` `interactive` `javascript` `react`
 
@@ -1046,7 +1061,7 @@
   - 📖: CLI tool for switching/deleting git branches.
 
 - [MatrixSeven/file-transfer-go](https://github.com/MatrixSeven/file-transfer-go)
-  - ⭐: 5,232
+  - ⭐: 5,237
   - 📖: Go/React开发的端到端webrtc的文件传输/文字传输/桌面共享，安全，隐私，数据不经过服务器。
 
 - [node-cache/node-cache](https://github.com/node-cache/node-cache)
@@ -1059,12 +1074,12 @@
   - 📖: Look for the longest chain of Japanese song titles of the format "●の○"
 
 - [nvm-sh/nvm](https://github.com/nvm-sh/nvm)
-  - ⭐: 96,518
+  - ⭐: 96,827
   - 📖: Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.
   - 💡: `bash` `install` `lts` `node` `node-js` `nodejs` `nvm` `nvmrc` `posix` `posix-compliant` `shell` `version-manager` `zsh`
 
 - [steveruizok/perfect-freehand](https://github.com/steveruizok/perfect-freehand)
-  - ⭐: 5,908
+  - ⭐: 5,915
   - 📖: Draw perfect pressure-sensitive freehand lines.
   - 💡: `drawing` `graphics` `html-canvas` `lines` `pressure` `stroke` `svg` `variable-width`
 
@@ -1074,7 +1089,7 @@
   - 💡: `art` `burger-builder` `codingchallenges` `creative-coding` `food` `javascript` `open-source` `webdev`
 
 - [spotify/basic-pitch](https://github.com/spotify/basic-pitch)
-  - ⭐: 6,278
+  - ⭐: 6,312
   - 📖: A lightweight yet powerful audio-to-MIDI converter with pitch bend detection
   - 💡: `audio` `lightweight` `machine-learning` `midi` `music` `pitch-detection` `polyphonic` `python` `transcription` `typescript`
 
@@ -1083,12 +1098,12 @@
   - 📖: 提取微信聊天记录，将其导出成HTML、Word、CSV文档永久保存，对聊天记录进行分析生成年度聊天报告
 
 - [Jasmine969/WechatVisualization](https://github.com/Jasmine969/WechatVisualization)
-  - ⭐: 149
+  - ⭐: 148
   - 📖: 对微信聊天记录进行分析和可视化
   - 💡: `data-analysis` `nlp-parsing` `visualization` `visualization-tools` `wechat`
 
 - [iizyd/SourceHanSansCN-TTF-Min](https://github.com/iizyd/SourceHanSansCN-TTF-Min)
-  - ⭐: 205
+  - ⭐: 206
   - 📖: 【字体压缩】精简版 思源字体（思源宋体，思源黑体，阿里巴巴普惠体），有 ttf、otf 版本。内含原始字体文件及方法，可进行二次精简。字体精简-SourceHanSerifCN-Regular  字体压缩
 
 - [rkusa/pdfjs](https://github.com/rkusa/pdfjs)
@@ -1097,34 +1112,34 @@
   - 💡: `browser` `javascript` `nodejs` `pdf` `pdf-generation` `pdf-merge` `pdf-report`
 
 - [bpampuch/pdfmake](https://github.com/bpampuch/pdfmake)
-  - ⭐: 12,378
+  - ⭐: 12,380
   - 📖: Client/server side PDF printing in pure JavaScript
 
 - [sorrycc/awesome-code-agents](https://github.com/sorrycc/awesome-code-agents)
-  - ⭐: 183
+  - ⭐: 184
   - 📖: 
 
 - [bytedance/flowgram.ai](https://github.com/bytedance/flowgram.ai)
-  - ⭐: 8,656
+  - ⭐: 8,666
   - 📖: FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platforms faster and simpler.
   - 💡: `ai` `automation` `coze` `data-flow` `diagram` `flow` `flowchart` `graph` `integration-framework` `javascript` `no-code` `node-based-ui` `react` `typescript` `typescript-library` `visualization` `workflow` `workflow-automation`
 
 - [AmintaCCCP/GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager)
-  - ⭐: 4,083
+  - ⭐: 4,117
   - 📖: AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking
   - 💡: `ai-powered` `bookmark-manager` `cloudflare-workers` `desktop-app` `electron` `fork-manager` `gist-client` `github-api` `github-client` `github-helper` `github-stars` `hacktoberfest` `productivity` `release-tracker` `repo-manager` `semantic-search` `star-manager` `trending-repositories`
 
 - [851235550/how-to-buy-house](https://github.com/851235550/how-to-buy-house)
-  - ⭐: 645
+  - ⭐: 646
   - 📖: 根据国家统计局资料整理房价走势
 
 - [remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs)
-  - ⭐: 41,442
+  - ⭐: 41,481
   - 📖: Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies
   - 💡: `distributed-companies` `hacktoberfest` `jobs-search` `jobsearch` `jobseeker` `remote` `remote-companies` `remote-job` `remote-work`
 
 - [hanchuanchuan/goInception](https://github.com/hanchuanchuan/goInception)
-  - ⭐: 1,742
+  - ⭐: 1,741
   - 📖: 一个集审核、执行、备份及生成回滚语句于一身的MySQL运维工具
   - 💡: `go` `inception` `tidb`
 
@@ -1134,7 +1149,7 @@
   - 💡: `ai` `llm` `mmd` `pose`
 
 - [Eugeny/tabby](https://github.com/Eugeny/tabby)
-  - ⭐: 75,945
+  - ⭐: 76,004
   - 📖: A terminal for a more modern age
   - 💡: `serial` `ssh-client` `telnet-client` `terminal` `terminal-emulators`
 
@@ -1143,18 +1158,18 @@
   - 📖: Comlink makes WebWorkers enjoyable.
 
 - [yoshiko-pg/difit](https://github.com/yoshiko-pg/difit)
-  - ⭐: 3,409
+  - ⭐: 3,421
   - 📖: A lightweight command-line tool that spins up a local web server to display Git commit diffs in a GitHub-like Files changed view
 
 - [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)
-  - ⭐: 31,349
+  - ⭐: 31,576
   - 📖: A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search
   - 💡: `bookmark-manager` `bookmarks` `bookmarks-manager` `nextjs` `react-native` `read-it-later` `self-hosted`
 
 - [oldj/SwitchHosts](https://github.com/oldj/SwitchHosts)
-  - ⭐: 27,586
+  - ⭐: 27,626
   - 📖: Switch hosts quickly!
-  - 💡: `electron` `hosts` `hostseditor` `hostsfile` `switch-hosts` `switchhosts`
+  - 💡: `hosts` `hostseditor` `hostsfile` `switch-hosts` `switchhosts` `tauri`
 
 - [stagewise-io/stagewise](https://github.com/stagewise-io/stagewise)
   - ⭐: 6,839
@@ -1162,25 +1177,25 @@
   - 💡: `agent` `agent-orchestration` `ide`
 
 - [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)
-  - ⭐: 125,799
+  - ⭐: 126,190
   - 📖: 21 Lessons, Get Started Building with Generative AI 
   - 💡: `ai` `azure` `chatgpt` `dall-e` `generative-ai` `generativeai` `gpt` `language-model` `llms` `microsoft-for-beginners` `openai` `prompt-engineering` `semantic-search` `transformers`
 
 - [LittleSound/interline-translate](https://github.com/LittleSound/interline-translate)
-  - ⭐: 45
+  - ⭐: 44
   - 📖: provides code variable name translation within VSCode.
 
 - [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows)
-  - ⭐: 57,675
+  - ⭐: 57,712
   - 📖: all of the workflows of n8n i could find (also from the site itself)
 
 - [n8n-io/n8n](https://github.com/n8n-io/n8n)
-  - ⭐: 214,910
+  - ⭐: 215,892
   - 📖: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
   - 💡: `ai` `apis` `automation` `cli` `data-flow` `development` `integration-framework` `integrations` `ipaas` `low-code` `low-code-platform` `mcp` `mcp-client` `mcp-server` `n8n` `no-code` `self-hosted` `typescript` `workflow` `workflow-automation`
 
 - [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp)
-  - ⭐: 7,349
+  - ⭐: 7,350
   - 📖: Monitor browser logs directly from Cursor and other MCP compatible IDEs.
   - 💡: `ai` `anthropic` `cursor` `mcp` `mcp-server`
 
@@ -1190,22 +1205,22 @@
   - 💡: `chrome-extension` `forwarding` `proxy` `redirect-urls` `redirecting-requests`
 
 - [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-  - ⭐: 142,690
+  - ⭐: 143,193
   - 📖: Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
   - 💡: `advanced-paste` `color-picker` `command-palette` `desktop` `fancyzones` `keyboard-manager` `microsoft-powertoys` `powerrename` `powertoys` `windows` `windows-10` `windows-11`
 
 - [VisActor/VChart](https://github.com/VisActor/VChart)
-  - ⭐: 1,863
+  - ⭐: 1,869
   - 📖: VChart, more than just a cross-platform charting library, but also an expressive data storyteller.
   - 💡: `3dchart` `canvas` `canvas2d` `chart` `charting-library` `datavisualization` `dataviz` `narrative-visualization` `plot` `react-chart` `vis` `vizualisation` `vue-chart`
 
 - [randyrants/sharpkeys](https://github.com/randyrants/sharpkeys)
-  - ⭐: 7,003
+  - ⭐: 7,008
   - 📖: SharpKeys is a utility that manages a Registry key that allows Windows to remap one key to any other key.
   - 💡: `keyboard` `keyboard-mapping` `remap` `utilities`
 
 - [timlrx/tailwind-nextjs-starter-blog](https://github.com/timlrx/tailwind-nextjs-starter-blog)
-  - ⭐: 10,545
+  - ⭐: 10,542
   - 📖: This is a Next.js, Tailwind CSS blogging starter template. Comes out of the box configured with the latest technologies to make technical writing a breeze. Easily configurable and customizable. Perfect as a replacement to existing Jekyll and Hugo individual blogs.
   - 💡: `blogging` `demo-blog` `mdx` `nextjs` `publishing` `reactjs` `tailwind-css`
 
@@ -1215,44 +1230,44 @@
   - 💡: `html` `recall`
 
 - [wojciech-kulik/FlashSpace](https://github.com/wojciech-kulik/FlashSpace)
-  - ⭐: 3,578
+  - ⭐: 3,584
   - 📖: FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡
   - 💡: `apple` `macos` `swift` `window-manager`
 
 - [dominictobias/react-image-crop](https://github.com/dominictobias/react-image-crop)
-  - ⭐: 4,110
+  - ⭐: 4,108
   - 📖: A responsive image cropping tool for React
   - 💡: `crop-image` `javascript` `react` `responsive`
 
 - [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
-  - ⭐: 18,404
+  - ⭐: 18,412
   - 📖: The agent engineering platform
 
 - [egzumer/uv-k5-firmware-custom](https://github.com/egzumer/uv-k5-firmware-custom)
-  - ⭐: 1,955
+  - ⭐: 1,957
   - 📖: A merge between https://github.com/OneOfEleven/uv-k5-firmware-custom and https://github.com/fagci/uv-k5-firmware-fagci-mod
 
 - [melink14/rikaikun](https://github.com/melink14/rikaikun)
-  - ⭐: 488
+  - ⭐: 491
   - 📖: rikaikun is a Chrome extension that helps you to read Japanese web pages by showing the reading and English definition of Japanese words when you hover over them.
   - 💡: `chrome` `chrome-extension` `japanese-dictionary` `japanese-language` `japanese-study`
 
 - [dimdenGD/OldTwitter](https://github.com/dimdenGD/OldTwitter)
-  - ⭐: 2,785
+  - ⭐: 2,792
   - 📖: Extension to return old Twitter layout from 2015 / 2018.
   - 💡: `chrome` `chrome-extension` `chromium-extension` `firefox-addon` `firefox-extension` `twitter` `twitter-client`
 
 - [takuyaa/kuromoji.js](https://github.com/takuyaa/kuromoji.js)
-  - ⭐: 1,012
+  - ⭐: 1,013
   - 📖: JavaScript implementation of Japanese morphological analyzer
 
 - [photoview/photoview](https://github.com/photoview/photoview)
-  - ⭐: 6,584
+  - ⭐: 6,583
   - 📖: Photo gallery for self-hosted personal servers
   - 💡: `docker` `exif` `gallery` `hacktoberfest` `nas` `photo` `photo-gallery` `photographers` `photography` `raw` `selfhosted`
 
 - [gnab/remark](https://github.com/gnab/remark)
-  - ⭐: 12,996
+  - ⭐: 12,992
   - 📖: A simple, in-browser, markdown-driven slideshow tool.
   - 💡: `html` `javascript` `markdown` `slideshow`
 
@@ -1262,11 +1277,11 @@
   - 💡: `analyzer` `bundle` `esbuild`
 
 - [tapio/live-server](https://github.com/tapio/live-server)
-  - ⭐: 4,569
+  - ⭐: 4,568
   - 📖: A simple development http server with live reload capability.
 
 - [TanStack/table](https://github.com/TanStack/table)
-  - ⭐: 28,747
+  - ⭐: 28,917
   - 📖: 🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table
   - 💡: `datagrid` `datagrids` `datatable` `filtering` `grid` `grouping` `hooks` `javascript` `pagination` `react` `reactjs` `solid` `solidjs` `sorting` `svelte` `sveltejs` `table` `typescript` `vue`
 
@@ -1280,17 +1295,17 @@
   - 💡: `nostr`
 
 - [FellouAI/eko](https://github.com/FellouAI/eko)
-  - ⭐: 4,965
+  - ⭐: 4,966
   - 📖: Eko (Eko Keeps Operating) - Build Production-ready Agentic Workflow with Natural Language - eko.fellou.ai
   - 💡: `agent` `agentic-ai` `agentic-ai-development` `agentic-framework` `agentic-workflow` `agents` `ai-agents` `browser-automation` `browseruse` `chain-of-thought` `computer-automation` `computeruse` `genai` `llm-agents` `llm-inference` `llmapi` `natural-language-inference` `prompt-engineering` `rag` `workflow`
 
 - [veasion/AiPPT](https://github.com/veasion/AiPPT)
-  - ⭐: 1,933
+  - ⭐: 1,932
   - 📖: AI 智能生成 PPT，通过主题/文件/网址等方式生成PPT，支持原生图表、动画、3D特效等复杂PPT的解析和渲染，支持用户自定义模板，支持智能添加动画，可在线体验。AI generates PowerPoint Presentation, Supports parsing and rendering of complex PPT features such as native charts, animations, and 3D effects.
   - 💡: `ai-powerpoint` `ai-ppt` `ai-slides` `ai-to-pptx` `gpt-ppt` `md2ppt` `ppt-generation` `ppt2json` `slide-generator` `slides`
 
 - [gitbrent/PptxGenJS](https://github.com/gitbrent/PptxGenJS)
-  - ⭐: 6,497
+  - ⭐: 6,520
   - 📖: Build PowerPoint presentations with JavaScript. Works with Node, React, web browsers, and more.
   - 💡: `es6-powerpoint` `export-to-pptx` `html-to-powerpoint` `javascript` `javascript-powerpoint` `node-powerpoint` `officejs-alternative` `powerpoint` `powerpoint-generation` `powerpoint-library` `powerpoint-presentations` `pptx` `pptxgenjs` `presentation-library` `react-powerpoint` `slide-generator` `typescript-powerpoint`
 
@@ -1304,11 +1319,11 @@
   - 📖: A watch face for Garmin Connect IQ devices
 
 - [jehna/humanify](https://github.com/jehna/humanify)
-  - ⭐: 3,322
+  - ⭐: 3,327
   - 📖: Deobfuscate Javascript code using ChatGPT
 
 - [yaolifeng0629/Awesome-independent-tools](https://github.com/yaolifeng0629/Awesome-independent-tools)
-  - ⭐: 2,501
+  - ⭐: 2,506
   - 📖: 收录独立开发、AI出海领域最新、最实用的工具与资源（Build Faster with Better Tools）
   - 💡: `awesome` `awesome-list` `awesome-resources` `dev` `developer` `developer-tools` `development` `independent` `indiehacker` `indiehackers` `tools`
 
@@ -1318,12 +1333,12 @@
   - 💡: `dotenv` `env` `secrets`
 
 - [danielpetho/fancy](https://github.com/danielpetho/fancy)
-  - ⭐: 3,374
+  - ⭐: 3,393
   - 📖: 
   - 💡: `animation` `design` `framer-motion` `motion` `tailwindcss` `ui-components`
 
 - [maojindao55/botgroup.chat](https://github.com/maojindao55/botgroup.chat)
-  - ⭐: 1,714
+  - ⭐: 1,715
   - 📖: AI机器人群聊
 
 - [DonTizi/rlama](https://github.com/DonTizi/rlama)
@@ -1335,21 +1350,21 @@
   - 📖: A 3D interactive city with a car that can be driven around, built with Three.js
 
 - [mauriciopoppe/function-plot](https://github.com/mauriciopoppe/function-plot)
-  - ⭐: 1,072
+  - ⭐: 1,073
   - 📖: A versatile 2d function plotter
   - 💡: `desmos` `evaluation-functions` `function` `function-plot` `graph` `plot` `plotter`
 
 - [mozilla/pdf.js](https://github.com/mozilla/pdf.js)
-  - ⭐: 54,313
+  - ⭐: 54,329
   - 📖: PDF Reader in JavaScript
 
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
-  - ⭐: 123,818
+  - ⭐: 124,608
   - 📖: Hunt down social media accounts by username across social networks
   - 💡: `cli` `cti` `cybersecurity` `forensics` `hacktoberfest` `information-gathering` `infosec` `linux` `osint` `pentesting` `python` `python3` `reconnaissance` `redteam` `sherlock` `tools`
 
 - [pqoqubbw/icons](https://github.com/pqoqubbw/icons)
-  - ⭐: 8,394
+  - ⭐: 8,462
   - 📖: beautifully crafted animated icons
 
 - [g21589/PPTX2HTML](https://github.com/g21589/PPTX2HTML)
@@ -1363,31 +1378,31 @@
   - 💡: `json` `parse` `parser` `powerpoint` `ppt` `ppt2json` `ppttojson` `pptx` `pptx2json` `pptxtojson`
 
 - [birobirobiro/awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui)
-  - ⭐: 20,972
+  - ⭐: 21,004
   - 📖: A curated list of awesome things related to shadcn/ui.
   - 💡: `awesome` `awesome-list` `list` `open-source` `resources` `shad` `shadcn` `shadcn-ui`
 
 - [WaniKani/WanaKana](https://github.com/WaniKani/WanaKana)
-  - ⭐: 952
+  - ⭐: 954
   - 📖: Javascript library for detecting and transforming between Hiragana, Katakana, and Romaji
 
 - [usablica/intro.js](https://github.com/usablica/intro.js)
-  - ⭐: 23,462
+  - ⭐: 23,464
   - 📖: Lightweight, user-friendly onboarding tour library
   - 💡: `cdn` `guide` `html` `introjs` `javascript` `minify` `tour` `ux`
 
 - [vercel/satori](https://github.com/vercel/satori)
-  - ⭐: 14,313
+  - ⭐: 14,337
   - 📖: Enlightened library to convert HTML and CSS to SVG
   - 💡: `css` `image` `image-generation` `image-generator` `jsx` `opengraph-images` `satori` `svg` `vercel`
 
 - [lobehub/lobehub](https://github.com/lobehub/lobehub)
-  - ⭐: 86,825
+  - ⭐: 86,999
   - 📖: 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
   - 💡: `agent` `agent-collaboration` `agent-harness` `loop-engineering` `mcp` `personal-assistant` `proactive-agent` `skills` `super-agent` `task-management`
 
 - [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist)
-  - ⭐: 9,554
+  - ⭐: 9,567
   - 📖: PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editing and presentation of PPT online. It also supports AIPPT and local PPTX file preview.
   - 💡: `ai` `aippt` `office` `office-powerpoint` `online-powerpoint` `online-ppt` `powerpoint` `ppt` `pptx` `pptx-preview` `presentation` `slide`
 
@@ -1396,7 +1411,7 @@
   - 📖: Flexible tree layout algorithm that allows for variable node sizes
 
 - [LunarBar-app/LunarBar](https://github.com/LunarBar-app/LunarBar)
-  - ⭐: 1,537
+  - ⭐: 1,543
   - 📖: A compact lunar calendar for your macOS menu bar.
   - 💡: `calendar` `lunar-calendar` `mac` `macos` `menubar` `swift`
 
@@ -1405,12 +1420,12 @@
   - 📖: Grab iOS stickers easily.
 
 - [ueberdosis/hocuspocus](https://github.com/ueberdosis/hocuspocus)
-  - ⭐: 2,702
+  - ⭐: 2,718
   - 📖: The Yjs CRDT WebSocket backend for conflict-free real-time collaboration in your app.
   - 💡: `collaborative-editing` `crdt` `prosemirror` `real-time` `self-hosted` `slatejs` `tiptap` `yjs`
 
 - [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap)
-  - ⭐: 39,356
+  - ⭐: 39,409
   - 📖: The headless rich text editor framework for web artisans.
   - 💡: `editor` `javascript` `js` `prosemirror` `react` `renderless-components` `rich-text` `tiptap` `vue` `wysiwyg` `wysiwyg-editor`
 
@@ -1419,7 +1434,7 @@
   - 📖: Converts SVG elements to PNG and other image formats while keeping CSS styles
 
 - [xxnuo/MTranServer](https://github.com/xxnuo/MTranServer)
-  - ⭐: 4,780
+  - ⭐: 4,783
   - 📖: Ultra-fast, lightweight, self-hosted offline translation server supporting NMT & LLM architectures (tailored for Firefox NMT & Hy-MT3 models), driven by a blazing-fast C++ engine and native cross-platform, multi-hardware acceleration. 极速、低资源占用、私有部署离线翻译服务器，兼容机器翻译与大语言模型双架构（当前专属适配 Firefox 机器翻译与 Hy-MT3 模型），由超高速 C++ 引擎驱动，具备原生跨平台多硬件加速能力。
 
 - [uiwjs/react-md-editor](https://github.com/uiwjs/react-md-editor)
@@ -1428,16 +1443,16 @@
   - 💡: `editor` `javascript` `markdown` `markdown-editor` `react` `react-markdown-editor` `reactjs` `textarea` `textarea-editor` `typescript`
 
 - [Sunset-Edu-Tech-Group/join-us](https://github.com/Sunset-Edu-Tech-Group/join-us)
-  - ⭐: 32
+  - ⭐: 33
   - 📖: Star this repository to join us.
 
 - [wechat-article/wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter)
-  - ⭐: 13,257
+  - ⭐: 13,268
   - 📖: 一款在线的 微信公众号文章批量下载 工具，支持导出阅读量与评论数据，无需搭建任何环境，可通过 在线网站 使用，支持 docker 私有化部署和 Cloudflare 部署。  支持下载各种文件格式，其中 HTML 格式可100%还原文章排版与样式。
   - 💡: `download` `wechat` `wechat-article` `wechat-download`
 
 - [anmol098/anmol098](https://github.com/anmol098/anmol098)
-  - ⭐: 696
+  - ⭐: 695
   - 📖: If you are forking please do not forget to star the repo
   - 💡: `awesome` `profile` `profile-readme` `readme`
 
@@ -1447,12 +1462,12 @@
   - 💡: `map` `mind` `mindmap` `react`
 
 - [xyflow/xyflow](https://github.com/xyflow/xyflow)
-  - ⭐: 39,460
+  - ⭐: 39,528
   - 📖: React Flow | Svelte Flow | Vue Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev), Svelte (https://svelteflow.dev) and Vue (https://vueflow.dev). Ready out-of-the-box and infinitely customizable.
   - 💡: `flowchart` `graph` `javascript` `node-based-ui` `react` `react-flow` `svelte` `svelte-flow` `typescript` `typescript-library` `vue` `vue-flow` `workflow`
 
 - [mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt)
-  - ⭐: 7,800
+  - ⭐: 7,805
   - 📖: A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.
   - 💡: `ai` `chatgpt` `claude` `cli` `command-line` `command-line-tool` `gpt` `llm` `prompt` `prompt-engineering` `prompt-generator` `prompt-toolkit` `rust`
 
@@ -1470,64 +1485,64 @@
   - 💡: `ai` `mindmap` `nextjs`
 
 - [dgmjs/dgmjs](https://github.com/dgmjs/dgmjs)
-  - ⭐: 1,682
+  - ⭐: 1,685
   - 📖: An infinite canvas with smart shapes
   - 💡: `canvas` `diagram` `drawing` `sketch` `whiteboard`
 
 - [canvg/canvg](https://github.com/canvg/canvg)
-  - ⭐: 3,842
+  - ⭐: 3,843
   - 📖: JavaScript SVG parser and renderer on Canvas
   - 💡: `canvas` `hacktoberfest` `javascript` `svg`
 
 - [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
-  - ⭐: 54,687
-  - 📖: Your AI workspace for models, agents, and productivity.
-  - 💡: `agent-skills` `agent-workspace` `agentic-workspace` `ai-agents` `ai-models` `ai-productivity` `ai-workspace` `computer-use` `llm` `mcp` `mcp-client` `ollama` `rag`
+  - ⭐: 54,919
+  - 📖: Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
+  - 💡: `agent-skills` `agent-workspace` `ai-assistant` `ai-automation` `ai-chat` `ai-workspace` `browser-use` `computer-use` `llm-client` `local-ai` `mcp` `mcp-client` `workflow-automation`
 
 - [alexandresanlim/Badges4-README.md-Profile](https://github.com/alexandresanlim/Badges4-README.md-Profile)
-  - ⭐: 13,642
+  - ⭐: 13,656
   - 📖: :octocat: Improve your README.md profile with these amazing badges.
   - 💡: `awesome` `awesome-list` `awesome-readme` `badge` `badges` `collection` `github` `github-pages` `github-profile` `github-profile-readme` `icon` `icons` `markdown` `profile` `readme` `readme-profile` `shield` `shields` `social` `uri`
 
 - [markdown-it/markdown-it](https://github.com/markdown-it/markdown-it)
-  - ⭐: 22,088
+  - ⭐: 22,097
   - 📖: Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed
   - 💡: `commonmark` `javascript` `markdown`
 
 - [directus/directus](https://github.com/directus/directus)
-  - ⭐: 39,031
+  - ⭐: 39,658
   - 📖: The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.
   - 💡: `api` `app` `cms` `composable` `data-visualization` `database` `directus` `graphql` `headless-cms` `javascript` `mariadb` `mssql` `mysql` `no-code` `node` `postgresql` `sql` `sqlite` `typescript` `vue`
 
 - [jamesgeorge007/github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme)
-  - ⭐: 971
+  - ⭐: 973
   - 📖: Updates README with the recent GitHub activity of a user
   - 💡: `activity` `github-action` `github-action-javascript` `github-actions` `github-workflow` `hacktoberfest` `hacktoberfest2020` `javascript` `profile-page` `profile-readme` `readme` `readme-template`
 
 - [iterativv/NostalgiaForInfinity](https://github.com/iterativv/NostalgiaForInfinity)
-  - ⭐: 3,584
+  - ⭐: 3,590
   - 📖: Trading strategy for the Freqtrade crypto bot
 
 - [i1ya/freqtrade-strategies](https://github.com/i1ya/freqtrade-strategies)
-  - ⭐: 248
+  - ⭐: 249
   - 📖: My freqtrade strategies
 
 - [ccxt/ccxt](https://github.com/ccxt/ccxt)
-  - ⭐: 45,308
+  - ⭐: 45,408
   - 📖: A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust
   - 💡: `altcoin` `api` `arbitrage` `bitcoin` `bot` `btc` `crypto` `cryptocurrencies` `cryptocurrency` `eth` `ethereum` `exchange` `invest` `library` `market-data` `memecoin` `strategy` `trade` `trading`
 
 - [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies)
-  - ⭐: 5,736
+  - ⭐: 5,758
   - 📖: Free trading strategies for Freqtrade bot
   - 💡: `bitcoin` `cryptocurrency` `freqtrade-strategies` `trading` `trading-bot` `trading-strategies`
 
 - [tauri-apps/create-tauri-app](https://github.com/tauri-apps/create-tauri-app)
-  - ⭐: 1,668
+  - ⭐: 1,669
   - 📖: Rapidly scaffold out a new tauri app project.
 
 - [upvpn/upvpn-app](https://github.com/upvpn/upvpn-app)
-  - ⭐: 438
+  - ⭐: 437
   - 📖: UpVPN is the world's first Serverless VPN. The VPN app is available for macOS, Linux, Windows, tvOS, iOS, and Android. The UpVPN service can also be used with any WireGuard-compatible client through the Web Device feature.
   - 💡: `android` `chromeos` `ios` `ipados` `linux` `macos` `raspberrypios` `serverless` `serverless-vpn` `tvos` `upvpn` `vpn` `wireguard` `wireguard-vpn`
 
@@ -1536,7 +1551,7 @@
   - 📖: 
 
 - [yamadashy/repomix](https://github.com/yamadashy/repomix)
-  - ⭐: 30,057
+  - ⭐: 30,203
   - 📖: 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.
   - 💡: `ai` `anthropic` `artificial-intelligence` `chatbot` `chatgpt` `claude` `deepseek` `developer-tools` `gemini` `genai` `generative-ai` `gpt` `javascript` `language-model` `llama` `llm` `mcp` `nodejs` `openai` `typescript`
 
@@ -1545,7 +1560,7 @@
   - 📖: Put the current date on your github profile! 
 
 - [vn7n24fzkq/github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-  - ⭐: 3,720
+  - ⭐: 3,726
   - 📖: A tool to generate your GitHub summary card for profile README
   - 💡: `github-action` `github-profile-readme` `hacktoberfest` `profile-readme` `profile-summary` `readme-stats` `star` `summary-cards` `trigger-action`
 
@@ -1555,11 +1570,11 @@
   - 💡: `flowchart` `mermaid` `mermaid-converter` `mermaidjs` `reactflow`
 
 - [d3/d3-hierarchy](https://github.com/d3/d3-hierarchy)
-  - ⭐: 1,286
+  - ⭐: 1,287
   - 📖: 2D layout algorithms for visualizing hierarchical data.
 
 - [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
-  - ⭐: 58,178
+  - ⭐: 58,504
   - 📖: Free, open source crypto trading bot
   - 💡: `algorithmic-trading` `bitcoin` `cryptocurrencies` `cryptocurrency` `freqtrade` `python` `telegram-bot` `trade` `trading-bot`
 
@@ -1569,7 +1584,7 @@
   - 💡: `formatting` `merge` `multiple` `plugin` `prettier` `prettier-plugin` `sequential`
 
 - [remarkjs/react-markdown](https://github.com/remarkjs/react-markdown)
-  - ⭐: 15,955
+  - ⭐: 15,959
   - 📖: Markdown component for React
   - 💡: `commonmark` `gfm` `markdown` `react` `remark`
 
@@ -1579,21 +1594,21 @@
   - 💡: `date-converter` `gengo` `i18n` `japan` `japanese-calendar` `japanese-date` `japanese-era` `javascript` `reiwa` `seireki` `typescript` `wareki`
 
 - [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2)
-  - ⭐: 32,764
+  - ⭐: 32,790
   - 📖: Automate the process of making money online.
   - 💡: `automation` `cli` `json` `money` `outreach` `python` `twitter` `youtube`
 
 - [moretension/duti](https://github.com/moretension/duti)
-  - ⭐: 2,156
+  - ⭐: 2,161
   - 📖: A command-line tool to select default applications for document types and URL schemes on Mac OS X
 
 - [bvaughn/react-resizable-panels](https://github.com/bvaughn/react-resizable-panels)
-  - ⭐: 5,505
+  - ⭐: 5,504
   - 📖: 
   - 💡: `group` `layout` `panel` `react` `resizable`
 
 - [o2sh/onefetch](https://github.com/o2sh/onefetch)
-  - ⭐: 12,118
+  - ⭐: 12,129
   - 📖: Command-line Git information tool
   - 💡: `cli` `command-line` `command-line-interface` `git` `rust` `tool`
 
@@ -1606,12 +1621,12 @@
   - 📖: Example of using Auth.js (NextAuth) with Convex
 
 - [nextauthjs/next-auth](https://github.com/nextauthjs/next-auth)
-  - ⭐: 28,385
+  - ⭐: 28,388
   - 📖: Authentication for the Web.
   - 💡: `auth` `authentication` `csrf` `jwt` `nextauth` `nextjs` `nodejs` `nuxt` `nuxt-auth` `oauth` `oauth2` `oidc` `react` `remix-auth` `solid-auth` `solidjs` `sveltekit` `web`
 
 - [1mrat/cursor](https://github.com/1mrat/cursor)
-  - ⭐: 240
+  - ⭐: 239
   - 📖: Repo of cursor prompts
 
 - [yukik/koyomi](https://github.com/yukik/koyomi)
@@ -1623,16 +1638,16 @@
   - 📖: ruby 向け和暦ライブラリ。和暦と標準Dateの双方向変換をサポート。全元号対応。
 
 - [OPN48/cnlunar](https://github.com/OPN48/cnlunar)
-  - ⭐: 878
+  - ⭐: 880
   - 📖: 农历，中国农历历法项目，无需数据库环境，以《钦定协纪辨方书》为核心的python3 农历、黄历、二十四节气、节假日、星次、每日凶煞、每日值神、农历建除十二神、农历每日宜忌、彭祖百忌、每日五行、二十八星宿、天干地支、农历生辰八字、时辰凶吉等开源项目。
   - 💡: `calendar` `chinese-lunar-calendar` `cnlunar` `lunar` `lunarcalendar` `python` `python3`
 
 - [auth0/node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken)
-  - ⭐: 18,181
+  - ⭐: 18,175
   - 📖: JsonWebToken implementation for node.js http://self-issued.info/docs/draft-ietf-oauth-json-web-token.html
 
 - [tldraw/tldraw-sync-cloudflare](https://github.com/tldraw/tldraw-sync-cloudflare)
-  - ⭐: 163
+  - ⭐: 164
   - 📖: Bring multiplayer mode to your tldraw canvas app. Self-hosted and powered by tldraw sync and Cloudflare Durable Objects.
 
 - [harshil1712/nextjs-r2-demo](https://github.com/harshil1712/nextjs-r2-demo)
@@ -1641,12 +1656,12 @@
   - 💡: `cloudflare` `cloudflare-r2` `storage`
 
 - [wangeditor-team/wangEditor](https://github.com/wangeditor-team/wangEditor)
-  - ⭐: 18,345
+  - ⭐: 18,337
   - 📖: wangEditor, open-source Web rich text editor 开源 Web 富文本编辑器
   - 💡: `rich-text` `rich-text-html-editor` `typescript` `wangeditor` `wysiwyg` `wysiwyg-editor`
 
 - [Unitech/pm2](https://github.com/Unitech/pm2)
-  - ⭐: 43,341
+  - ⭐: 43,351
   - 📖: Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer.
   - 💡: `command-line` `command-line-tool` `deploy` `load-balancer` `monitoring` `node` `nodejs` `pm2` `process-manager` `production`
 
@@ -1655,25 +1670,25 @@
   - 📖: This example shows how to use Resend with Next.js (App Router)
 
 - [BlueSky-07/Shuang](https://github.com/BlueSky-07/Shuang)
-  - ⭐: 1,446
+  - ⭐: 1,448
   - 📖: :pencil2: 双拼练习 
 
 - [dexie/Dexie.js](https://github.com/dexie/Dexie.js)
-  - ⭐: 14,720
+  - ⭐: 14,729
   - 📖: A Minimalistic Wrapper for IndexedDB
   - 💡: `database` `indexeddb` `javascript` `offline` `offline-storage` `storage`
 
 - [dundalek/markmap](https://github.com/dundalek/markmap)
-  - ⭐: 1,972
+  - ⭐: 1,974
   - 📖: Visualize markdown documents as mindmaps
 
 - [markmap/markmap](https://github.com/markmap/markmap)
-  - ⭐: 13,409
+  - ⭐: 13,438
   - 📖: Build mindmaps with plain text
   - 💡: `markmap` `mindmap`
 
 - [MikeKovarik/exifr](https://github.com/MikeKovarik/exifr)
-  - ⭐: 1,259
+  - ⭐: 1,262
   - 📖: 📷 The fastest and most versatile JS EXIF reading library.
   - 💡: `exif` `gps` `heic` `icc` `iptc` `jfif` `jpg` `metadata` `orientation` `parser` `photo` `png` `tiff` `xmp`
 
@@ -1683,7 +1698,7 @@
   - 💡: `doc-viewer` `file-viewer` `react-library` `reactjs`
 
 - [pmndrs/jotai](https://github.com/pmndrs/jotai)
-  - ⭐: 21,401
+  - ⭐: 21,402
   - 📖: 👻 Primitive and flexible state management for React
   - 💡: `atomic` `hacktoberfest` `management` `react` `state`
 
@@ -1692,7 +1707,7 @@
   - 📖: Promise.witResolvers() polyfill.
 
 - [TanStack/router](https://github.com/TanStack/router)
-  - ⭐: 15,482
+  - ⭐: 15,507
   - 📖: 🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more).
   - 💡: `framework` `fullstack` `javascript` `react` `route` `router` `routing` `rpc` `search` `searchparams` `server-functions` `ssr` `state-management` `typesafe` `typescript` `url`
 
@@ -1702,7 +1717,7 @@
   - 💡: `dialog` `pattern` `react` `typescript`
 
 - [zenn-dev/zenn-docs](https://github.com/zenn-dev/zenn-docs)
-  - ⭐: 101
+  - ⭐: 102
   - 📖: How to make use of zenn.dev
 
 - [jomtek/AbcQuran](https://github.com/jomtek/AbcQuran)
@@ -1711,7 +1726,7 @@
   - 💡: `flutter` `flutter-desktop` `islam` `quran` `reader` `riverpod` `streaming`
 
 - [inertiajs/inertia](https://github.com/inertiajs/inertia)
-  - ⭐: 8,213
+  - ⭐: 8,219
   - 📖: Inertia.js lets you quickly build modern single-page React, Vue and Svelte apps using classic server-side routing and controllers.
 
 - [stivoat/tailwind-fold](https://github.com/stivoat/tailwind-fold)
@@ -1728,36 +1743,36 @@
   - 📖: A Prettier plugin for Tailwind CSS that automatically sorts classes based on our recommended class order.
 
 - [guilhermerodz/input-otp](https://github.com/guilhermerodz/input-otp)
-  - ⭐: 3,280
+  - ⭐: 3,426
   - 📖: One time passcode Input. Accessible & unstyled.
   - 💡: `2fa` `input` `mfa` `otp` `otp-verification` `react`
 
 - [davidjerleke/embla-carousel](https://github.com/davidjerleke/embla-carousel)
-  - ⭐: 8,564
+  - ⭐: 8,721
   - 📖: A lightweight carousel library with fluid motion and great swipe precision.
   - 💡: `carousel` `carousel-component` `carousel-plugin` `dependency-free` `fade-slider` `javascript` `mobile` `mobile-web` `react` `slider` `slider-plugin` `slideshow` `solid` `svelte` `touch` `touch-events` `typescript` `vanilla` `vue`
 
 - [clauderic/dnd-kit](https://github.com/clauderic/dnd-kit)
-  - ⭐: 17,960
+  - ⭐: 18,139
   - 📖: The modern toolkit for building drag and drop interfaces
   - 💡: `drag` `drag-and-drop` `draggable` `droppable` `react` `sortable`
 
 - [heroui-inc/heroui](https://github.com/heroui-inc/heroui)
-  - ⭐: 31,468
+  - ⭐: 31,500
   - 📖: 🚀 Beautiful, fast and modern React UI library. (Previously NextUI)
   - 💡: `component-library` `components` `library` `reactjs`
 
 - [convex/convex-js](https://github.com/convex/convex-js)
-  - ⭐: 380
+  - ⭐: 381
   - 📖: TypeScript/JavaScript client library for Convex
   - 💡: `convex` `data-loading` `database` `javascript` `realtime-database` `typescript` `websocket`
 
 - [bluesky-social/social-app](https://github.com/bluesky-social/social-app)
-  - ⭐: 18,463
+  - ⭐: 18,484
   - 📖: The Bluesky Social application for Web, iOS, and Android
 
 - [mdo/github-buttons](https://github.com/mdo/github-buttons)
-  - ⭐: 2,899
+  - ⭐: 2,901
   - 📖: Showcase the success of any GitHub repo or user with these simple, static buttons with dynamic counts.
   - 💡: `github`
 
@@ -1772,7 +1787,7 @@
   - 💡: `yjs` `yjs-provider`
 
 - [iina/iina](https://github.com/iina/iina)
-  - ⭐: 47,632
+  - ⭐: 47,751
   - 📖: The modern video player for macOS.
   - 💡: `hacktoberfest` `macos` `mpv` `swift` `video` `video-player`
 
@@ -1782,12 +1797,12 @@
   - 💡: `yjs` `yjs-database`
 
 - [jamsocket/y-sweet](https://github.com/jamsocket/y-sweet)
-  - ⭐: 1,027
+  - ⭐: 1,029
   - 📖: A realtime CRDT-based document store, backed by S3.
   - 💡: `crdt` `multiplayer` `yjs`
 
 - [websockets/wscat](https://github.com/websockets/wscat)
-  - ⭐: 2,794
+  - ⭐: 2,795
   - 📖: WebSocket cat
 
 - [HaochuanDeng/Radio-Controlled-Clock_BPC-China](https://github.com/HaochuanDeng/Radio-Controlled-Clock_BPC-China)
@@ -1805,12 +1820,12 @@
   - 💡: `bilibili` `googleai` `machinelearning` `mediapipe` `nextjs`
 
 - [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe)
-  - ⭐: 38,271
+  - ⭐: 38,423
   - 📖: Cross-platform, customizable ML solutions for live and streaming media.
   - 💡: `android` `audio-processing` `c-plus-plus` `calculator` `computer-vision` `deep-learning` `framework` `graph-based` `graph-framework` `inference` `machine-learning` `mediapipe` `mobile-development` `perception` `pipeline-framework` `stream-processing` `video-processing`
 
 - [tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models)
-  - ⭐: 14,821
+  - ⭐: 14,817
   - 📖: Pretrained models for TensorFlow.js
 
 - [stevezease/tailwind-converter](https://github.com/stevezease/tailwind-converter)
@@ -1836,12 +1851,12 @@
   - 📖: qr code generator
 
 - [cookpete/react-player](https://github.com/cookpete/react-player)
-  - ⭐: 10,301
+  - ⭐: 10,302
   - 📖: A React component for playing a variety of URLs, including file paths, YouTube, Facebook, Twitch, SoundCloud, Streamable, Vimeo, Wistia and DailyMotion
   - 💡: `audio` `dailymotion` `dash` `facebook` `hls` `media` `player` `react` `soundcloud` `streamable` `twitch` `video` `vimeo` `wistia` `youtube`
 
 - [dropbox/dropbox-sdk-js](https://github.com/dropbox/dropbox-sdk-js)
-  - ⭐: 970
+  - ⭐: 971
   - 📖: The Official Dropbox API V2 SDK for Javascript
   - 💡: `dropbox` `dropbox-javascript-sdk` `dropbox-sdk` `dropbox-v2` `javascript` `node` `node-js` `nodejs` `sdk` `sdk-javascript` `sdk-node` `sdk-nodejs` `sdk-typescript` `typescript`
 
@@ -1850,12 +1865,12 @@
   - 📖: Simple persistent cache for Node to store arbitrary data. Can also be used as a very simple data storage.
 
 - [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements)
-  - ⭐: 3,285
+  - ⭐: 3,291
   - 📖: 🔥 A Complete List of GitHub Profile Badges and Achievements 🔥
   - 💡: `achievement` `achievements` `badge` `badges` `display` `earn` `extraordinaire` `galaxy-brain` `github` `heart-on-your-sleeve` `list` `open-sourcerer` `pair-extraordinaire` `profile` `profile-readme` `readme` `source` `starstruck` `stats` `universe`
 
 - [psoho/fast-poster](https://github.com/psoho/fast-poster)
-  - ⭐: 1,066
+  - ⭐: 1,068
   - 📖: 🔥🔥🔥 fastposter海报生成器,图片生成器,电商海报编辑器,海报设计器,电商图片合成,海报开发。生成朋友圈分享海报并生成图片，二维码海报，图片海报，图片合成，二维码推广海报，支持Java Python PHP Go JS 小程序。https://fastposter.net/doc/
   - 💡: `java` `php` `poster` `python` `tornado` `vue`
 
@@ -1870,12 +1885,12 @@
   - 💡: `component` `player` `react`
 
 - [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)
-  - ⭐: 99,250
+  - ⭐: 99,329
   - 📖: A utility-first CSS framework for rapid UI development.
   - 💡: `css` `css-framework` `functional-css` `postcss` `responsive` `tailwindcss` `utility-classes`
 
 - [f/prompts.chat](https://github.com/f/prompts.chat)
-  - ⭐: 180,497
+  - ⭐: 181,743
   - 📖: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
   - 💡: `ai` `artificial-intelligence` `awesome-list` `chatgpt` `chatgpt-prompts` `claude` `gemini` `gpt` `gpt-4` `llm` `machine-learning` `nextjs` `open-source` `openai` `prompt-engineering` `prompts` `prompts-chat` `typescript`
 
@@ -1895,7 +1910,7 @@
   - 💡: `exif` `javascript`
 
 - [terkelg/prompts](https://github.com/terkelg/prompts)
-  - ⭐: 9,307
+  - ⭐: 9,309
   - 📖: ❯ Lightweight, beautiful and user-friendly interactive prompts
   - 💡: `choice` `cli` `command-line` `interface` `nodejs` `prompt` `prompter` `prompts`
 
@@ -1910,12 +1925,12 @@
   - 💡: `devto` `react` `reactjs` `sdk` `video` `videocalling` `webrtc`
 
 - [clerk/javascript](https://github.com/clerk/javascript)
-  - ⭐: 1,792
+  - ⭐: 1,793
   - 📖: Official JavaScript repository for Clerk authentication
   - 💡: `astro` `auth` `authentication` `expo` `express` `fastify` `javascript` `jwt` `jwt-authentication` `next` `nextjs` `nodejs` `nuxt` `react` `react-router` `tanstack` `vue`
 
 - [lucide-icons/lucide](https://github.com/lucide-icons/lucide)
-  - ⭐: 26,671
+  - ⭐: 26,831
   - 📖: Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. 
   - 💡: `feather-icons` `figma` `icons` `react` `svg` `svg-icons` `svgs` `ui-components` `ui-design` `vue`
 
@@ -1925,41 +1940,41 @@
   - 💡: `nuxt`
 
 - [palxiao/poster-design](https://github.com/palxiao/poster-design)
-  - ⭐: 5,078
+  - ⭐: 5,092
   - 📖: 迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various scenarios like generate posters, making design easier!
   - 💡: `ai` `ai-tools` `canvas` `design` `image` `moveable` `nodejs` `poster` `puppeteer` `vue3`
 
 - [remotion-dev/remotion](https://github.com/remotion-dev/remotion)
-  - ⭐: 80,798
+  - ⭐: 82,169
   - 📖: 🎥      Make videos programmatically with React
   - 💡: `javascript` `react` `video`
 
 - [ai/nanoid](https://github.com/ai/nanoid)
-  - ⭐: 27,148
+  - ⭐: 27,150
   - 📖: A tiny (118 bytes), secure, URL-friendly, unique string ID generator for JavaScript
 
 - [lukevella/rallly](https://github.com/lukevella/rallly)
-  - ⭐: 5,411
+  - ⭐: 5,416
   - 📖: Rallly is an open-source scheduling and collaboration tool designed to make organizing events and meetings easier.
   - 💡: `i18next` `next-auth` `nextjs` `postgresql` `prisma` `react-email` `t3-stack` `tailwindcss` `trpc` `turborepo` `typescript` `zod`
 
 - [supertokens/supertokens-core](https://github.com/supertokens/supertokens-core)
-  - ⭐: 15,341
+  - ⭐: 15,340
   - 📖: Open source alternative to Auth0 / Firebase Auth / AWS Cognito 
   - 💡: `auth0` `authentication` `aws-cognito` `email-password` `email-password-login` `firebase-auth` `hacktoberfest` `java` `keycloak` `login` `oauth` `password` `passwordless` `passwordless-authentication` `passwordless-login` `session-management` `signin` `social-login` `supertokens`
 
 - [caddyserver/caddy](https://github.com/caddyserver/caddy)
-  - ⭐: 80,331
+  - ⭐: 80,578
   - 📖: Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
   - 💡: `acme` `automatic-https` `caddy` `caddyfile` `go` `golang` `http` `http-server` `http3` `https` `privacy` `reverse-proxy` `security` `tls` `web-server`
 
 - [radix-ui/themes](https://github.com/radix-ui/themes)
-  - ⭐: 8,945
+  - ⭐: 8,950
   - 📖: Radix Themes is an open-source component library optimized for fast development, easy maintenance, and accessibility. Maintained by @workos.
   - 💡: `accessibility` `colors` `component-library` `design-systems` `radix-ui` `react` `theme-development` `themes` `ui` `ui-components` `ui-kit`
 
 - [panva/jose](https://github.com/panva/jose)
-  - ⭐: 7,933
+  - ⭐: 7,951
   - 📖: JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bun, and other Web-interoperable runtimes
   - 💡: `browser` `bun` `cloudflare-workers` `deno` `jose` `jsonwebtoken` `jwa` `jwe` `jwk` `jwks` `jws` `jwt` `node`
 
@@ -1968,42 +1983,42 @@
   - 📖: Rikaichan is a popup Japanese-English/German/French/Russian dictionary tool
 
 - [tldraw/tldraw](https://github.com/tldraw/tldraw)
-  - ⭐: 51,931
+  - ⭐: 51,985
   - 📖: Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.
   - 💡: `canvas` `collaboration` `design` `diagram` `drawing` `infinite` `multiplayer` `react` `sdk` `sketch` `sync` `whiteboard`
 
 - [yjs/yjs](https://github.com/yjs/yjs)
-  - ⭐: 23,208
+  - ⭐: 23,234
   - 📖: Shared data types for building collaborative software
   - 💡: `collaboration` `collaborative-editing` `crdt` `decentralized` `offline-first` `p2p` `peer-to-peer` `realtime` `shared-editing` `yjs`
 
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui)
-  - ⭐: 131,254
+  - ⭐: 131,891
   - 📖: Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
   - 💡: `ai` `base-ui` `components` `gen-ui` `generative-ai` `generative-ui` `laravel` `nextjs` `radix-ui` `react` `react-aria` `react-aria-components` `shadcn` `tailwindcss` `tanstack` `ui` `vite`
 
 - [convex/convex-backend](https://github.com/convex/convex-backend)
-  - ⭐: 12,870
+  - ⭐: 12,886
   - 📖: The open-source reactive database for app developers
   - 💡: `backend` `convex` `database` `rust` `typescript`
 
 - [antiwork/shortest](https://github.com/antiwork/shortest)
-  - ⭐: 5,713
+  - ⭐: 5,714
   - 📖: QA via natural language AI tests
   - 💡: `anthropic` `automation` `chromium` `e2e-testing` `e2e-tests` `end-to-end-testing` `javascript` `nextjs` `playwright` `test-automation` `testing` `testing-framework` `testing-tool`
 
 - [Jezza34000/homeassistant_petkit](https://github.com/Jezza34000/homeassistant_petkit)
-  - ⭐: 332
+  - ⭐: 334
   - 📖: A full-featured Petkit experience, natively in Home Assistant
   - 💡: `airpurifier` `crystal-duo` `eversweet` `eversweet-5-mini` `eversweet-max` `feeder` `fresh-element` `hacs` `homeassistant` `homeassistant-integration` `iot` `petkit` `petkit-litter` `puramax` `purax` `purobot` `smart-feeder` `smarthome` `water-fountain` `yumshare`
 
 - [47ng/nuqs](https://github.com/47ng/nuqs)
-  - ⭐: 10,930
+  - ⭐: 10,937
   - 📖: Type-safe search params state manager for React frameworks - Like useState, but stored in the URL query string.
   - 💡: `query-params` `react` `search-params` `state-management` `type-safe` `type-safety` `url-parameters` `url-params` `url-state`
 
 - [Jaennaet/pISSStream](https://github.com/Jaennaet/pISSStream)
-  - ⭐: 1,903
+  - ⭐: 1,902
   - 📖: App that shows how full the International Space Station's urine tank is in real time, available for macOS (menu bar), iOS, watchOS and visionOS
   - 💡: `humor` `humour` `international-space-station` `ios` `macos` `metrics-gathering` `visionos` `watchos`
 
@@ -2013,26 +2028,26 @@
   - 💡: `javascript` `library` `panorama` `webgl`
 
 - [HammingDev/JumpstartKit-Doc](https://github.com/HammingDev/JumpstartKit-Doc)
-  - ⭐: 375
+  - ⭐: 374
   - 📖: 🛫 一套为被动收入打造的 iOS 应用启动模板 | A ready-to-launch iOS app template for creating passive income assets
 
 - [microsoft/markitdown](https://github.com/microsoft/markitdown)
-  - ⭐: 203,431
+  - ⭐: 205,175
   - 📖: Python tool for converting files and office documents to Markdown.
   - 💡: `autogen` `autogen-extension` `langchain` `markdown` `microsoft-office` `openai` `pdf`
 
 - [XiaoMi/ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home)
-  - ⭐: 22,474
+  - ⭐: 22,509
   - 📖: Xiaomi Home Integration for Home Assistant
   - 💡: `home-assistant` `home-assistant-integration` `miot` `miot-devices` `smart-home` `xiaomi` `xiaomi-smart-home`
 
 - [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui)
-  - ⭐: 40,818
+  - ⭐: 40,845
   - 📖: Chakra UI is a component system for building SaaS products with speed ⚡️
   - 💡: `a11y` `accessible` `ark-ui` `chakra-ui` `component` `css-in-js` `dark-mode` `design-system` `react` `react-components` `reactjs` `styled` `ui-components` `ui-library` `uikit` `wai-aria`
 
 - [SveltyCMS/SveltyCMS](https://github.com/SveltyCMS/SveltyCMS)
-  - ⭐: 328
+  - ⭐: 326
   - 📖: SveltyCMS is a headless CMS. Built with modern and lightweight SvelteKit,  This CMS is designed for speed, flexibility, and scalability. Perfect for developers looking for a fast & fully customizable CMS with minimal setup. TailwindCSS, theme and widgets allow easy expansion. 
   - 💡: `cms-backend` `drizzle-orm` `graphql` `headless` `sveltekit` `tailwindcss`
 
@@ -2042,16 +2057,16 @@
   - 💡: `nodejs` `puppeteer` `vite` `wechat`
 
 - [google/eng-practices](https://github.com/google/eng-practices)
-  - ⭐: 23,269
+  - ⭐: 23,267
   - 📖: Google's Engineering Practices documentation
 
 - [ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts)
-  - ⭐: 9,516
+  - ⭐: 9,566
   - 📖: Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.
   - 💡: `agents` `awesome` `awesome-list` `chatgpt` `context-engineering` `llm` `papers` `prompt` `prompt-engineering`
 
 - [ericchiang/pup](https://github.com/ericchiang/pup)
-  - ⭐: 8,426
+  - ⭐: 8,422
   - 📖: Parsing HTML at the command line
 
 - [mohae/deepcopy](https://github.com/mohae/deepcopy)
@@ -2060,45 +2075,45 @@
   - 💡: `deepcopy` `go`
 
 - [redis/ioredis](https://github.com/redis/ioredis)
-  - ⭐: 15,377
+  - ⭐: 15,375
   - 📖: 🚀 A robust, performance-focused, and full-featured Redis client for Node.js.
   - 💡: `nodejs` `redis` `redis-client` `redis-cluster` `redis-module` `redis-sentinel` `typescript`
 
 - [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway)
-  - ⭐: 20,019
+  - ⭐: 20,032
   - 📖: gRPC to JSON proxy generator following the gRPC HTTP spec
   - 💡: `go` `grpc` `grpc-gateway` `openapi` `rest-api` `restful-api` `swagger`
 
 - [openai/whisper](https://github.com/openai/whisper)
-  - ⭐: 115,301
+  - ⭐: 116,723
   - 📖: Robust Speech Recognition via Large-Scale Weak Supervision
 
 - [lizongying/my-tv](https://github.com/lizongying/my-tv)
-  - ⭐: 31,948
+  - ⭐: 31,950
   - 📖: 我的电视 电视直播软件，安装即可使用
   - 💡: `iptv` `my-tv` `mytv` `tv`
 
 - [tw93/MiaoYan](https://github.com/tw93/MiaoYan)
-  - ⭐: 8,907
+  - ⭐: 8,932
   - 📖: ⛷ A light, native Markdown notebook for Mac, iPhone and iPad.
   - 💡: `editor` `ios` `ipad` `latex` `local-first` `macos` `markdown` `markdown-editor` `mermaid` `notes-app` `obsidian-alternative` `swift` `typora-alternative`
 
 - [mrkai77/Loop](https://github.com/mrkai77/Loop)
-  - ⭐: 12,153
+  - ⭐: 12,168
   - 📖: Window management made elegant.
   - 💡: `macos` `macos-app` `menu` `productivity` `radial-menu` `swift` `swiftui` `window-management`
 
 - [chao325/MaoTai_GUIT](https://github.com/chao325/MaoTai_GUIT)
-  - ⭐: 2,156
+  - ⭐: 2,160
   - 📖: 天猫 TaoBao i茅台  iMatoTai JD 京东抢购、京东抢茅台 Windows 端、开箱即用无需配置环境。开发在即（开源协议采用 Apache License）
 
 - [beancount/beancount](https://github.com/beancount/beancount)
-  - ⭐: 6,329
+  - ⭐: 6,346
   - 📖: Beancount: Double-Entry Accounting from Text Files.
   - 💡: `beancount`
 
 - [rohitdhas/shittier](https://github.com/rohitdhas/shittier)
-  - ⭐: 1,801
+  - ⭐: 1,802
   - 📖: Shittier is an unconventional code formatting tool
   - 💡: `code-formatter` `prettier` `shittier`
 
@@ -2108,7 +2123,7 @@
   - 💡: `bots` `nodejs` `serverless`
 
 - [YiNNx/cmd-wrapped](https://github.com/YiNNx/cmd-wrapped)
-  - ⭐: 1,285
+  - ⭐: 1,282
   - 📖: 👩‍💻 A CLI Tool for Command Line Insights
   - 💡: `atuin` `bash` `cli` `commandline` `fish` `rust` `shell` `zsh`
 
@@ -2121,7 +2136,7 @@
   - 📖: [CVPR 2024] Official repository for "MagicAnimate: Temporally Consistent Human Image Animation using Diffusion Model"
 
 - [xsalazar/emoji-kitchen](https://github.com/xsalazar/emoji-kitchen)
-  - ⭐: 1,687
+  - ⭐: 1,686
   - 📖: 🧑‍🍳 This repository contains the source code for the website https://emojikitchen.dev and allows for quick and easy browsing of the over 100,000 supported emoji mashups as part of Google's Emoji Kitchen.
   - 💡: `emoji` `emoji-kitchen` `emojikitchen` `github-pages` `google` `react` `typescript` `vite`
 
@@ -2135,7 +2150,7 @@
   - 💡: `redux` `rxjs` `sigi` `state-management` `typescript`
 
 - [labstack/echo](https://github.com/labstack/echo)
-  - ⭐: 32,925
+  - ⭐: 32,931
   - 📖: High performance, minimalist Go web framework
   - 💡: `echo` `go` `http2` `https` `labstack-echo` `letsencrypt` `micro-framework` `microservice` `middleware` `ssl` `web` `web-framework` `websocket`
 
@@ -2153,17 +2168,17 @@
   - 📖: Classy web framework for Go
 
 - [cloudwego/hertz](https://github.com/cloudwego/hertz)
-  - ⭐: 7,421
+  - ⭐: 7,422
   - 📖: Go HTTP framework with high-performance and strong-extensibility for building micro-services.
   - 💡: `go` `http` `microservices`
 
 - [shelljs/shx](https://github.com/shelljs/shx)
-  - ⭐: 1,874
+  - ⭐: 1,873
   - 📖: Portable Shell Commands for Node
   - 💡: `bash` `shelljs` `unix`
 
 - [alibaba/lowcode-engine](https://github.com/alibaba/lowcode-engine)
-  - ⭐: 15,856
+  - ⭐: 15,853
   - 📖: An enterprise-class low-code technology stack with scale-out design / 一套面向扩展设计的企业级低代码技术体系
   - 💡: `alibaba` `low-code` `lowcode`
 
@@ -2181,7 +2196,7 @@
   - 💡: `mediapipe` `opencv` `python`
 
 - [pmndrs/zustand](https://github.com/pmndrs/zustand)
-  - ⭐: 59,147
+  - ⭐: 59,176
   - 📖: 🐻 Bear necessities for state management in React
   - 💡: `hacktoberfest` `hooks` `react` `react-context` `reactjs` `redux` `state-management`
 
@@ -2191,12 +2206,12 @@
   - 💡: `golang` `json` `json-parser`
 
 - [Schniz/fnm](https://github.com/Schniz/fnm)
-  - ⭐: 27,681
+  - ⭐: 27,728
   - 📖: 🚀 Fast and simple Node.js version manager, built in Rust
   - 💡: `hacktoberfest` `javascript` `nodejs` `nvm` `reasonml` `version`
 
 - [MochiDiffusion/MochiDiffusion](https://github.com/MochiDiffusion/MochiDiffusion)
-  - ⭐: 7,980
+  - ⭐: 7,983
   - 📖: Run Stable Diffusion on Mac natively
   - 💡: `ane` `apple` `apple-silicon` `coreml` `macos` `neural-engine` `stable-diffusion` `swift` `swiftui`
 
@@ -2211,12 +2226,12 @@
   - 💡: `artus` `artusjs` `cli` `command-line`
 
 - [notionnext-org/NotionNext](https://github.com/notionnext-org/NotionNext)
-  - ⭐: 11,965
+  - ⭐: 11,964
   - 📖: Turn your Notion workspace into a fast, customizable website. Built with Next.js + Notion API, with multi-platform deployment and no self-hosted server required.
   - 💡: `blog` `nextjs` `notion` `react` `tailwindcss` `vercel` `zeabur`
 
 - [ginuerzh/gost](https://github.com/ginuerzh/gost)
-  - ⭐: 18,296
+  - ⭐: 18,289
   - 📖: GO Simple Tunnel - a simple tunnel written in golang
   - 💡: `dns` `go` `golang` `http2` `kcp` `obfs4` `quic` `shadowsocks` `sni` `socks5` `ssh` `tls` `tunnel` `tuntap` `udp`
 
@@ -2226,26 +2241,26 @@
   - 💡: `copy` `go` `golang` `golang-package`
 
 - [deseven/iCanHazShortcut](https://github.com/deseven/iCanHazShortcut)
-  - ⭐: 424
+  - ⭐: 425
   - 📖: simple shortcut manager for macOS
   - 💡: `hotkeys` `lightweight` `macos` `productivity` `shortcut-manager` `shortcuts`
 
 - [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack)
-  - ⭐: 13,026
+  - ⭐: 13,038
   - 📖: Fast Rust-based bundler for the web with a modernized webpack API 🦀
   - 💡: `build-tool` `bundler` `compiler` `esm` `javascript` `jsx` `loaders` `module-bundler` `rspack` `rstack` `rust` `typescript` `web` `web-performance` `webpack`
 
 - [gohouse/gorose](https://github.com/gohouse/gorose)
-  - ⭐: 1,159
+  - ⭐: 1,158
   - 📖: GoRose(go orm), a mini database ORM for golang, which inspired by the famous php framwork laravle's eloquent. It will be friendly for php developer and python or ruby developer. Currently provides six major database drivers: mysql,sqlite3,postgres,oracle,mssql, Clickhouse.
   - 💡: `clickhouse` `database` `databases` `db` `eloquent` `go` `golang` `gorose` `gorose-orm` `laravel` `mssql` `orm` `php` `sql`
 
-- [nicklockwood/SwiftFormat](https://github.com/nicklockwood/SwiftFormat)
-  - ⭐: 8,977
+- [swiftformat/SwiftFormat](https://github.com/swiftformat/SwiftFormat)
+  - ⭐: 8,980
   - 📖: A command-line tool and Xcode Extension for formatting Swift code
 
 - [swiftlang/swift-evolution](https://github.com/swiftlang/swift-evolution)
-  - ⭐: 15,896
+  - ⭐: 15,899
   - 📖: This maintains proposals for changes and user-visible enhancements to the Swift Programming Language.
 
 - [alexwidua/prototypes](https://github.com/alexwidua/prototypes)
@@ -2253,17 +2268,17 @@
   - 📖: little monorepo of swiftui prototypes
 
 - [vercel/next.js](https://github.com/vercel/next.js)
-  - ⭐: 144,109
+  - ⭐: 144,168
   - 📖: The React Framework
   - 💡: `blog` `browser` `compiler` `components` `hybrid` `nextjs` `node` `react` `server-rendering` `ssg` `static` `static-site-generator` `universal` `vercel`
 
 - [realm/SwiftLint](https://github.com/realm/SwiftLint)
-  - ⭐: 19,825
+  - ⭐: 19,833
   - 📖: A tool to enforce Swift style and conventions.
   - 💡: `code-quality` `hacktoberfest` `linter` `linting` `static-analysis` `swift`
 
 - [p0deje/Maccy](https://github.com/p0deje/Maccy)
-  - ⭐: 22,763
+  - ⭐: 22,823
   - 📖: Lightweight clipboard manager for macOS
   - 💡: `clipboard-manager` `maccy` `macos`
 
@@ -2273,26 +2288,26 @@
   - 💡: `advanced` `beginner` `book` `book-series` `code-editor` `editor` `education` `intermediate` `learning` `learning-to-code` `linux` `programming` `training-materials` `training-providers` `tutorial` `unix` `vim`
 
 - [golang/go](https://github.com/golang/go)
-  - ⭐: 138,414
+  - ⭐: 138,712
   - 📖: The Go programming language
   - 💡: `go` `golang` `language` `programming-language`
 
 - [lucaong/minisearch](https://github.com/lucaong/minisearch)
-  - ⭐: 6,245
+  - ⭐: 6,257
   - 📖: Tiny and powerful JavaScript full-text search engine for browser and Node
   - 💡: `autocomplete` `autosuggestion` `edge-computing` `fulltext-search` `fuzzy-search` `javascript` `search` `search-engine` `text-search` `typo-tolerance`
 
 - [mwilliamson/mammoth.js](https://github.com/mwilliamson/mammoth.js)
-  - ⭐: 6,368
+  - ⭐: 6,372
   - 📖: Convert Word documents (.docx files) to HTML
 
 - [Clipy/Clipy](https://github.com/Clipy/Clipy)
-  - ⭐: 9,038
+  - ⭐: 9,057
   - 📖: Clipboard extension app for macOS.
   - 💡: `clipboard` `clipboard-extension` `clipmenu` `macos` `swift` `xcode`
 
 - [derailed/k9s](https://github.com/derailed/k9s)
-  - ⭐: 35,307
+  - ⭐: 35,384
   - 📖: 🐶 Kubernetes CLI To Manage Your Clusters In Style!
   - 💡: `go` `golang` `k8s` `k8s-cluster` `k9s` `kubernetes` `kubernetes-cli` `kubernetes-clusters`
 
@@ -2302,11 +2317,11 @@
   - 💡: `blazing-fast` `blazingly-fast` `ciscringe` `configurable` `fast` `hello-world` `helloworld` `memory-safety` `minimal` `rust` `rust-crate` `rust-lang` `rust-library` `rustisrewrite` `rustlang` `speed`
 
 - [CompVis/stable-diffusion](https://github.com/CompVis/stable-diffusion)
-  - ⭐: 73,629
+  - ⭐: 73,638
   - 📖: A latent text-to-image diffusion model
 
 - [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form)
-  - ⭐: 15,956
+  - ⭐: 15,957
   - 📖: A React component for building Web forms from JSON Schema.
   - 💡: `data-validation` `forms` `json` `json-schema` `react` `ui` `web`
 
@@ -2316,12 +2331,12 @@
   - 💡: `oh-my-zsh` `powerlevel9k` `zsh` `zsh-command-time`
 
 - [zsh-users/zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
-  - ⭐: 36,278
+  - ⭐: 36,285
   - 📖: Fish-like autosuggestions for zsh
   - 💡: `autocomplete` `autosuggest` `fish` `shell` `zsh` `zsh-autosuggestions`
 
 - [vercel/hyper](https://github.com/vercel/hyper)
-  - ⭐: 44,716
+  - ⭐: 44,705
   - 📖: A terminal built on web technologies
   - 💡: `css` `html` `hyper` `javascript` `linux` `macos` `react` `terminal` `terminal-emulators`
 
@@ -2330,17 +2345,17 @@
   - 📖: What if ChatGPT were a cat?
 
 - [withfig/autocomplete](https://github.com/withfig/autocomplete)
-  - ⭐: 25,205
+  - ⭐: 25,203
   - 📖: IDE-style autocomplete for your existing terminal & shell
   - 💡: `autocomplete` `bash` `cli` `fig` `fish` `hacktoberfest` `iterm2` `macos` `shell` `terminal` `typescript` `zsh`
 
 - [warpdotdev/warp](https://github.com/warpdotdev/warp)
-  - ⭐: 66,392
+  - ⭐: 66,462
   - 📖: Warp is an agentic development environment, born out of the terminal.
   - 💡: `bash` `linux` `macos` `rust` `shell` `terminal` `wasm` `zsh`
 
 - [not-an-aardvark/lucky-commit](https://github.com/not-an-aardvark/lucky-commit)
-  - ⭐: 2,000
+  - ⭐: 2,003
   - 📖: Customize your git commit hashes!
   - 💡: `git`
 
@@ -2350,32 +2365,32 @@
   - 💡: `chrome-extension` `firefox-addon` `firefox-extension` `furigana` `japanese-study` `kanji`
 
 - [Novage/p2p-media-loader](https://github.com/Novage/p2p-media-loader)
-  - ⭐: 1,749
+  - ⭐: 1,754
   - 📖: An open-source engine for P2P streaming of live and on demand video directly in a web browser HTML page
   - 💡: `bittorrent` `dash` `hls` `hlsjs` `media-playback` `mediastream` `p2p` `p2p-media-loader` `p2p-network` `peer` `player` `shaka-player` `video` `webrtc` `webtorrent`
 
 - [atelier-anchor/smiley-sans](https://github.com/atelier-anchor/smiley-sans)
-  - ⭐: 15,024
+  - ⭐: 15,032
   - 📖: 得意黑 Smiley Sans：一款在人文观感和几何特征中寻找平衡的中文黑体
   - 💡: `cjk` `cjk-font` `font` `typeface`
 
 - [rollup/plugins](https://github.com/rollup/plugins)
-  - ⭐: 3,757
+  - ⭐: 3,756
   - 📖: 🍣  The one-stop shop for official Rollup plugins
   - 💡: `plugins` `rollup` `rollup-plugins`
 
 - [highlightjs/highlight.js](https://github.com/highlightjs/highlight.js)
-  - ⭐: 25,035
+  - ⭐: 25,039
   - 📖: JavaScript syntax highlighter with language auto-detection and zero dependencies.
   - 💡: `highlighting` `javascript` `language-grammars` `syntax-highlighter` `syntax-highlighting`
 
 - [microsoft/playwright](https://github.com/microsoft/playwright)
-  - ⭐: 103,091
+  - ⭐: 103,758
   - 📖: Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. 
   - 💡: `automation` `chrome` `chromium` `e2e-testing` `electron` `end-to-end-testing` `firefox` `javascript` `playwright` `test` `test-automation` `testing` `testing-tools` `web` `webkit`
 
 - [plouc/nivo](https://github.com/plouc/nivo)
-  - ⭐: 14,153
+  - ⭐: 14,151
   - 📖: nivo provides a rich set of dataviz components, built on top of the awesome d3 and React libraries
   - 💡: `canvas` `charts` `components` `d3js` `dataviz` `isomorphic` `react` `svg`
 
@@ -2385,7 +2400,7 @@
   - 💡: `dependencies` `dependency-manager` `diff` `javascript` `javascript-tools` `node` `node-js` `node-modules` `nodejs` `package-management` `package-manager` `patch` `patcher` `postinstall`
 
 - [aws/aws-toolkit-vscode](https://github.com/aws/aws-toolkit-vscode)
-  - ⭐: 1,998
+  - ⭐: 2,000
   - 📖: Amazon Q, CodeCatalyst, Local Lambda debug, SAM/CFN syntax, ECS Terminal, AWS resources
   - 💡: `amazon` `amazon-q` `aws` `cdk` `cloudformation` `codecatalyst` `codewhisperer` `lambda` `s3` `serverless` `vscode` `vscode-extension`
 
@@ -2399,17 +2414,17 @@
   - 💡: `api` `douban` `douban-book` `doubanbook` `isbn`
 
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri)
-  - ⭐: 113,952
+  - ⭐: 114,339
   - 📖: Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
   - 💡: `app-framework` `cross-platform` `desktop` `gui` `high-performance` `mobile` `rust` `web-frontend` `webview`
 
 - [zsh-users/zsh-completions](https://github.com/zsh-users/zsh-completions)
-  - ⭐: 7,940
+  - ⭐: 7,939
   - 📖: Additional completion definitions for Zsh.
   - 💡: `completion` `shell` `zsh` `zsh-completions`
 
 - [MrGlockenspiel/activate-linux](https://github.com/MrGlockenspiel/activate-linux)
-  - ⭐: 6,069
+  - ⭐: 6,078
   - 📖: The "Activate Windows" watermark ported to Linux
 
 - [bytedance/perfsee](https://github.com/bytedance/perfsee)
@@ -2418,12 +2433,12 @@
   - 💡: `flamegraph` `frontend` `lighthouse` `performance` `performance-analysis` `react` `vue` `webpack` `webpack-bundle-analyzer`
 
 - [tailwindlabs/headlessui](https://github.com/tailwindlabs/headlessui)
-  - ⭐: 28,868
+  - ⭐: 28,878
   - 📖: Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
   - 💡: `a11y` `accessibility` `components` `headless-ui` `headlessui` `react` `tailwindcss` `vue`
 
 - [facebookarchive/codemod](https://github.com/facebookarchive/codemod)
-  - ⭐: 4,131
+  - ⭐: 4,132
   - 📖: Codemod is a tool/library to assist you with large-scale codebase refactors that can be partially automated but still require human oversight and occasional intervention. Codemod was developed at Facebook and released as open source.
 
 - [alibaba/x-render](https://github.com/alibaba/x-render)
@@ -2432,16 +2447,16 @@
   - 💡: `ant` `ant-design` `chart` `form` `formrender` `javascript` `json-schema` `list` `react` `table` `typescript` `webpack` `widget`
 
 - [tw93/Pake](https://github.com/tw93/Pake)
-  - ⭐: 64,642
+  - ⭐: 64,847
   - 📖: Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
   - 💡: `chatgpt` `claude` `cli` `desktop` `desktop-app` `electron-alternative` `gemini` `linux` `macos` `nativefier` `no-electron` `rust` `tauri` `web-to-desktop` `website-to-app` `webview` `windows` `youtube`
 
 - [snark/jumpcut](https://github.com/snark/jumpcut)
-  - ⭐: 678
+  - ⭐: 679
   - 📖: Minimalist clipboard management for macOS
 
 - [motiondivision/motion](https://github.com/motiondivision/motion)
-  - ⭐: 37,128
+  - ⭐: 37,614
   - 📖: A modern animation library for React and JavaScript
   - 💡: `animation` `animation-js` `motion` `react` `reactanimations` `spring`
 
@@ -2451,7 +2466,7 @@
   - 💡: `performance` `prefetch` `prefetcher` `speed` `web-performance`
 
 - [i18next/react-i18next](https://github.com/i18next/react-i18next)
-  - ⭐: 10,074
+  - ⭐: 10,082
   - 📖: react-i18next connects i18next to React: useTranslation and Trans in your components, the same translation files and t() as everywhere else.
   - 💡: `i18n` `i18next` `internationalization` `react` `react-native` `ssr` `translation`
 
@@ -2461,12 +2476,12 @@
   - 💡: `builder` `designable` `designer` `editor` `form` `react`
 
 - [sindresorhus/type-fest](https://github.com/sindresorhus/type-fest)
-  - ⭐: 17,583
+  - ⭐: 17,584
   - 📖: A collection of essential TypeScript types
   - 💡: `npm-package` `types` `typescript` `typescript-definitions` `utilities`
 
 - [gitui-org/gitui](https://github.com/gitui-org/gitui)
-  - ⭐: 22,749
+  - ⭐: 22,771
   - 📖: Blazing 💥 fast terminal-ui for git written in rust 🦀
   - 💡: `async` `bash` `command-line-interface` `command-line-tool` `git` `hacktoberfest` `rust` `terminal` `tui`
 
@@ -2479,26 +2494,26 @@
   - 📖: My blog archive
 
 - [pingcap/tidb](https://github.com/pingcap/tidb)
-  - ⭐: 40,862
+  - ⭐: 40,908
   - 📖: TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.
   - 💡: `agent` `agent-context` `agent-memory` `agentic` `ai` `cloud-native` `database` `distributed-database` `distributed-transactions` `go` `hacktoberfest` `htap` `memory` `mysql` `mysql-compatibility` `scale` `serverless` `sql` `tidb`
 
 - [Tencent/wujie](https://github.com/Tencent/wujie)
-  - ⭐: 5,075
+  - ⭐: 5,076
   - 📖: A micro-frontend framework based on Web Components and iframe — ultra-low cost, fast rendering, and native isolation.
   - 💡: `iframe` `micro-frontend` `react` `typescript` `vite` `vue` `web-components`
 
 - [kkndmetianya/kkndme_tianya](https://github.com/kkndmetianya/kkndme_tianya)
-  - ⭐: 19,500
+  - ⭐: 19,507
   - 📖: 天涯 kkndme 神贴聊房价
 
 - [adityatelange/hugo-PaperMod](https://github.com/adityatelange/hugo-PaperMod)
-  - ⭐: 14,096
+  - ⭐: 14,098
   - 📖:  A fast, clean, responsive Hugo theme.
   - 💡: `blog` `blog-theme` `clean` `fast` `feature-rich` `grayscale` `high-performance` `hugo` `hugo-blog-theme` `hugo-theme` `mit-license` `multilingual` `papermod` `portfolio` `theme` `well-documented`
 
 - [tonsky/FiraCode](https://github.com/tonsky/FiraCode)
-  - ⭐: 82,256
+  - ⭐: 82,263
   - 📖: Free monospaced font with programming ligatures
   - 💡: `font` `ligatures` `programming-ligatures`
 
@@ -2512,11 +2527,11 @@
   - 📖: A faster experimental wasm-based tar implementation for browsers.
 
 - [itorr/patina](https://github.com/itorr/patina)
-  - ⭐: 867
+  - ⭐: 866
   - 📖: 🤢「电子包浆」 图片做旧工具，赛博包浆虚拟器
 
 - [itorr/nbnhhsh](https://github.com/itorr/nbnhhsh)
-  - ⭐: 6,302
+  - ⭐: 6,300
   - 📖: 😩「能不能好好说话？」 拼音首字母缩写翻译工具
   - 💡: `javascript` `userscript`
 
@@ -2526,12 +2541,12 @@
   - 💡: `lycoris` `lycoris-recoil` `recoil` `sakana` `sayuri`
 
 - [video-dev/hls.js](https://github.com/video-dev/hls.js)
-  - ⭐: 17,106
+  - ⭐: 17,111
   - 📖: HLS.js is a JavaScript library that plays HLS in browsers with support for MSE.
   - 💡: `ecmascript6` `hacktoberfest` `hls` `hlsjs` `html5` `http-live-streaming` `javascript` `mediasource` `mediasource-extensions` `native-hls` `playback` `player` `stream` `streaming` `video` `video-streaming`
 
 - [samber/lo](https://github.com/samber/lo)
-  - ⭐: 21,455
+  - ⭐: 21,454
   - 📖: 💥  A Lodash-style Go library based on Go 1.18+ Generics (map, filter, contains, find...)
   - 💡: `constraints` `contract` `filterable` `foldable` `functional` `generics` `go` `golang` `lodash` `programming` `typesafe`
 
@@ -2540,7 +2555,7 @@
   - 📖: 🔧 Cli Tools for Ant Design React
 
 - [gilbarbara/react-joyride](https://github.com/gilbarbara/react-joyride)
-  - ⭐: 7,916
+  - ⭐: 7,923
   - 📖: Create guided tours in your apps
   - 💡: `joyride` `react` `react-component` `tooltip` `tour`
 
@@ -2554,17 +2569,17 @@
   - 💡: `istat` `macos` `statusbar` `swiftui` `traffic-stats`
 
 - [cloudwego/kitex](https://github.com/cloudwego/kitex)
-  - ⭐: 8,085
+  - ⭐: 8,091
   - 📖: Go RPC framework with high-performance and strong-extensibility for building micro-services.
   - 💡: `framework` `go` `grpc` `microservices` `protobuf` `rpc` `streaming` `thrift`
 
 - [bestony/logoly](https://github.com/bestony/logoly)
-  - ⭐: 7,955
+  - ⭐: 7,954
   - 📖: A Pornhub Flavour Logo Generator
   - 💡: `generator` `hacktoberfest` `logo` `pornhub` `vue`
 
 - [umijs/qiankun](https://github.com/umijs/qiankun)
-  - ⭐: 16,736
+  - ⭐: 16,737
   - 📖: 📦 🚀 Blazing fast, simple and complete solution for micro frontends.
   - 💡: `framework` `javascript` `micro-frontend` `micro-frontends` `microfrontend` `microfrontends` `microservices`
 
@@ -2573,17 +2588,17 @@
   - 📖: To test whether files and directory structure are valid with jQuery-like APIs.
 
 - [testing-library/react-testing-library](https://github.com/testing-library/react-testing-library)
-  - ⭐: 19,716
+  - ⭐: 19,718
   - 📖: 🐐 Simple and complete React DOM testing utilities that encourage good testing practices.
   - 💡: `javascript` `reactjs` `testing`
 
 - [enzymejs/enzyme](https://github.com/enzymejs/enzyme)
-  - ⭐: 19,789
+  - ⭐: 19,786
   - 📖: JavaScript Testing utilities for React
   - 💡: `assertion-library` `assertions` `ava` `chai` `enzyme` `jest` `mocha` `react` `react-components` `test` `test-runner` `test-runners` `testing` `traversal`
 
 - [pillarjs/path-to-regexp](https://github.com/pillarjs/path-to-regexp)
-  - ⭐: 8,613
+  - ⭐: 8,610
   - 📖: Turn a path string such as `/user/:name` into a regular expression
   - 💡: `expressjs` `nodejs` `path-to-regexp` `router`
 
@@ -2593,17 +2608,17 @@
   - 💡: `hook` `hooks` `javascript` `plugin` `plugins`
 
 - [microsoft/tsdoc](https://github.com/microsoft/tsdoc)
-  - ⭐: 4,979
+  - ⭐: 4,981
   - 📖: A doc comment standard for TypeScript
   - 💡: `comments` `doc-comments` `documentation` `jsdoc` `markdown` `parser` `rushstack` `specification` `syntax` `typescript`
 
 - [microsoft/rushstack](https://github.com/microsoft/rushstack)
-  - ⭐: 6,518
+  - ⭐: 6,519
   - 📖: Monorepo for tools developed by the Rush Stack community
   - 💡: `api` `api-extractor` `build` `bulk-suppressions` `eslint` `hacktoberfest` `heft` `lockfile-explorer` `monorepo` `nodejs` `orchestrator` `rush` `rushstack` `toolchain` `tsdoc` `typescript`
 
 - [wave-charts/avatar-gen](https://github.com/wave-charts/avatar-gen)
-  - ⭐: 568
+  - ⭐: 567
   - 📖: 一个随机头像生成器的纯前端实现
   - 💡: `avatar` `vue`
 
@@ -2612,12 +2627,12 @@
   - 📖: 骚话生成器生成器
 
 - [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder)
-  - ⭐: 29,738
+  - ⭐: 29,867
   - 📖: 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正
   - 💡: `android` `api` `app` `bark` `call` `chatgpt` `dingding` `forward` `mqtt` `pushdear` `pushplus` `serverchan` `sms` `smtp` `telegram` `webhook` `wechatapp`
 
 - [dicebear/dicebear](https://github.com/dicebear/dicebear)
-  - ⭐: 10,333
+  - ⭐: 10,394
   - 📖: DiceBear is an avatar library for designers and developers. 🌍
   - 💡: `api` `avataaars` `avatar` `avatar-placeholder` `avatars` `bottts` `dicebear` `figma` `pixel-art`
 
@@ -2627,22 +2642,22 @@
   - 💡: `d3js` `data-visualization` `dependency-graphs` `foo` `temporal-networks`
 
 - [isaacs/node-lru-cache](https://github.com/isaacs/node-lru-cache)
-  - ⭐: 5,926
+  - ⭐: 5,927
   - 📖: A fast cache that automatically deletes the least recently used items
   - 💡: `cache` `caching` `lru` `lru-cache` `lrucache`
 
 - [oven-sh/bun](https://github.com/oven-sh/bun)
-  - ⭐: 97,516
+  - ⭐: 97,636
   - 📖: Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
   - 💡: `bun` `bundler` `javascript` `javascriptcore` `jsx` `nodejs` `npm` `react` `rust` `rust-lang` `transpiler` `typescript`
 
 - [antvis/X6](https://github.com/antvis/X6)
-  - ⭐: 6,793
+  - ⭐: 6,802
   - 📖: 🚀 JavaScript diagramming library that uses SVG and HTML for rendering.
   - 💡: `antv` `dag` `diagram` `diagramming` `erd` `erdiagram` `flowchart` `graph` `graph-editor` `javascript` `javascript-diagramming-library` `svg` `typescript` `uml-diagram`
 
 - [Tencent/lemon-cleaner](https://github.com/Tencent/lemon-cleaner)
-  - ⭐: 6,392
+  - ⭐: 6,397
   - 📖: 腾讯柠檬清理是针对macOS系统专属制定的清理工具。主要功能包括重复文件和相似照片的识别、软件的定制化垃圾扫描、可视化的全盘空间分析、内存释放、浏览器隐私清理以及设备实时状态的监控等。重点聚焦清理功能，对上百款软件提供定制化的清理方案，提供专业的清理建议，帮助用户轻松完成一键式清理。
 
 - [bhousel/node-diff3](https://github.com/bhousel/node-diff3)
@@ -2651,12 +2666,12 @@
   - 💡: `diff` `diff3` `diffpatch` `diffutils` `hacktoberfest` `javascript` `merge`
 
 - [statelyai/xstate](https://github.com/statelyai/xstate)
-  - ⭐: 30,677
+  - ⭐: 30,710
   - 📖: State machines, statecharts, and actors for complex logic
   - 💡: `actor-model` `background-jobs` `finite-state-machine` `fsm` `interpreter` `javascript` `orchestration` `reactive` `scxml` `state` `state-machine` `state-machines` `state-management` `statechart` `statecharts` `typescript` `visualizer` `workflow` `xstate`
 
 - [fslongjin/This-repo-has-1426-stars](https://github.com/fslongjin/This-repo-has-1426-stars)
-  - ⭐: 1,411
+  - ⭐: 1,408
   - 📖: 这个仓库有1426个star，不信你试试
 
 - [blitlabs/online-json-diff](https://github.com/blitlabs/online-json-diff)
@@ -2664,12 +2679,12 @@
   - 📖: 
 
 - [hbi99/defiant.js](https://github.com/hbi99/defiant.js)
-  - ⭐: 914
+  - ⭐: 913
   - 📖: http://defiantjs.com
   - 💡: `browser` `json` `nodejs` `search` `web-worker` `xpath` `xpath-queries` `xslt`
 
 - [rome/tools](https://github.com/rome/tools)
-  - ⭐: 23,324
+  - ⭐: 23,320
   - 📖: Unified developer tools for JavaScript, TypeScript, and the web
   - 💡: `formatter` `javascript` `linter` `toolchain` `typescript`
 
@@ -2678,21 +2693,21 @@
   - 📖: A simple bundler for your delicious modules
 
 - [idank/explainshell](https://github.com/idank/explainshell)
-  - ⭐: 14,401
+  - ⭐: 14,405
   - 📖: match command-line arguments to their help text
 
 - [codezjx/netease-cloud-music-dl](https://github.com/codezjx/netease-cloud-music-dl)
-  - ⭐: 632
+  - ⭐: 634
   - 📖: Netease cloud music song downloader, with full ID3 metadata, eg: front cover image, artist name, album name, song title and so on.
   - 💡: `cloud-music` `downloader` `id3-tags` `netease`
 
 - [bigskysoftware/_hyperscript](https://github.com/bigskysoftware/_hyperscript)
-  - ⭐: 3,784
+  - ⭐: 3,785
   - 📖: a small scripting language for the web
   - 💡: `htmx` `hyperscript` `scripting-language`
 
 - [qiangmzsx/Software-Engineering-at-Google](https://github.com/qiangmzsx/Software-Engineering-at-Google)
-  - ⭐: 4,498
+  - ⭐: 4,500
   - 📖: 《Software Engineering at Google》的中英文对译版本
 
 - [DreamSaddle/MacCopier](https://github.com/DreamSaddle/MacCopier)
@@ -2706,7 +2721,7 @@
   - 💡: `flume` `javascript` `node` `react`
 
 - [jonschlinkert/is-number](https://github.com/jonschlinkert/is-number)
-  - ⭐: 292
+  - ⭐: 293
   - 📖: JavaScript/Node.js utility. Returns `true` if the value is a number or string number. Useful for checking regex match results, user input, parsed strings, etc. 
   - 💡: `float` `integer` `is` `isnan` `javascript` `jonschlinkert` `nan` `negative` `nodejs` `number` `numeric` `real` `zero`
 
@@ -2715,7 +2730,7 @@
   - 📖: Building a real-time twitter graph of your friends
 
 - [freshframework/fresh](https://github.com/freshframework/fresh)
-  - ⭐: 13,764
+  - ⭐: 13,759
   - 📖: The framework so simple, you already know it.
   - 💡: `deno` `denofresh` `fresh` `javascript` `preact` `typescript`
 
@@ -2724,16 +2739,16 @@
   - 📖: Apple Watch 心率数据采集 - Your Soul, Your Beats!
 
 - [international-explore/awesome-privacy-chinese](https://github.com/international-explore/awesome-privacy-chinese)
-  - ⭐: 491
-  - 📖: [WIP]国内隐私合规技术交流
-  - 💡: `awesome` `compliance` `gdpr` `privacy` `privacy-computing` `privacy-tools` `security`
+  - ⭐: 494
+  - 📖: Curated Chinese & global data privacy, compliance, 81 RegID v1.0 instruments (91 SHA-256 archives), and 103 live-verified active OSS privacy, PETs, AI-security & SBOM libraries
+  - 💡: `ai-governance` `awesome` `awesome-list` `china-data-compliance` `compliance` `compliance-as-code` `data-security` `gdpr` `pets` `pipl` `privacy` `privacy-computing` `privacy-engineering` `privacy-tools` `security`
 
 - [willymaps/spoke](https://github.com/willymaps/spoke)
   - ⭐: 42
   - 📖: 
 
 - [vuejs/pinia](https://github.com/vuejs/pinia)
-  - ⭐: 14,789
+  - ⭐: 14,796
   - 📖: 🍍 Intuitive, type safe, light and flexible Store for Vue using the composition api with DevTools support
   - 💡: `composition-api` `ssr` `store` `vue` `vuex`
 
@@ -2742,11 +2757,11 @@
   - 📖: :globe_with_meridians: List of all countries with names and ISO 3166-1 codes in all languages and data formats.
 
 - [zijie0/HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization)
-  - ⭐: 21,952
+  - ⭐: 21,958
   - 📖: 健康学习到150岁 - 人体系统调优不完全指南
 
 - [taichi-dev/taichi](https://github.com/taichi-dev/taichi)
-  - ⭐: 28,513
+  - ⭐: 28,518
   - 📖: Productive, portable, and performant GPU programming in Python.
   - 💡: `computer-graphics` `differentiable-programming` `gpu` `gpu-programming` `sparse-computation` `taichi`
 
@@ -2760,17 +2775,17 @@
   - 💡: `apple` `css` `edr` `hdr`
 
 - [yutto-dev/yutto](https://github.com/yutto-dev/yutto)
-  - ⭐: 2,220
+  - ⭐: 2,229
   - 📖: :ice_cube: 一个可爱且任性的 B 站视频下载器
   - 💡: `asyncio` `bangumi` `bilibili` `coroutines` `cross-platform` `danmaku` `downloader` `video`
 
 - [NvChad/NvChad](https://github.com/NvChad/NvChad)
-  - ⭐: 28,592
+  - ⭐: 28,601
   - 📖: Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience.
   - 💡: `dotfiles` `hacktoberfest` `ide` `lua` `neovim` `neovim-config` `neovim-configuration` `neovim-dotfiles` `neovim-lua` `neovim-setup` `nvchad` `nvim` `nvim-configs` `open-source` `rice` `ricing` `vim` `vimrc` `vscode`
 
 - [systemjs/systemjs](https://github.com/systemjs/systemjs)
-  - ⭐: 13,073
+  - ⭐: 13,072
   - 📖: Dynamic ES module loader
 
 - [BenjaminBini/getting-to-philosophy](https://github.com/BenjaminBini/getting-to-philosophy)
@@ -2783,7 +2798,7 @@
   - 💡: `grand-theft-auto` `gta` `gta-online` `gta5` `gtaonline` `gtav` `jpeg` `snapmatic-converter`
 
 - [vercel/ncc](https://github.com/vercel/ncc)
-  - ⭐: 9,835
+  - ⭐: 9,833
   - 📖: Compile a Node.js project into a single file. Supports TypeScript, binary addons, dynamic requires.
 
 - [namuol/cheet.js](https://github.com/namuol/cheet.js)
@@ -2801,27 +2816,27 @@
   - 💡: `easter-egg` `javascript`
 
 - [redwoodjs/graphql](https://github.com/redwoodjs/graphql)
-  - ⭐: 17,574
+  - ⭐: 17,571
   - 📖: RedwoodGraphQL
   - 💡: `apollo` `graphql` `jamstack` `prisma` `react`
 
 - [gregberge/loadable-components](https://github.com/gregberge/loadable-components)
-  - ⭐: 7,787
+  - ⭐: 7,786
   - 📖: The recommended Code Splitting library for React ✂️✨
   - 💡: `code-splitting` `dynamic-import` `react` `react-async-component` `react-loadable` `react-router` `server-side-rendering` `ssr` `webpack`
 
 - [typicode/lowdb](https://github.com/typicode/lowdb)
-  - ⭐: 22,578
+  - ⭐: 22,571
   - 📖: Simple and fast JSON database
   - 💡: `database` `electron` `embeddable` `embedded-database` `javascript` `json` `localstorage` `lodash` `nodejs` `storage`
 
 - [typicode/json-server](https://github.com/typicode/json-server)
-  - ⭐: 75,751
+  - ⭐: 75,750
   - 📖: Get a full fake REST API with zero coding in less than 30 seconds (seriously)
   - 💡: `api` `fake` `frontend` `json` `mock` `rest` `test`
 
 - [typicode/husky](https://github.com/typicode/husky)
-  - ⭐: 35,422
+  - ⭐: 35,423
   - 📖: Git hooks made easy 🐶 woof!
   - 💡: `commit` `git` `hooks` `pre-commit`
 
@@ -2831,12 +2846,12 @@
   - 💡: `custom-hook` `fetch` `react` `react-hooks` `reactjs` `suspense`
 
 - [single-spa/single-spa](https://github.com/single-spa/single-spa)
-  - ⭐: 13,882
+  - ⭐: 13,877
   - 📖: The router for easy microfrontends
   - 💡: `front-end` `javascript` `microfrontends` `microservices` `router` `single-page-applications` `single-spa`
 
 - [wfxr/forgit](https://github.com/wfxr/forgit)
-  - ⭐: 5,101
+  - ⭐: 5,100
   - 📖: :zzz: A utility tool powered by fzf for using git interactively.
   - 💡: `bash` `cli` `fish` `fzf` `git` `zsh` `zsh-plugin`
 
@@ -2846,49 +2861,49 @@
   - 💡: `configuration-file` `dotenv` `env` `environment-variables` `javascript` `node` `nodejs` `secret-management` `secret-manager` `secrets` `security-tools`
 
 - [zpao/qrcode.react](https://github.com/zpao/qrcode.react)
-  - ⭐: 4,300
+  - ⭐: 4,301
   - 📖: A <QRCode/> component for use with React.
 
 - [alibaba/formily](https://github.com/alibaba/formily)
-  - ⭐: 12,601
+  - ⭐: 12,599
   - 📖: 📱🚀 🧩 Cross Device & High Performance Normal Form/Dynamic(JSON Schema) Form/Form Builder -- Support React/React Native/Vue 2/Vue 3
   - 💡: `ant-design` `designable` `form` `form-builder` `fusion` `json-schema` `json-schema-form` `low-code` `no-code` `observable` `react` `react-form` `react-native` `reactive` `schema-form` `validator` `vue` `vue-form` `vue3`
 
 - [Evolution0/bandcamp-dl](https://github.com/Evolution0/bandcamp-dl)
-  - ⭐: 1,202
+  - ⭐: 1,203
   - 📖: Simple python script to download Bandcamp albums
 
 - [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
-  - ⭐: 79,837
+  - ⭐: 79,843
   - 📖: :zap: Dynamically generated stats for your github readmes
   - 💡: `dynamic` `profile-readme` `readme-generator` `readme-stats` `serverless`
 
 - [ascoders/weekly](https://github.com/ascoders/weekly)
-  - ⭐: 31,730
+  - ⭐: 31,731
   - 📖: 前端精读周刊。帮你理解最前沿、实用的技术。
   - 💡: `awesome` `frontend` `weekly`
 
 - [opsre/Thanks-Mirror](https://github.com/opsre/Thanks-Mirror)
-  - ⭐: 3,063
+  - ⭐: 3,062
   - 📖: 整理记录各个包管理器，系统镜像，以及常用软件的好用镜像，Thanks Mirror。     走过路过，如觉不错，麻烦点个赞👆🌟
   - 💡: `eryajf` `golang-repository` `maven-repository` `mirrored-repository` `mirrors` `pypi-mirror` `software` `yum-repos`
 
 - [type-challenges/type-challenges](https://github.com/type-challenges/type-challenges)
-  - ⭐: 48,577
+  - ⭐: 48,561
   - 📖: Collection of TypeScript type challenges with online judge
   - 💡: `challenges` `type` `type-system` `typescript`
 
 - [lulu-ls/cloud-uploader](https://github.com/lulu-ls/cloud-uploader)
-  - ⭐: 635
+  - ⭐: 634
   - 📖: 网易云音乐MAC云盘上传工具
 
 - [zonemeen/musicn](https://github.com/zonemeen/musicn)
-  - ⭐: 1,766
+  - ⭐: 1,767
   - 📖: 🎵 一个可播放及下载音乐的 Node.js 命令行工具
   - 💡: `163music` `cli` `cli-tools` `command-line` `command-line-tool` `free` `free-download` `music` `music-download` `music-downloader` `netease-cloud-music` `netease-music` `node-tool` `nodejs`
 
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
-  - ⭐: 217,367
+  - ⭐: 219,217
   - 📖: A feature-rich command-line audio/video downloader
   - 💡: `cli` `downloader` `python` `sponsorblock` `youtube-dl` `youtube-downloader` `yt-dlp`
 
@@ -2898,27 +2913,27 @@
   - 💡: `cantonese` `cantonese-language` `compiler` `programming-language` `python3` `rust-lang`
 
 - [modernweb-dev/web](https://github.com/modernweb-dev/web)
-  - ⭐: 2,464
+  - ⭐: 2,468
   - 📖: Guides, tools and libraries for modern web development.
   - 💡: `browserstack` `dev-server` `hacktoberfest` `javascript` `saucelabs` `test-runner`
 
 - [jstrieb/github-stats](https://github.com/jstrieb/github-stats)
-  - ⭐: 3,574
+  - ⭐: 3,578
   - 📖: Better GitHub statistics images for your profile, with stats from private repos too
   - 💡: `git-scraping` `github` `github-actions` `github-api` `github-stats` `profile` `readme-md` `readme-template` `statistics` `statistics-images` `stats-images` `visualizations` `zig` `ziglang`
 
 - [pomber/stargazer](https://github.com/pomber/stargazer)
-  - ⭐: 1,405
+  - ⭐: 1,406
   - 📖: Your repo reached a stars milestone? Celebrate with a video of your stargazers!
   - 💡: `github` `stars` `video`
 
 - [pd4d10/console-importer](https://github.com/pd4d10/console-importer)
-  - ⭐: 946
+  - ⭐: 947
   - 📖: Easily import JS and CSS resources from Chrome console.
   - 💡: `browser-extension` `chrome-extension` `console` `css` `javascript` `resources`
 
 - [octokit/octokit.js](https://github.com/octokit/octokit.js)
-  - ⭐: 7,886
+  - ⭐: 7,889
   - 📖: The all-batteries-included GitHub SDK for Browsers, Node.js, and Deno.
   - 💡: `github` `hacktoberfest` `javascript` `octokit` `octokit-js` `sdk`
 
@@ -2927,11 +2942,11 @@
   - 📖: RFCs for changes to React
 
 - [dennis-jiang/Front-End-Knowledges](https://github.com/dennis-jiang/Front-End-Knowledges)
-  - ⭐: 1,374
+  - ⭐: 1,372
   - 📖: 前端知识进阶
 
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)
-  - ⭐: 137,831
+  - ⭐: 138,277
   - 📖: Virtual whiteboard for sketching hand-drawn like diagrams
   - 💡: `canvas` `collaboration` `diagrams` `drawing` `hacktoberfest` `productivity` `whiteboard`
 
@@ -2940,37 +2955,37 @@
   - 📖: Automatically convert those LESS file which is not using less function to CSS.
 
 - [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget)
-  - ⭐: 11,062
+  - ⭐: 11,074
   - 📖: 把萌萌哒的看板娘抱回家 (ノ≧∇≦)ノ | Live2D widget for web platform
   - 💡: `javascript-plugin` `live2d`
 
 - [chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)
-  - ⭐: 54,916
+  - ⭐: 55,000
   - 📖: The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。
   - 💡: `chinese` `chinese-poetry` `ci` `json` `poetry` `tangshi`
 
 - [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith)
-  - ⭐: 41,391
+  - ⭐: 41,438
   - 📖: Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.
   - 💡: `admin-dashboard` `admin-panels` `app-builder` `automation` `crud` `custom-internal` `developer-tools` `gui` `gui-application` `hacktoberfest` `internal-tools` `java` `javascript` `low-code` `low-code-framework` `react` `self-hosted` `typescript` `webdevelopment` `workflows`
 
 - [vercel/turborepo](https://github.com/vercel/turborepo)
-  - ⭐: 31,501
+  - ⭐: 31,545
   - 📖: The build system for coding agents.
   - 💡: `build-system` `build-tool` `javascript` `monorepo` `typescript`
 
 - [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid)
-  - ⭐: 91,613
+  - ⭐: 91,680
   - 📖: Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown
   - 💡: `diagrams` `diagrams-as-code` `documentation` `flowchart` `javascript` `mindmap` `typescript` `uml-diagrams`
 
 - [naptha/tesseract.js](https://github.com/naptha/tesseract.js)
-  - ⭐: 38,911
+  - ⭐: 38,917
   - 📖: Pure Javascript OCR for more than 100 Languages 📖🎉🖥
   - 💡: `deep-learning` `javascript` `ocr` `tesseract` `webassembly`
 
 - [ziishaned/learn-regex](https://github.com/ziishaned/learn-regex)
-  - ⭐: 46,013
+  - ⭐: 46,001
   - 📖: Learn regex the easy way
   - 💡: `learn-regex` `regex` `regular-expression`
 
@@ -2980,11 +2995,11 @@
   - 💡: `ding` `ding-dong` `dingdong` `dong`
 
 - [made-in-common/case-police](https://github.com/made-in-common/case-police)
-  - ⭐: 1,424
+  - ⭐: 1,425
   - 📖: 🚨 Make the case correct, PLEASE!
 
 - [google/zx](https://github.com/google/zx)
-  - ⭐: 45,902
+  - ⭐: 45,896
   - 📖: A tool for writing better scripts
   - 💡: `bash` `child-process` `cli` `exec` `javascript` `nodejs` `pipe` `shell` `spawn`
 
@@ -2993,7 +3008,7 @@
   - 📖: Native access to MacOS FSEvents in Node.js
 
 - [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook)
-  - ⭐: 104,983
+  - ⭐: 105,126
   - 📖: Programmer's guide about how to cook at home.
   - 💡: `chinese` `cookbook` `cooking` `dishes` `recipes`
 
@@ -3003,25 +3018,25 @@
   - 💡: `css` `emoji` `fun` `visualization`
 
 - [Marak/colors.js](https://github.com/Marak/colors.js)
-  - ⭐: 5,156
+  - ⭐: 5,157
   - 📖: get colors in your node.js console
 
 - [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)
-  - ⭐: 21,222
+  - ⭐: 21,251
   - 📖: The most customizable typing website with a minimalistic design and a ton of features. Test yourself in various modes, track your progress and improve your speed.
   - 💡: `monkeytype` `typingtest`
 
 - [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy)
-  - ⭐: 36,243
+  - ⭐: 36,403
   - 📖: Send push notifications to your phone or desktop using PUT/POST
   - 💡: `curl` `notifications` `ntfy` `ntfysh` `pubsub` `push-notifications` `rest-api`
 
 - [mkrl/misbrands](https://github.com/mkrl/misbrands)
-  - ⭐: 9,036
+  - ⭐: 9,038
   - 📖: The world's most hated IT stickers
 
 - [ironsmile/euterpe](https://github.com/ironsmile/euterpe)
-  - ⭐: 573
+  - ⭐: 572
   - 📖: Self-hosted music streaming server 🎶 with RESTful API and Web interface. Think of it as your very own Spotify! ☁️🎧
   - 💡: `http` `listen` `mp3` `mp3player` `music` `self-hosted` `streaming` `streaming-audio`
 
@@ -3030,27 +3045,27 @@
   - 📖: 收集一些开源组织，欢迎PR补充 🎉 （字母顺序排序）
 
 - [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design)
-  - ⭐: 10,862
+  - ⭐: 10,877
   - 📖: 🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click
   - 💡: `ai-friendly` `code2design` `dark-mode` `design-system` `design2code` `designops` `designtocode` `figma-plugin` `react` `theme` `ui-libary`
 
 - [Caldis/Mos](https://github.com/Caldis/Mos)
-  - ⭐: 22,206
+  - ⭐: 22,254
   - 📖: 一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  |  A lightweight tool used to smooth scrolling and set scroll direction independently for your mouse on macOS
   - 💡: `homebrew` `macos` `mouse` `osx` `reverse` `scroll` `smooth` `smooth-scrolling` `smoothscroll` `swift`
 
 - [web-infra-dev/modern.js](https://github.com/web-infra-dev/modern.js)
-  - ⭐: 5,056
+  - ⭐: 5,054
   - 📖: A progressive web framework based on React and Rsbuild.
   - 💡: `boilerplate` `build-tool` `framework` `react` `rspack` `ssr` `web` `webpack` `website`
 
 - [clauderic/react-sortable-hoc](https://github.com/clauderic/react-sortable-hoc)
-  - ⭐: 10,874
+  - ⭐: 10,872
   - 📖: A set of higher-order components to turn any list into an animated, accessible and touch-friendly sortable list✌️
   - 💡: `drag-and-drop` `dragging` `front-end` `grid` `higher-order-component` `javascript` `react` `sortable` `sorting`
 
 - [bytedance/CodeLocator](https://github.com/bytedance/CodeLocator)
-  - ⭐: 2,172
+  - ⭐: 2,170
   - 📖: 
 
 - [git-school/visualizing-git](https://github.com/git-school/visualizing-git)
@@ -3058,7 +3073,7 @@
   - 📖: :framed_picture: Visualize how common Git operations affect the commit graph 
 
 - [hapijs/joi](https://github.com/hapijs/joi)
-  - ⭐: 21,162
+  - ⭐: 21,158
   - 📖: The most powerful data validation library for JS
   - 💡: `hapi` `javascript` `schema` `validation`
 
@@ -3078,7 +3093,7 @@
   - 💡: `webpack-plugin`
 
 - [css-modules/css-modules](https://github.com/css-modules/css-modules)
-  - ⭐: 18,046
+  - ⭐: 18,043
   - 📖: Documentation about css-modules
 
 - [WebReflection/es6-collections](https://github.com/WebReflection/es6-collections)
@@ -3090,12 +3105,12 @@
   - 📖: Implements the evolving ES6 Map specification as closely as possible
 
 - [immerjs/immer](https://github.com/immerjs/immer)
-  - ⭐: 28,993
+  - ⭐: 28,994
   - 📖: Create the next immutable state by mutating the current one
   - 💡: `immutable` `immutables` `reducer` `redux` `state-tree`
 
 - [Advanced-Frontend/Daily-Interview-Question](https://github.com/Advanced-Frontend/Daily-Interview-Question)
-  - ⭐: 27,297
+  - ⭐: 27,288
   - 📖: 我是依扬（木易杨），公众号「高级前端进阶」作者，每天搞定一道前端大厂面试题，祝大家天天进步，一年后会看到不一样的自己。
   - 💡: `css` `interview` `javascript` `react` `vue`
 
@@ -3114,12 +3129,12 @@
   - 💡: `watermark` `watermark-dom`
 
 - [utterance/utterances](https://github.com/utterance/utterances)
-  - ⭐: 9,716
+  - ⭐: 9,715
   - 📖: :crystal_ball: A lightweight comments widget built on GitHub issues
   - 💡: `blog` `comments` `comments-widget` `github` `utterances`
 
 - [antfu-collective/vitesse-webext](https://github.com/antfu-collective/vitesse-webext)
-  - ⭐: 3,371
+  - ⭐: 3,370
   - 📖: ⚡️ WebExtension Vite Starter Template
   - 💡: `vite` `vue3` `webextension`
 
@@ -3128,25 +3143,25 @@
   - 📖:  MDH Weekly 前端周刊，每周一上午 9 点发布。
 
 - [tvillarete/ipod-classic-js](https://github.com/tvillarete/ipod-classic-js)
-  - ⭐: 1,654
+  - ⭐: 1,656
   - 📖: An iPod Classic simulator that connects to Apple Music and Spotify. Built with React & Styled Components
   - 💡: `apple-music`
 
 - [lcxfs1991/blog](https://github.com/lcxfs1991/blog)
-  - ⭐: 2,176
+  - ⭐: 2,175
   - 📖: leehey's blog -- 请star或者watch
 
 - [iamkun/dayjs](https://github.com/iamkun/dayjs)
-  - ⭐: 48,617
+  - ⭐: 48,609
   - 📖: ⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API
   - 💡: `date` `date-formatting` `datetime` `dayjs` `moment` `time`
 
 - [cyrildiagne/ar-facedoodle](https://github.com/cyrildiagne/ar-facedoodle)
-  - ⭐: 548
+  - ⭐: 547
   - 📖: Doodle AR masks right from the browser with tensorflow.js
 
 - [floating-ui/floating-ui](https://github.com/floating-ui/floating-ui)
-  - ⭐: 32,981
+  - ⭐: 33,166
   - 📖: A JavaScript library to position floating elements and create interactions for them.
   - 💡: `dropdown` `hacktoberfest` `popover` `popovers` `position` `positioning` `positioning-engine` `tooltip` `tooltip-position`
 
@@ -3156,7 +3171,7 @@
   - 💡: `webpack` `webpack-cache` `webpack-plugin`
 
 - [vitejs/vite](https://github.com/vitejs/vite)
-  - ⭐: 84,623
+  - ⭐: 85,113
   - 📖: Next generation frontend tooling. It's fast!
   - 💡: `build-tool` `dev-server` `frontend` `hmr` `vite`
 
@@ -3166,12 +3181,12 @@
   - 💡: `drum-machine` `drum-sequencer` `drums` `sequencer`
 
 - [http-party/http-server](https://github.com/http-party/http-server)
-  - ⭐: 14,245
+  - ⭐: 14,240
   - 📖: A simple, zero-configuration, command-line http server
   - 💡: `command-line` `hacktoberfest` `hosting` `http` `http-server` `server` `static` `static-server`
 
 - [ecomfe/fontmin](https://github.com/ecomfe/fontmin)
-  - ⭐: 6,219
+  - ⭐: 6,218
   - 📖: Minify font seamlessly
   - 💡: `font` `fontmin` `icon-font` `subset`
 
@@ -3181,7 +3196,7 @@
   - 💡: `eot` `font-face` `opentype` `svg` `truetype` `ttf` `webfont` `woff` `woff2`
 
 - [YunYouJun/air-conditioner](https://github.com/YunYouJun/air-conditioner)
-  - ⭐: 3,459
+  - ⭐: 3,460
   - 📖: ❄️ Yun Portable Air Conditoner. 云空调，便携小空调，为你的夏日带去清凉！
   - 💡: `air-conditioner` `tool`
 
@@ -3191,17 +3206,17 @@
   - 💡: `lisp` `mal`
 
 - [react-component/field-form](https://github.com/react-component/field-form)
-  - ⭐: 1,026
+  - ⭐: 1,025
   - 📖: 📝 Performance-first React form state manager with field subscriptions, validation, lists, dependencies, and hook APIs.
   - 💡: `ant-design` `antd` `javascript` `react` `react-component`
 
 - [ant-design/ant-design](https://github.com/ant-design/ant-design)
-  - ⭐: 100,699
+  - ⭐: 100,824
   - 📖: An enterprise-class UI design language and React UI library
   - 💡: `ant-design` `antd` `design-systems` `react` `typescript` `ui-kit` `ui-library`
 
 - [ly525/luban-h5](https://github.com/ly525/luban-h5)
-  - ⭐: 6,255
+  - ⭐: 6,253
   - 📖: [WIP]en: web design tool || mobile page builder/editor || mini webflow for mobile page. zh: 类似易企秀的H5制作、建站工具、可视化搭建系统.
   - 💡: `ant-design` `design-tool` `editor` `h5` `mobile-page-maker` `page-builder` `page-editor` `page-generator` `page-maker` `strapi` `vue` `vuejs` `vuejs2` `web-design` `web-design-framework` `webflow`
 
@@ -3210,12 +3225,12 @@
   - 📖: :dizzy: track ALL the emoji
 
 - [bytedance/IconPark](https://github.com/bytedance/IconPark)
-  - ⭐: 9,026
+  - ⭐: 9,024
   - 📖: 🍎Transform an SVG icon into multiple themes, and generate React icons，Vue icons，svg icons
   - 💡: `fill` `icon` `icon-components` `icons` `multiple-themes` `stroke` `svg` `svg-icon` `vue-component` `vue-next` `vue3`
 
 - [buuing/lucky-canvas](https://github.com/buuing/lucky-canvas)
-  - ⭐: 8,770
+  - ⭐: 8,765
   - 📖: 🎖🎖🎖 基于 TS + Canvas 开发的【大转盘 / 九宫格 / 老虎机】抽奖插件，🌈 一套源码适配多端框架 JS / Vue / React / Taro / UniApp / 微信小程序等，🎨 奖品 / 文字 / 图片 / 颜色 / 按钮均可配置，支持同步 / 异步抽奖，🎯 概率前 / 后端可控，🚀 自动根据 dpr 调整清晰度适配移动端
   - 💡: `canvas` `javascript` `lucky-draw` `react` `taro` `uni-app` `vue`
 
@@ -3234,12 +3249,12 @@
   - 💡: `form` `form-validation` `forms` `javascript` `react` `solidjs` `svelte` `typescript` `validation`
 
 - [tone-row/flowchart-fun](https://github.com/tone-row/flowchart-fun)
-  - ⭐: 3,411
+  - ⭐: 3,414
   - 📖: Easily generate flowcharts and diagrams from text ⿻
   - 💡: `diagram-generator` `flowchart` `flowchart-editor` `generator` `graphs` `open-source` `react`
 
 - [bubkoo/html-to-image](https://github.com/bubkoo/html-to-image)
-  - ⭐: 7,283
+  - ⭐: 7,282
   - 📖: ✂️ Generates an image from a DOM node using HTML5 canvas and SVG.
   - 💡: `canvas` `dataurl` `dom` `image` `javascript` `picture` `screenshot` `svg`
 
@@ -3249,22 +3264,22 @@
   - 💡: `lint` `lint-markdown` `lint-md` `lint-md-cli` `markdown`
 
 - [FullHuman/purgecss](https://github.com/FullHuman/purgecss)
-  - ⭐: 8,046
+  - ⭐: 8,047
   - 📖: Remove unused CSS
   - 💡: `css` `optimization-tools` `postcss` `postcss-plugin` `purgecss` `rollup-plugin` `webpack-plugin`
 
 - [VSCodeVim/Vim](https://github.com/VSCodeVim/Vim)
-  - ⭐: 15,232
+  - ⭐: 15,230
   - 📖: :star: Vim for Visual Studio Code
   - 💡: `keybindings` `typescript` `vim` `vscode` `vscode-extension`
 
 - [pd4d10/hashmd](https://github.com/pd4d10/hashmd)
-  - ⭐: 4,344
+  - ⭐: 4,339
   - 📖: Hackable Markdown Editor and Viewer (WIP)
   - 💡: `markdown` `markdown-editor` `markdown-viewer` `svelte`
 
 - [wenyan-lang/wenyan](https://github.com/wenyan-lang/wenyan)
-  - ⭐: 20,316
+  - ⭐: 20,319
   - 📖: 文言文編程語言 A programming language for the ancient Chinese.
   - 💡: `classical-chinese` `esoteric-language` `programming-language` `wenyan-lang`
 
@@ -3274,7 +3289,7 @@
   - 💡: `es6` `javascript` `proxy` `typescript`
 
 - [rust-lang/rustlings](https://github.com/rust-lang/rustlings)
-  - ⭐: 65,129
+  - ⭐: 65,203
   - 📖: :crab: Small exercises to get you used to reading and writing Rust code!
   - 💡: `beginner-friendly` `exercises` `rust` `rustlings`
 
@@ -3284,9 +3299,9 @@
   - 💡: `cli` `data-transfer` `dht` `file-sharing` `hacktoberfest` `ipfs` `libp2p` `mdns` `pake` `peer-to-peer`
 
 - [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner)
-  - ⭐: 24,275
+  - ⭐: 24,354
   - 📖: 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers
-  - 💡: `english-learning` `typing` `typing-game` `typing-practice` `typingspeedtest`
+  - 💡: `english-learning` `language-learning` `react` `spaced-repetition` `typescript` `typing` `typing-game` `typing-practice` `typingspeedtest` `vocabulary`
 
 - [justjavac/1s](https://github.com/justjavac/1s)
   - ⭐: 548
@@ -3298,22 +3313,22 @@
   - 💡: `developer-tools` `extension` `vscode`
 
 - [evanw/esbuild](https://github.com/evanw/esbuild)
-  - ⭐: 40,283
+  - ⭐: 40,414
   - 📖: An extremely fast bundler for the web
   - 💡: `bundler` `commonjs` `compiler` `css` `esm` `javascript` `jsx` `minifier` `react` `tsx` `typescript`
 
 - [showdownjs/showdown](https://github.com/showdownjs/showdown)
-  - ⭐: 14,888
+  - ⭐: 14,883
   - 📖: A bidirectional Markdown to HTML to Markdown converter written in Javascript
   - 💡: `converter` `gfm` `html` `html-converter` `javascript` `markdown` `markdown-flavors` `markdown-parser` `showdown`
 
 - [leereilly/games](https://github.com/leereilly/games)
-  - ⭐: 25,036
+  - ⭐: 25,044
   - 📖: Archived — A list of games, add-ons, maps, etc. hosted on GitHub. Any genre. Any platform. Any engine.
   - 💡: `game` `game-development` `game-engine` `gamedev` `games` `html5-games`
 
 - [cuixiaorui/mini-vue](https://github.com/cuixiaorui/mini-vue)
-  - ⭐: 10,513
+  - ⭐: 10,510
   - 📖: 实现最简 vue3 模型( Help you learn more efficiently vue3 source code )
   - 💡: `mini-vue` `vue3-source`
 
@@ -3322,48 +3337,48 @@
   - 📖: node工程化相关实践
 
 - [LeadroyaL/pdd_3years](https://github.com/LeadroyaL/pdd_3years)
-  - ⭐: 1,714
+  - ⭐: 1,713
   - 📖: 
 
 - [tsayen/dom-to-image](https://github.com/tsayen/dom-to-image)
-  - ⭐: 10,754
+  - ⭐: 10,756
   - 📖: Generates an image from a DOM node using HTML5 canvas
   - 💡: `canvas` `css` `dom` `html` `image` `javascript` `raster` `render` `svg` `vector`
 
 - [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN)
-  - ⭐: 119,855
+  - ⭐: 119,870
   - 📖: :books: 免费的计算机编程类中文书籍，欢迎投稿
   - 💡: `android` `angular` `books` `free` `ios` `javascript` `kotlin` `pdf` `programming` `python` `react` `react-native` `swift` `vue`
 
 - [laurent22/joplin](https://github.com/laurent22/joplin)
-  - ⭐: 57,765
+  - ⭐: 57,871
   - 📖: Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.
   - 💡: `android` `dropbox` `electron` `enex-files` `evernote` `javascript` `joplin` `nextcloud` `nodejs` `note-taking` `notesnook` `obsidian` `onedrive` `react-native` `standardnotes` `synchronisation` `web-clipper` `webdav`
 
 - [reflux/refluxjs](https://github.com/reflux/refluxjs)
-  - ⭐: 5,308
+  - ⭐: 5,307
   - 📖: A simple library for uni-directional dataflow application architecture with React extensions inspired by Flux
 
 - [NateScarlet/holiday-cn](https://github.com/NateScarlet/holiday-cn)
-  - ⭐: 2,348
+  - ⭐: 2,363
   - 📖: 📅🇨🇳中国法定节假日数据 自动每日抓取国务院公告
   - 💡: `china` `crawling` `data` `holiday` `natural-language-processing`
 
 - [remix-run/history](https://github.com/remix-run/history)
-  - ⭐: 8,284
+  - ⭐: 8,282
   - 📖: Manage session history with JavaScript
 
 - [sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript)
-  - ⭐: 35,034
+  - ⭐: 35,029
   - 📖: 🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.
 
 - [MrXujiang/h5-Dooring](https://github.com/MrXujiang/h5-Dooring)
-  - ⭐: 10,012
+  - ⭐: 10,014
   - 📖: H5 Page Maker, H5 Editor, LowCode. Make H5 as easy as building blocks. | 让H5制作像搭积木一样简单, 轻松搭建H5页面, H5网站, PC端网站,LowCode平台.
   - 💡: `antd` `drag-and-drop` `h5` `h5-builder` `h5-dooring` `h5-editor` `javascript` `low-code` `low-code-framework` `low-code-platform` `lowcode` `miniprogram` `page-builder` `page-factory` `react` `react-dnd` `react-router` `site-generator` `typescript` `visual-design`
 
 - [riot/riot](https://github.com/riot/riot)
-  - ⭐: 14,925
+  - ⭐: 14,926
   - 📖: Simple and elegant component-based UI library
   - 💡: `client-side` `customelement` `customelements` `customtags` `elegant` `framework` `javascript` `lite` `minimal` `simple` `view` `webcomponents`
 
@@ -3372,27 +3387,27 @@
   - 📖: An Interactive Introduction to Fourier Transforms
 
 - [APIJSON/APIJSON](https://github.com/APIJSON/APIJSON)
-  - ⭐: 18,382
+  - ⭐: 18,383
   - 📖: 🏆 Real-Time no-code, powerful and secure ORM 🚀  providing APIs and Docs without coding by Backend, and Frontend(Client) can customize response JSONs 🏆 实时 零代码、全功能、强安全 ORM 库 🚀 后端接口和文档零代码，前端(客户端) 定制返回 JSON 的数据和结构
   - 💡: `baas` `clickhouse` `crud` `databricks` `elasticsearch` `hadoop` `hive` `influxdb` `low-code` `lowcode` `milvus` `nocode` `oracle` `postgresql` `postgresql-database` `serverless` `snowflake` `sqlserver` `tdengine` `tidb`
 
 - [liriliri/eruda](https://github.com/liriliri/eruda)
-  - ⭐: 21,272
+  - ⭐: 21,278
   - 📖: Console for mobile browsers
   - 💡: `console` `debugger` `developer-tools` `eruda` `mobile`
 
 - [sveltejs/svelte](https://github.com/sveltejs/svelte)
-  - ⭐: 90,307
+  - ⭐: 90,529
   - 📖: web development for the rest of us
   - 💡: `compiler` `template` `ui`
 
 - [emberjs/ember.js](https://github.com/emberjs/ember.js)
-  - ⭐: 22,576
+  - ⭐: 22,574
   - 📖: Ember.js - A JavaScript framework for creating ambitious web applications
   - 💡: `ember` `hacktoberfest` `javascript` `javascript-framework`
 
 - [philc/vimium](https://github.com/philc/vimium)
-  - ⭐: 27,180
+  - ⭐: 27,199
   - 📖: The hacker's browser.
 
 - [justjavac/deno_vultr](https://github.com/justjavac/deno_vultr)
@@ -3401,17 +3416,17 @@
   - 💡: `deno` `vultr`
 
 - [fkhadra/react-contexify](https://github.com/fkhadra/react-contexify)
-  - ⭐: 1,226
+  - ⭐: 1,225
   - 📖: 👌 Add a context menu to your react app with ease
   - 💡: `context-menu` `dropdown` `menu` `popup` `react` `react-component`
 
 - [react-grid-layout/react-grid-layout](https://github.com/react-grid-layout/react-grid-layout)
-  - ⭐: 22,521
+  - ⭐: 22,525
   - 📖: A draggable and resizable grid layout with responsive breakpoints, for React.
   - 💡: `drag-and-drop` `es2015` `grid` `javascript` `react` `resize`
 
 - [expressjs/express](https://github.com/expressjs/express)
-  - ⭐: 69,804
+  - ⭐: 69,960
   - 📖: Fast, unopinionated, minimalist web framework for node.
   - 💡: `express` `javascript` `nodejs` `server`
 
@@ -3421,26 +3436,26 @@
   - 💡: `skills`
 
 - [Shopify/draggable](https://github.com/Shopify/draggable)
-  - ⭐: 18,439
+  - ⭐: 18,440
   - 📖: The JavaScript Drag & Drop library your grandparents warned you about.
   - 💡: `drag-and-drop` `draggable` `es6` `javascript`
 
 - [kkdai/youtube](https://github.com/kkdai/youtube)
-  - ⭐: 3,956
+  - ⭐: 3,958
   - 📖: Download Youtube Video in Golang
   - 💡: `go` `youtube`
 
 - [amfe/lib-flexible](https://github.com/amfe/lib-flexible)
-  - ⭐: 12,456
+  - ⭐: 12,454
   - 📖: 可伸缩布局方案
 
 - [youzan/vant](https://github.com/youzan/vant)
-  - ⭐: 24,429
+  - ⭐: 24,430
   - 📖: A lightweight, customizable Vue UI library for mobile web apps.
   - 💡: `components` `mobile` `ui-kit` `ui-library` `vant` `vue` `vue3`
 
 - [doodlewind/jshistory-cn](https://github.com/doodlewind/jshistory-cn)
-  - ⭐: 4,226
+  - ⭐: 4,223
   - 📖: 🇨🇳 《JavaScript 二十年》中文版
   - 💡: `actionscript` `book` `browser` `chinese` `eich` `history` `javascript` `js` `jscript` `mocha` `spidermonkey` `translation`
 
@@ -3450,26 +3465,26 @@
   - 💡: `component` `components` `react` `react-components`
 
 - [lotabout/write-a-C-interpreter](https://github.com/lotabout/write-a-C-interpreter)
-  - ⭐: 4,405
+  - ⭐: 4,404
   - 📖: Write a simple interpreter of C. Inspired by c4 and largely based on it.
 
 - [blackjack4494/youtube-dlc](https://github.com/blackjack4494/youtube-dlc)
-  - ⭐: 1,205
+  - ⭐: 1,204
   - 📖: Command-line program to download various media from YouTube.com and other sites
   - 💡: `downloader` `hacktoberfest` `soundcloud` `twitch` `viki` `youtube` `youtube-dl`
 
 - [openapi-ts/openapi-typescript](https://github.com/openapi-ts/openapi-typescript)
-  - ⭐: 8,455
+  - ⭐: 8,453
   - 📖: Generate TypeScript types from OpenAPI 3 specs
   - 💡: `openapi` `openapi3` `openapi3-1` `swagger` `typescript`
 
 - [solidjs/solid](https://github.com/solidjs/solid)
-  - ⭐: 37,151
+  - ⭐: 37,302
   - 📖: A declarative, efficient, and flexible JavaScript library for building user interfaces.
   - 💡: `declarative` `fine-grained` `javascript` `jsx` `performance` `proxies` `reactive` `solid`
 
 - [airbnb/ts-migrate](https://github.com/airbnb/ts-migrate)
-  - ⭐: 5,614
+  - ⭐: 5,613
   - 📖: A tool to help migrate JavaScript code quickly and conveniently to TypeScript
   - 💡: `codemod` `javascript` `migration` `typescript`
 
@@ -3478,31 +3493,31 @@
   - 📖: An i18n Tool for Intellij IDEA
 
 - [jaredpalmer/tsdx](https://github.com/jaredpalmer/tsdx)
-  - ⭐: 11,456
+  - ⭐: 11,453
   - 📖: Zero-config CLI for TypeScript package development
   - 💡: `bundling` `jest` `npm` `packaging` `react` `react-dom` `rollup` `typescript` `yarn`
 
 - [nicoespeon/gitgraph.js](https://github.com/nicoespeon/gitgraph.js)
-  - ⭐: 3,061
+  - ⭐: 3,060
   - 📖: [ARCHIVED] A JavaScript library to draw pretty git graphs in the browser
   - 💡: `git` `gitgraph` `graph` `javascript` `presentation`
 
 - [mobxjs/mobx](https://github.com/mobxjs/mobx)
-  - ⭐: 28,206
+  - ⭐: 28,202
   - 📖: Simple, scalable state management.
   - 💡: `javascript` `mobx` `react` `reactive-programming` `typescript`
 
 - [tholman/elevator.js](https://github.com/tholman/elevator.js)
-  - ⭐: 6,635
+  - ⭐: 6,633
   - 📖: Finally, a "back to top" button that behaves like a real elevator. 
 
 - [electronicarts/CnC_Remastered_Collection](https://github.com/electronicarts/CnC_Remastered_Collection)
-  - ⭐: 21,363
+  - ⭐: 21,355
   - 📖: Command & Conquer: Remastered Collection
   - 💡: `command-and-conquer` `open-source` `real-time-strategy` `rts`
 
 - [jaredpalmer/formik](https://github.com/jaredpalmer/formik)
-  - ⭐: 34,288
+  - ⭐: 34,282
   - 📖: Build forms in React, without the tears 😭 
   - 💡: `form` `formik` `forms` `higher-order-component` `hooks` `react` `react-hooks` `react-native` `render-props`
 
@@ -3512,27 +3527,27 @@
   - 💡: `chrome` `debug` `devtools` `electron` `light` `lightproxy` `proxy` `typescript` `whistle`
 
 - [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium)
-  - ⭐: 39,598
+  - ⭐: 39,748
   - 📖: Build your personal knowledge base with Trilium Notes
   - 💡: `electron` `electron-app` `knowledge-base` `knowledge-graph` `knowledge-management` `knowledge-management-graph` `local-first` `note-managment` `note-taker` `note-taking` `notebook` `notes` `notes-app` `personal-knowledge-base` `personal-wiki` `scriptable` `self-hosted` `self-hosting` `wiki`
 
 - [haizlin/fe-interview](https://github.com/haizlin/fe-interview)
-  - ⭐: 26,241
+  - ⭐: 26,233
   - 📖: 前端面试每日 3+1，以面试题来驱动学习，提倡每日学习与思考，每天进步一点！每天早上5点纯手工发布面试题（死磕自己，愉悦大家），6000+道前端面试题全面覆盖，HTML/CSS/JavaScript/Vue/React/Nodejs/TypeScript/ECMAScritpt/Webpack/Jquery/小程序/软技能……
   - 💡: `css` `fe-interview` `front-end` `frontend` `frontend-interview` `html` `interview` `interview-questions` `javascript` `js` `node` `nodejs` `react` `resume` `vue`
 
 - [alibaba/funcraft](https://github.com/alibaba/funcraft)
-  - ⭐: 925
+  - ⭐: 924
   - 📖: (have) Fun with Serverless(API Gateway & Function Compute)
   - 💡: `alibabacloud` `aliyun` `function-compute` `serverless`
 
 - [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm)
-  - ⭐: 136,156
+  - ⭐: 136,167
   - 📖: Crack LeetCode, not only how, but also why. 
   - 💡: `algorithms` `computer-science` `data-structures` `dynamic-programming` `dynamic-programming-algorithm` `interview-questions` `kmp` `leetcode`
 
 - [ovity/octotree](https://github.com/ovity/octotree)
-  - ⭐: 23,345
+  - ⭐: 23,357
   - 📖: GitHub on steroids
   - 💡: `browser-extension` `chrome` `code-files` `code-review` `edge` `firefox` `github` `opera` `pull-request-review` `safari`
 
@@ -3556,7 +3571,7 @@
   - 💡: `android` `chart` `charting-library` `charts` `dart` `data-visualization` `echarts` `flutter` `flutter-widgets` `ios` `javascript`
 
 - [canhuah/WanAndroid-Flutter](https://github.com/canhuah/WanAndroid-Flutter)
-  - ⭐: 612
+  - ⭐: 613
   - 📖: Flutter版本 WanAndroid客户端  适合Flutter入门学习 被张鸿洋微信公众号推荐为优质Flutter开源项目啦
   - 💡: `dart` `flutter` `flutter-apps` `wanandroid`
 
@@ -3566,7 +3581,7 @@
   - 💡: `emoji` `react` `react-component`
 
 - [ZhongAnTech/zarm](https://github.com/ZhongAnTech/zarm)
-  - ⭐: 1,724
+  - ⭐: 1,725
   - 📖: 基于 React 的移动端 UI 组件库
   - 💡: `components` `css` `javascript` `mobile` `react` `react-components` `zarm`
 
@@ -3579,7 +3594,7 @@
   - 📖: fir.im(betaqr.com) command-line interface
 
 - [mrdavidlaing/javascript-koans](https://github.com/mrdavidlaing/javascript-koans)
-  - ⭐: 2,412
+  - ⭐: 2,411
   - 📖: Koans to learn Javascript
 
 - [epoberezkin/fast-deep-equal](https://github.com/epoberezkin/fast-deep-equal)
@@ -3588,7 +3603,7 @@
   - 💡: `deep-equals` `equal`
 
 - [miragejs/miragejs](https://github.com/miragejs/miragejs)
-  - ⭐: 5,521
+  - ⭐: 5,522
   - 📖: A client-side server to build, test and share your JavaScript app
   - 💡: `database` `hacktoberfest` `mock` `testing` `testing-tools`
 
@@ -3611,12 +3626,12 @@
   - 💡: `awesome` `awesome-list` `css` `daily` `frontend` `html` `javascript` `jquery` `js` `news` `newsletter` `vue` `weekly`
 
 - [storybookjs/storybook](https://github.com/storybookjs/storybook)
-  - ⭐: 92,032
+  - ⭐: 92,119
   - 📖: Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
   - 💡: `angular` `components` `design-systems` `documentation` `html` `javascript` `react` `react-native` `stories` `storybook` `styleguide` `svelte` `testing` `typescript` `ui` `vite` `vue` `web-components` `webpack` `workshop`
 
 - [AlaSQL/alasql](https://github.com/AlaSQL/alasql)
-  - ⭐: 7,300
+  - ⭐: 7,304
   - 📖: AlaSQL.js - JavaScript SQL database for browser and Node.js. Handles both traditional relational tables and nested JSON data (NoSQL). Export, store, and import data from localStorage, IndexedDB, or Excel.
 
 - [vortesnail/qier-progress](https://github.com/vortesnail/qier-progress)
@@ -3625,12 +3640,12 @@
   - 💡: `progress` `progress-bar` `qier-progress` `qprogress`
 
 - [DylanVann/react-native-fast-image](https://github.com/DylanVann/react-native-fast-image)
-  - ⭐: 8,416
+  - ⭐: 8,419
   - 📖: Performant React Native image component.
   - 💡: `cocoapod` `glide` `hacktoberfest` `image` `image-cache` `priority` `react-native` `sdwebimage`
 
 - [theonedev/onedev](https://github.com/theonedev/onedev)
-  - ⭐: 15,433
+  - ⭐: 15,445
   - 📖: The Unified and Autonomous Development Platform
   - 💡: `ai` `ci-cd` `devops` `git` `kanban` `packages` `self-hosted` `wiki` `workspaces`
 
@@ -3639,32 +3654,32 @@
   - 📖: Website built with Node.js and Socket.io where users race against each other to solve generated mazes. Features a single player and one-on-one mode. Uses Prim's MST Algorithm to generate the mazes.
 
 - [denoland/deno](https://github.com/denoland/deno)
-  - ⭐: 109,152
+  - ⭐: 109,141
   - 📖: A modern runtime for JavaScript and TypeScript.
   - 💡: `deno` `javascript` `rust` `typescript`
 
 - [alibaba/hooks](https://github.com/alibaba/hooks)
-  - ⭐: 14,982
+  - ⭐: 14,979
   - 📖: A high-quality & reliable React Hooks library.   https://alibaba.github.io/hooks/
   - 💡: `ahooks` `hooks-library` `react` `react-hooks` `umi-hooks`
 
 - [github/gitignore](https://github.com/github/gitignore)
-  - ⭐: 176,648
+  - ⭐: 176,939
   - 📖: A collection of useful .gitignore templates
   - 💡: `git` `gitignore`
 
 - [jawil/GayHub](https://github.com/jawil/GayHub)
-  - ⭐: 1,121
+  - ⭐: 1,122
   - 📖: An awesome chrome extension for github :octocat:
   - 💡: `chrome` `chrome-extension` `crx` `es6` `github` `github-extension` `javascript`
 
 - [eggjs/egg](https://github.com/eggjs/egg)
-  - ⭐: 18,982
+  - ⭐: 18,980
   - 📖: 🥚🥚🥚🥚 Born to build better enterprise frameworks and apps with Node.js & Koa. https://codewiki.google/github.com/eggjs/egg
   - 💡: `egg` `eggjs` `enterprise` `framework` `koa` `koa-middleware` `koa2` `node-framework` `nodejs`
 
 - [Flipboard/react-canvas](https://github.com/Flipboard/react-canvas)
-  - ⭐: 13,185
+  - ⭐: 13,184
   - 📖: High performance <canvas> rendering for React components
 
 - [holylovelqq/vue-unit-test-with-jest](https://github.com/holylovelqq/vue-unit-test-with-jest)
@@ -3672,21 +3687,21 @@
   - 📖: 吃透本仓库，变身vue项目单体测试大神
 
 - [jimp-dev/jimp](https://github.com/jimp-dev/jimp)
-  - ⭐: 14,729
+  - ⭐: 14,731
   - 📖: Image processing in pure JavaScript for Node.js and the browser, with zero native dependencies.
   - 💡: `avif` `bmp` `browser` `crop` `gif` `image` `image-manipulation` `image-processing` `javascript` `jpeg` `nodejs` `png` `resize` `tiff` `typescript` `webp`
 
 - [brunosimon/folio-2019](https://github.com/brunosimon/folio-2019)
-  - ⭐: 4,747
+  - ⭐: 4,749
   - 📖: 
 
 - [modood/Administrative-divisions-of-China](https://github.com/modood/Administrative-divisions-of-China)
-  - ⭐: 21,034
+  - ⭐: 21,043
   - 📖: 中华人民共和国行政区划：省级（省份）、 地级（城市）、 县级（区县）、 乡级（乡镇街道）、 村级（村委会居委会） ，中国省市区镇村二级三级四级五级联动地址数据。
   - 💡: `address` `administrative-divisions` `area` `china` `city` `csv` `json` `nodejs` `province` `street`
 
 - [itheima1/BlockChain](https://github.com/itheima1/BlockChain)
-  - ⭐: 4,657
+  - ⭐: 4,655
   - 📖: 黑马程序员 120天全栈区块链开发 开源教程
   - 💡: `bitcion` `blockchain` `cryptocurrency` `hyperledger` `itheima`
 
@@ -3696,26 +3711,26 @@
   - 💡: `hsuan-tien-lin` `lecture-notes` `machine-learning` `ntu`
 
 - [jhchen/fast-diff](https://github.com/jhchen/fast-diff)
-  - ⭐: 712
+  - ⭐: 713
   - 📖: A fast Javascript string diff
 
 - [perkfly/reverse-interview-zh](https://github.com/perkfly/reverse-interview-zh)
-  - ⭐: 18,531
+  - ⭐: 18,529
   - 📖: 技术面试最后反问面试官的话
   - 💡: `interview` `interview-questions` `reverse-interview`
 
 - [rsuite/rsuite](https://github.com/rsuite/rsuite)
-  - ⭐: 8,700
+  - ⭐: 8,702
   - 📖: 🧱 A suite of React components .  
   - 💡: `awesome-react-stuff` `react` `react-components` `reactjs` `rsuite` `typescript` `ui-kit` `ui-library`
 
 - [getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS)
-  - ⭐: 184,830
+  - ⭐: 184,841
   - 📖: A book series (2 published editions) on the JS language.
   - 💡: `async` `book` `book-series` `closures` `education` `es2015` `es6` `javascript` `learn-to-code` `programming` `prototypes` `training-materials` `training-providers`
 
 - [any86/any-rule](https://github.com/any86/any-rule)
-  - ⭐: 8,618
+  - ⭐: 8,612
   - 📖: 🦕  常用正则大全, 支持web / vscode / idea / Alfred Workflow多平台
   - 💡: `awsome` `express` `regex` `regexp` `zheng-ze`
 
@@ -3724,17 +3739,17 @@
   - 📖: Vue 3 源码解读
 
 - [jaywcjlove/hotkeys-js](https://github.com/jaywcjlove/hotkeys-js)
-  - ⭐: 7,136
+  - ⭐: 7,137
   - 📖: ➷ A robust Javascript library for capturing keyboard input. It has no dependencies. 
   - 💡: `browser` `hotkey` `hotkeys` `javascript` `keyboard` `keyboard-shortcuts` `keymaster` `keypress` `masterkey` `shortcut` `shortcutkey` `shortcuts`
 
 - [MikeMcl/big.js](https://github.com/MikeMcl/big.js)
-  - ⭐: 5,209
+  - ⭐: 5,208
   - 📖: A small, fast JavaScript library for arbitrary-precision decimal arithmetic.
   - 💡: `arbitrary-precision` `bigdecimal` `bignumber` `decimal-places` `javascript`
 
 - [famanoder/dps](https://github.com/famanoder/dps)
-  - ⭐: 937
+  - ⭐: 936
   - 📖: :tangerine: a way to make skeleton screen, 一种自动生成网页骨架屏的方式
   - 💡: `dps` `puppeteer` `skeleton-screen`
 
@@ -3744,12 +3759,12 @@
   - 💡: `books` `cloud-native` `containers` `docker` `gitbook` `handbook` `kubernetes` `kubernetes-handbook` `microservice` `service-mesh`
 
 - [ElemeFE/node-interview](https://github.com/ElemeFE/node-interview)
-  - ⭐: 10,460
+  - ⭐: 10,457
   - 📖: How to pass the Node.js interview of ElemeFE.
   - 💡: `interview` `nodejs`
 
 - [fangzesheng/free-api](https://github.com/fangzesheng/free-api)
-  - ⭐: 16,328
+  - ⭐: 16,329
   - 📖: 收集免费的接口服务,做一个api的搬运工
   - 💡: `api` `freeapi`
 
@@ -3759,7 +3774,7 @@
   - 💡: `code-push` `code-push-server` `cordova` `react-native`
 
 - [microsoft/react-native-code-push](https://github.com/microsoft/react-native-code-push)
-  - ⭐: 9,104
+  - ⭐: 9,102
   - 📖: React Native module for CodePush
   - 💡: `code-push` `codepush` `react-native`
 
@@ -3772,7 +3787,7 @@
   - 📖: A JavaScript implementation of Git.
 
 - [1995parham/github-do-not-ban-us](https://github.com/1995parham/github-do-not-ban-us)
-  - ⭐: 11,739
+  - ⭐: 11,735
   - 📖: GitHub do not ban us from open source world :iran:
   - 💡: `github` `github-for-everyone` `iran` `iranian` `sanction` `sanctions`
 
@@ -3794,7 +3809,7 @@
   - 📖: React Native + i18n.js
 
 - [react-native-text-input-mask/react-native-text-input-mask](https://github.com/react-native-text-input-mask/react-native-text-input-mask)
-  - ⭐: 1,201
+  - ⭐: 1,200
   - 📖: Text input mask for React Native, Android and iOS
   - 💡: `android` `input-mask` `inputmask` `mask` `mask-android` `mask-ios` `maskededittext` `maskedinput` `maskedtextfield` `react-native`
 
@@ -3809,12 +3824,12 @@
   - 💡: `android` `app` `dart` `flutter` `ios` `mobile` `wanandroid`
 
 - [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes)
-  - ⭐: 186,731
+  - ⭐: 186,743
   - 📖: :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计
   - 💡: `algorithm` `computer-science` `cpp` `interview` `java` `leetcode` `python` `system-design`
 
 - [husky-dot/xiaozhi](https://github.com/husky-dot/xiaozhi)
-  - ⭐: 5,158
+  - ⭐: 5,155
   - 📖: 
 
 - [haixiangyan/codeblock-beautifier](https://github.com/haixiangyan/codeblock-beautifier)
@@ -3823,12 +3838,12 @@
   - 💡: `beautifier` `chrome-extension` `css` `highlight` `javascript` `medium`
 
 - [axios/axios](https://github.com/axios/axios)
-  - ⭐: 109,526
+  - ⭐: 109,633
   - 📖: Promise based HTTP client for the browser and node.js
   - 💡: `hacktoberfest` `http-client` `javascript` `nodejs` `promise`
 
 - [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices)
-  - ⭐: 105,819
+  - ⭐: 105,820
   - 📖: ✅ The Node.js best practices list (July 2026)
   - 💡: `best-practices` `es6` `eslint` `express` `expressjs` `javascript` `jest` `microservices` `mocha` `node-js` `nodejs` `nodejs-development` `npm` `rest` `style-guide` `styleguide` `testing` `types`
 
@@ -3837,11 +3852,11 @@
   - 📖: React dat.GUI
 
 - [Q42/delighters](https://github.com/Q42/delighters)
-  - ⭐: 739
+  - ⭐: 738
   - 📖: Add CSS animations to delight users as they scroll down.
 
 - [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation)
-  - ⭐: 17,063
+  - ⭐: 17,100
   - 📖: Play with fluids in your browser (works even on mobile)
   - 💡: `fluid` `gpu` `navier-stokes` `simulation` `webgl`
 
@@ -3850,7 +3865,7 @@
   - 📖: Lightweight controller library for JavaScript.
 
 - [nusr/hacker-laws-zh](https://github.com/nusr/hacker-laws-zh)
-  - ⭐: 12,491
+  - ⭐: 12,483
   - 📖: 💻📖对开发人员有用的定律、理论、原则和模式。(Laws, Theories, Principles and Patterns that developers will find useful.)
   - 💡: `chinese` `coding` `computerscience` `laws` `principles`
 
@@ -3863,7 +3878,7 @@
   - 📖: Style Half of a Character by CSS
 
 - [microsoft/terminal](https://github.com/microsoft/terminal)
-  - ⭐: 105,717
+  - ⭐: 105,802
   - 📖: The new Windows Terminal and the original Windows console host, all in the same place!
   - 💡: `cmd` `command-line` `console` `contributions-welcome` `good-first-issue` `hacktoberfest` `terminal` `windows` `windows-console` `windows-terminal` `wsl`
 
@@ -3876,11 +3891,11 @@
   - 📖: A truly monstrous async web chat using no JS whatsoever on the frontend
 
 - [wix-incubator/react-native-interactable](https://github.com/wix-incubator/react-native-interactable)
-  - ⭐: 5,169
+  - ⭐: 5,168
   - 📖: Experimental implementation of high performance interactable views in React Native
 
 - [jonas/tig](https://github.com/jonas/tig)
-  - ⭐: 13,396
+  - ⭐: 13,400
   - 📖: Text-mode interface for git
   - 💡: `c` `git` `ncurses` `tui`
 
@@ -3890,12 +3905,12 @@
   - 💡: `emoji` `game` `minesweeper`
 
 - [sass/dart-sass](https://github.com/sass/dart-sass)
-  - ⭐: 4,248
+  - ⭐: 4,252
   - 📖: The reference implementation of Sass, written in Dart.
   - 💡: `css-preprocessor` `dart` `dart-sass` `sass`
 
 - [hzlzh/Best-App](https://github.com/hzlzh/Best-App)
-  - ⭐: 17,592
+  - ⭐: 17,589
   - 📖: 收集&推荐优秀的 Apps/硬件/技巧/周边等
   - 💡: `app` `mac` `macos`
 
@@ -3905,12 +3920,12 @@
   - 💡: `mac` `tool`
 
 - [Swordfish90/cool-retro-term](https://github.com/Swordfish90/cool-retro-term)
-  - ⭐: 26,637
+  - ⭐: 26,649
   - 📖: A good looking terminal emulator which mimics the old cathode display...
   - 💡: `linux` `macos` `qml` `qt` `retro` `terminal`
 
 - [aliyunfe/weekly](https://github.com/aliyunfe/weekly)
-  - ⭐: 1,784
+  - ⭐: 1,783
   - 📖: 《阿里云前端技术周刊》
   - 💡: `javascript` `js` `nodejs` `react` `vue` `web`
 
@@ -3919,16 +3934,16 @@
   - 📖: What-happens-when 的中文翻译，原仓库 https://github.com/alex/what-happens-when
 
 - [alex/what-happens-when](https://github.com/alex/what-happens-when)
-  - ⭐: 43,524
+  - ⭐: 43,529
   - 📖: An attempt to answer the age old interview question "What happens when you type google.com into your browser and press enter?"
 
 - [amejiarosario/dsa.js-data-structures-algorithms-javascript](https://github.com/amejiarosario/dsa.js-data-structures-algorithms-javascript)
-  - ⭐: 7,773
+  - ⭐: 7,770
   - 📖: 🥞Data Structures and Algorithms explained and implemented in JavaScript + eBook
   - 💡: `algorithm` `algorithms` `book` `coding-interviews` `computer-science` `data-structures` `graph` `heap` `javascript` `javascript-algorithms` `search` `tree`
 
 - [521xueweihan/git-tips](https://github.com/521xueweihan/git-tips)
-  - ⭐: 15,869
+  - ⭐: 15,867
   - 📖: :trollface:Git的奇技淫巧
   - 💡: `cheatsheet` `git` `github`
 
@@ -3937,7 +3952,7 @@
   - 📖: WebAssembly中文网 http://webassembly.org.cn 翻译指南 https://git.io/vQTCm
 
 - [kxxwz/SJTU-Courses](https://github.com/kxxwz/SJTU-Courses)
-  - ⭐: 9,782
+  - ⭐: 9,788
   - 📖: 上海交通大学课程资料分享
   - 💡: `courses` `sjtu`
 
@@ -3951,59 +3966,59 @@
   - 📖: 前端体系规划指南。Architecture of Frontend Development Efficiency
 
 - [yygmind/blog](https://github.com/yygmind/blog)
-  - ⭐: 10,572
+  - ⭐: 10,569
   - 📖: 我是木易杨，公众号「高级前端进阶」作者，跟着我每周重点攻克一个前端面试重难点。接下来让我带你走进高级前端的世界，在进阶的路上，共勉！
   - 💡: `advance` `blog` `css` `html` `javascript` `react` `vue`
 
 - [lib-pku/libpku](https://github.com/lib-pku/libpku)
-  - ⭐: 34,217
+  - ⭐: 34,214
   - 📖: 贵校课程资料民间整理
 
 - [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub)
-  - ⭐: 196,978
+  - ⭐: 199,158
   - 📖: :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.
   - 💡: `awesome` `github` `hellogithub` `python`
 
 - [meta/docusaurus](https://github.com/meta/docusaurus)
-  - ⭐: 66,978
+  - ⭐: 67,020
   - 📖: Easy to maintain open source documentation websites.
   - 💡: `documentation` `hacktoberfest` `javascript` `open-source` `react` `website`
 
 - [w3c/clreq](https://github.com/w3c/clreq)
-  - ⭐: 819
+  - ⭐: 825
   - 📖: Requirements for Chinese Text Layout
   - 💡: `chinese` `i18n` `w3c`
 
 - [ljianshu/Blog](https://github.com/ljianshu/Blog)
-  - ⭐: 7,893
+  - ⭐: 7,888
   - 📖: 关注基础知识，打造优质前端博客，公众号[前端工匠]的作者
   - 💡: `ajax` `css` `javascript` `vue`
 
 - [ruanyf/document-style-guide](https://github.com/ruanyf/document-style-guide)
-  - ⭐: 13,126
+  - ⭐: 13,131
   - 📖: 中文技术文档的写作规范
 
 - [streamich/react-use](https://github.com/streamich/react-use)
-  - ⭐: 43,964
+  - ⭐: 43,953
   - 📖: React Hooks — 👍
 
 - [web-standards/dictionary](https://github.com/web-standards/dictionary)
-  - ⭐: 2,194
+  - ⭐: 2,195
   - 📖: Словари по фронтенду
   - 💡: `dictionary` `front-end` `russian` `translation`
 
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome)
-  - ⭐: 556,479
+  - ⭐: 560,311
   - 📖: 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
   - 💡: `awesome` `awesome-list` `lists` `resources` `unicorns`
 
 - [azl397985856/leetcode](https://github.com/azl397985856/leetcode)
-  - ⭐: 55,693
+  - ⭐: 55,694
   - 📖: LeetCode Solutions: A Record of My Problem Solving Journey.( leetcode题解，记录自己的leetcode解题之路。)
   - 💡: `algo` `algorithm` `algorithms` `algorithms-datastructures` `computer-science` `cpp` `data-structures` `interview` `java` `javascript` `leetcode` `leetcode-solutions` `python` `tree`
 
 - [fgnass/spin.js](https://github.com/fgnass/spin.js)
-  - ⭐: 9,223
+  - ⭐: 9,218
   - 📖: A spinning activity indicator
 
 - [semlinker/reactjs-interview-questions](https://github.com/semlinker/reactjs-interview-questions)
@@ -4017,7 +4032,7 @@
   - 💡: `interview-preparation` `interview-questions` `javascript` `javascript-applications` `javascript-framework` `javascript-interview-questions` `react` `react-interview-questions` `react-native` `react-router` `react16` `reactjs` `redux`
 
 - [996icu/996.ICU](https://github.com/996icu/996.ICU)
-  - ⭐: 277,200
+  - ⭐: 277,175
   - 📖: Repo for counting stars and contributing. Press F to pay respect to glorious developers.
 
 - [react-component/slider](https://github.com/react-component/slider)
@@ -4026,28 +4041,28 @@
   - 💡: `ant-design` `antd` `javascript` `react` `react-component` `react-components`
 
 - [picturepan2/instagram.css](https://github.com/picturepan2/instagram.css)
-  - ⭐: 4,005
+  - ⭐: 4,004
   - 📖: Instagram.css - Complete set of Instagram filters in pure CSS
 
 - [schmich/instascan](https://github.com/schmich/instascan)
-  - ⭐: 3,013
+  - ⭐: 3,011
   - 📖: HTML5 QR code scanner using your webcam
   - 💡: `browser` `camera` `emscripten` `html5` `javascript` `qr-code` `qrcode` `quick-response` `video` `webcam` `zxing`
 
 - [reactjs/zh-hans.react.dev](https://github.com/reactjs/zh-hans.react.dev)
-  - ⭐: 997
+  - ⭐: 998
   - 📖: React documentation website in Simplified Chinese
 
 - [acdlite/react-fiber-architecture](https://github.com/acdlite/react-fiber-architecture)
-  - ⭐: 13,072
+  - ⭐: 13,073
   - 📖: A description of React's new core algorithm, React Fiber
 
 - [syntaxhighlighter/syntaxhighlighter](https://github.com/syntaxhighlighter/syntaxhighlighter)
-  - ⭐: 5,290
+  - ⭐: 5,288
   - 📖: SyntaxHighlighter is a fully functional self-contained code syntax highlighter developed in JavaScript.
 
 - [xcatliu/typescript-tutorial](https://github.com/xcatliu/typescript-tutorial)
-  - ⭐: 10,748
+  - ⭐: 10,744
   - 📖: TypeScript 入门教程
   - 💡: `javascript` `tutorial` `typescript`
 
@@ -4057,11 +4072,11 @@
   - 💡: `curry` `functional-js` `functional-programming` `functor` `monad`
 
 - [zhaoolee/ChromeAppHeroes](https://github.com/zhaoolee/ChromeAppHeroes)
-  - ⭐: 25,976
+  - ⭐: 25,986
   - 📖: 🌈谷粒-Chrome插件英雄榜, 为优秀的Chrome插件写一本中文说明书, 让Chrome插件英雄们造福人类~  ChromePluginHeroes, Write a Chinese manual for the excellent Chrome plugin, let the Chrome plugin heroes benefit the human~ 公众号「0加1」同步更新
 
 - [xiaolai/the-craft-of-selfteaching](https://github.com/xiaolai/the-craft-of-selfteaching)
-  - ⭐: 19,675
+  - ⭐: 19,700
   - 📖: One has no future if one couldn't teach themself.
 
 - [haixiangyan/overwatch-ui](https://github.com/haixiangyan/overwatch-ui)
@@ -4070,19 +4085,19 @@
   - 💡: `overwatch-ui` `ui` `ui-components` `uikit` `vue`
 
 - [FrankFang/best-chinese-front-end-blogs](https://github.com/FrankFang/best-chinese-front-end-blogs)
-  - ⭐: 3,883
+  - ⭐: 3,881
   - 📖: 收集优质的中文前端博客
 
 - [stereobooster/package.json](https://github.com/stereobooster/package.json)
-  - ⭐: 973
+  - ⭐: 974
   - 📖: 🗃️ package.json fields explained
 
 - [dli/paint](https://github.com/dli/paint)
-  - ⭐: 2,993
+  - ⭐: 2,994
   - 📖: Fluid Paint - http://david.li/paint
 
 - [Swizec/useDimensions](https://github.com/Swizec/useDimensions)
-  - ⭐: 592
+  - ⭐: 591
   - 📖: A React Hook to measure DOM nodes
   - 💡: `hooks` `react` `reactjs`
 
@@ -4091,45 +4106,45 @@
   - 📖: JavaScript测验小工具
 
 - [codingXiaxw/CustomerManagement](https://github.com/codingXiaxw/CustomerManagement)
-  - ⭐: 1,374
+  - ⭐: 1,373
   - 📖: a simple customer management system using MVC model with development ducumentation :bowtie:
 
 - [alibaba/fish-redux](https://github.com/alibaba/fish-redux)
-  - ⭐: 7,251
+  - ⭐: 7,250
   - 📖: An assembled flutter application framework.
   - 💡: `adapter` `aop` `component` `flutter` `framework` `functional-programming` `reactive` `redux`
 
 - [microsoft/frontend-bootcamp](https://github.com/microsoft/frontend-bootcamp)
-  - ⭐: 10,766
+  - ⭐: 10,765
   - 📖: Frontend Workshop from HTML/CSS/JS to TypeScript/React/Redux
   - 💡: `css` `css-in-js` `html` `javascript` `microsoft` `office-ui-fabric-react` `react` `redux` `redux-thunk` `typescript`
 
 - [mqyqingfeng/Blog](https://github.com/mqyqingfeng/Blog)
-  - ⭐: 31,033
+  - ⭐: 31,028
   - 📖: 冴羽写博客的地方，预计写四个系列：JavaScript深入系列、JavaScript专题系列、ES6系列、React系列。
   - 💡: `advanced` `blog` `javascript`
 
 - [didi/DoKit](https://github.com/didi/DoKit)
-  - ⭐: 20,402
+  - ⭐: 20,403
   - 📖: 一款面向泛前端产品研发全生命周期的效率平台。
   - 💡: `android` `ios` `miniapp` `mockgps` `monitoring` `performance` `tools`
 
 - [carbon-app/carbon](https://github.com/carbon-app/carbon)
-  - ⭐: 36,164
+  - ⭐: 36,160
   - 📖: :black_heart: Create and share beautiful images of your source code
   - 💡: `beautiful` `carbon` `education` `github-gist` `javascript` `presentation` `sharing` `snippets` `tweet`
 
 - [remoteinterview/zero](https://github.com/remoteinterview/zero)
-  - ⭐: 5,794
+  - ⭐: 5,793
   - 📖: Zero is a web server to simplify web development.
   - 💡: `hmr` `javascript` `nodejs` `react` `ssr` `typescript` `vue` `vuejs` `zero`
 
 - [easychen/howto-make-more-money](https://github.com/easychen/howto-make-more-money)
-  - ⭐: 18,791
+  - ⭐: 18,789
   - 📖: 程序员如何优雅的挣零花钱，2.0版，升级为小书了。Most of this not work outside China , so no English translate
 
 - [jawil/blog](https://github.com/jawil/blog)
-  - ⭐: 7,806
+  - ⭐: 7,805
   - 📖: Too young, too simple. Sometimes, naive & stupid 🐌
   - 💡: `blog` `css` `difficulty` `es6` `github` `javascript` `js` `nodejs` `notes` `study`
 
@@ -4143,31 +4158,31 @@
   - 📖: Progress indicators and spinners for React Native
 
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg)
-  - ⭐: 70,096
+  - ⭐: 70,981
   - 📖: Mirror of https://git.ffmpeg.org/ffmpeg.git
   - 💡: `audio` `c` `ffmpeg` `fft` `hevc` `hls` `matroska` `mp4` `mpeg` `multimedia` `rtmp` `rtsp` `streaming` `video` `webm`
 
 - [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo)
-  - ⭐: 21,280
+  - ⭐: 21,302
   - 📖: Sample cloud-first application with 10 microservices showcasing Kubernetes, Istio, and gRPC.
   - 💡: `gcp` `gke` `google-cloud` `grpc` `istio` `kubernetes` `kustomize` `sample-application` `samples` `skaffold` `terraform`
 
 - [shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG)
-  - ⭐: 32,866
+  - ⭐: 32,862
   - 📖: Shadowsocks GUI client for mac OS
   - 💡: `hysteria2` `macos` `proxy` `proxy-client` `shadowsocks` `shadowsocksx-ng` `swift` `v2ray-plugin`
 
 - [teddysun/shadowsocks_install](https://github.com/teddysun/shadowsocks_install)
-  - ⭐: 8,237
+  - ⭐: 8,239
   - 📖: Auto Install Shadowsocks Server for CentOS/Debian/Ubuntu
   - 💡: `shadowsocks` `shadowsocks-libev` `shadowsocks-server` `shadowsocksr` `ssr`
 
 - [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl)
-  - ⭐: 141,832
+  - ⭐: 141,897
   - 📖: Command-line program to download videos from YouTube.com and other video sites
 
 - [flutter-team-archive/plugins](https://github.com/flutter-team-archive/plugins)
-  - ⭐: 17,697
+  - ⭐: 17,699
   - 📖: Plugins for Flutter maintained by the Flutter team
   - 💡: `android` `dart` `flutter` `flutter-plugin` `ios` `plugin`
 
@@ -4182,27 +4197,27 @@
   - 💡: `chinese` `hanzi` `pinyin` `zhongwen`
 
 - [refined-github/refined-github](https://github.com/refined-github/refined-github)
-  - ⭐: 32,671
+  - ⭐: 32,692
   - 📖: :octocat: Browser extension that simplifies the GitHub interface and adds useful features
   - 💡: `browser-extension` `chrome-extension` `firefox-addon` `github` `github-extension` `safari-extension` `userstyle`
 
 - [nvbn/thefuck](https://github.com/nvbn/thefuck)
-  - ⭐: 98,319
+  - ⭐: 98,390
   - 📖: Magnificent app which corrects your previous console command.
   - 💡: `python` `shell`
 
 - [tldr-pages/tldr](https://github.com/tldr-pages/tldr)
-  - ⭐: 64,479
+  - ⭐: 64,544
   - 📖: Collaborative cheatsheets for console commands 📚.
   - 💡: `android` `bsd` `cheatsheet` `cheatsheets` `cli` `command-line` `console` `documentation` `examples` `hacktoberfest` `help` `linux` `macos` `man-page` `manual` `osx` `shell` `terminal` `tldr` `windows`
 
 - [v8/v8](https://github.com/v8/v8)
-  - ⭐: 25,383
+  - ⭐: 25,387
   - 📖: The official mirror of the V8 Git repository
   - 💡: `compiler` `interpreter` `javascript` `javascript-engine` `virtual-machine`
 
 - [littlecodersh/ItChat](https://github.com/littlecodersh/ItChat)
-  - ⭐: 26,424
+  - ⭐: 26,423
   - 📖: A complete and graceful API for Wechat. 微信个人号接口、微信机器人及命令行微信，三十行即可自定义个人号机器人。
   - 💡: `api` `itchat` `robot` `wechat`
 
@@ -4217,16 +4232,16 @@
   - 💡: `cli` `cli-app` `cli-application` `cli-command` `cli-tool` `cli-utilities` `cli-utility` `command-line` `node` `nodejs`
 
 - [felixrieseberg/windows95](https://github.com/felixrieseberg/windows95)
-  - ⭐: 24,348
+  - ⭐: 24,356
   - 📖: Windows 95 in an app. Runs on macOS, Linux, and Windows.
 
 - [alex000kim/nsfw_data_scraper](https://github.com/alex000kim/nsfw_data_scraper)
-  - ⭐: 12,663
+  - ⭐: 12,681
   - 📖: Collection of scripts to aggregate image data for the purposes of training an NSFW Image Classifier
   - 💡: `content-moderation` `deep-learning` `machine-learning` `nsfw` `nsfw-classifier` `pornography`
 
 - [mui/material-ui](https://github.com/mui/material-ui)
-  - ⭐: 99,532
+  - ⭐: 99,611
   - 📖: Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.
   - 💡: `design-system` `material-design` `material-ui` `react` `react-components`
 
@@ -4235,7 +4250,7 @@
   - 📖: 《深入浅出RxJS》代码库
 
 - [shimohq/chinese-programmer-wrong-pronunciation](https://github.com/shimohq/chinese-programmer-wrong-pronunciation)
-  - ⭐: 23,381
+  - ⭐: 23,380
   - 📖: 中国程序员容易发音错误的单词
   - 💡: `chinese-programmers` `documentation` `pronunciation` `spelling`
 
@@ -4250,35 +4265,35 @@
   - 💡: `computer-architecture` `emulation`
 
 - [wuchangming/spy-debugger](https://github.com/wuchangming/spy-debugger)
-  - ⭐: 7,621
+  - ⭐: 7,619
   - 📖: 微信调试，各种WebView样式调试、手机浏览器的页面真机调试。便捷的远程调试手机页面、抓包工具，支持：HTTP/HTTPS，无需USB连接设备。
   - 💡: `debug` `spy-debugger` `wechat` `weinre`
 
 - [Avik-Jain/100-Days-Of-ML-Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code)
-  - ⭐: 52,090
+  - ⭐: 52,092
   - 📖: 100 Days of ML Coding
   - 💡: `100-days-of-code-log` `100daysofcode` `deep-learning` `implementation` `infographics` `linear-algebra` `linear-regression` `logistic-regression` `machine-learning` `machine-learning-algorithms` `naive-bayes-classifier` `python` `scikit-learn` `siraj-raval` `siraj-raval-challenge` `support-vector-machines` `svm` `tutorial`
 
 - [ipython-contrib/jupyter_contrib_nbextensions](https://github.com/ipython-contrib/jupyter_contrib_nbextensions)
-  - ⭐: 5,256
+  - ⭐: 5,253
   - 📖: A collection of various notebook extensions for Jupyter
 
 - [Justineo/vue-clamp](https://github.com/Justineo/vue-clamp)
-  - ⭐: 841
+  - ⭐: 842
   - 📖: Clamping primitives for Vue.
   - 💡: `clamp` `line-clamp` `text-truncation` `vue`
 
 - [janl/mustache.js](https://github.com/janl/mustache.js)
-  - ⭐: 16,723
+  - ⭐: 16,720
   - 📖: Minimal templating with {{mustaches}} in JavaScript
 
 - [ramda/ramda](https://github.com/ramda/ramda)
-  - ⭐: 24,039
+  - ⭐: 24,035
   - 📖: :ram: Practical functional Javascript
   - 💡: `javascript` `ramda`
 
 - [sharkdp/bat](https://github.com/sharkdp/bat)
-  - ⭐: 61,917
+  - ⭐: 61,963
   - 📖: A cat(1) clone with wings.
   - 💡: `cli` `command-line` `git` `hacktoberfest` `rust` `syntax-highlighting` `terminal` `tool`
 
@@ -4292,12 +4307,12 @@
   - 💡: `code-reuse` `dart` `flutter` `hacktoberfest` `hook` `widget`
 
 - [vinta/pangu.js](https://github.com/vinta/pangu.js)
-  - ⭐: 4,878
+  - ⭐: 4,882
   - 📖: Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment
   - 💡: `ai` `chrome-extension` `gemini-nano` `javascript` `local-llm` `nodejs` `pangu` `pangu-spacing` `prompt-api` `text-autospace` `text-spacing` `typescript`
 
 - [dominikwilkowski/cfonts](https://github.com/dominikwilkowski/cfonts)
-  - ⭐: 1,912
+  - ⭐: 1,914
   - 📖: Sexy fonts for the console
   - 💡: `ansi` `ascii` `ascii-art` `chalk` `cli` `font` `generator` `nodejs` `sexy` `sexy-fonts` `shell`
 
@@ -4307,11 +4322,11 @@
   - 💡: `report` `tracker` `vscode` `vscode-extension`
 
 - [cyanharlow/purecss-francine](https://github.com/cyanharlow/purecss-francine)
-  - ⭐: 7,751
+  - ⭐: 7,750
   - 📖: HTML/CSS drawing in the style of an 18th-century oil painting. Hand-coded entirely in HTML & CSS.
 
 - [iampawan/FlutterExampleApps](https://github.com/iampawan/FlutterExampleApps)
-  - ⭐: 21,488
+  - ⭐: 21,482
   - 📖: [Example APPS] Basic Flutter apps, for flutter devs.
   - 💡: `android` `apps` `cross-platform` `dart` `dartlang` `flutter` `flutter-apps` `flutter-plugin` `ios` `material-design`
 
@@ -4320,16 +4335,16 @@
   - 📖: Displays a report of JSX component and prop usage
 
 - [gaearon/overreacted.io](https://github.com/gaearon/overreacted.io)
-  - ⭐: 7,276
+  - ⭐: 7,274
   - 📖: Personal blog by Dan Abramov.
 
 - [pmndrs/react-spring](https://github.com/pmndrs/react-spring)
-  - ⭐: 29,407
+  - ⭐: 29,425
   - 📖: ✌️ A spring physics based React animation library
   - 💡: `animation-library` `react` `react-spring` `spring-physics` `springs`
 
 - [git/git](https://github.com/git/git)
-  - ⭐: 64,896
+  - ⭐: 65,008
   - 📖: Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.
   - 💡: `c` `hacktoberfest` `shell`
 
@@ -4338,7 +4353,7 @@
   - 📖: Set near-realtime picture of Earth as your desktop background
 
 - [angular/material](https://github.com/angular/material)
-  - ⭐: 16,365
+  - ⭐: 16,362
   - 📖: Material design for AngularJS
   - 💡: `angularjs` `angularjs-material` `javascript` `lts` `material-design`
 
@@ -4347,17 +4362,17 @@
   - 📖: CSS Christmas Tree
 
 - [wubaiqing/zaobao](https://github.com/wubaiqing/zaobao)
-  - ⭐: 2,245
+  - ⭐: 2,246
   - 📖: 每日时报，以前端技术体系为主要分享课题。根据：文章、工具、新闻、视频几大板块作为主要分类。
   - 💡: `awesome` `coding-article` `daily` `design` `news` `promotion-promotion` `share` `web-development` `zaobao`
 
 - [koajs/koa](https://github.com/koajs/koa)
-  - ⭐: 35,690
+  - ⭐: 35,736
   - 📖: Expressive middleware for node.js using ES2017 async functions
   - 💡: `koa`
 
 - [gtanner/qrcode-terminal](https://github.com/gtanner/qrcode-terminal)
-  - ⭐: 1,353
+  - ⭐: 1,352
   - 📖: QRCodes in your terminal, cause thats hot.
 
 - [developit/jsxobj](https://github.com/developit/jsxobj)
@@ -4366,7 +4381,7 @@
   - 💡: `blood-magic` `json` `jsx`
 
 - [zhongyi-tong/git-recipes](https://github.com/zhongyi-tong/git-recipes)
-  - ⭐: 14,737
+  - ⭐: 14,733
   - 📖: 🥡 Git recipes in Chinese by Zhongyi Tong. 高质量的Git中文教程.
   - 💡: `git` `git-recipes` `tutorials`
 
@@ -4384,7 +4399,7 @@
   - 📖: 📙 React translation library with plain objects as dictionaries
 
 - [markedjs/marked](https://github.com/markedjs/marked)
-  - ⭐: 37,378
+  - ⭐: 37,388
   - 📖: A markdown parser and compiler. Built for speed.
   - 💡: `commonmark` `compiler` `gfm` `hacktoberfest` `markdown` `parser`
 
@@ -4394,56 +4409,56 @@
   - 💡: `android` `bottomsheet` `bottomsheetbehavior` `floatingactionbutton` `google-maps` `nestedscrollview` `react-native`
 
 - [ptomasroos/react-native-scrollable-tab-view](https://github.com/ptomasroos/react-native-scrollable-tab-view)
-  - ⭐: 6,939
+  - ⭐: 6,938
   - 📖: Tabbed navigation that you can swipe between, each tab can have  its own ScrollView and maintain its own scroll position between swipes. Pleasantly animated. Customizable tab bar
   - 💡: `animated` `react-native` `swipe` `tabs`
 
 - [reduxjs/redux-thunk](https://github.com/reduxjs/redux-thunk)
-  - ⭐: 17,644
+  - ⭐: 17,639
   - 📖: Thunk middleware for Redux
 
 - [primer/octicons](https://github.com/primer/octicons)
-  - ⭐: 8,803
+  - ⭐: 8,810
   - 📖: A scalable set of icons handcrafted with ❤️ by GitHub
   - 💡: `gem` `icons` `jekyll` `nodejs` `octicons` `octicons-helper` `primer` `rails` `svg`
 
 - [emotion-js/emotion](https://github.com/emotion-js/emotion)
-  - ⭐: 18,052
+  - ⭐: 18,068
   - 📖: 👩‍🎤 CSS-in-JS library designed for high performance style composition
   - 💡: `babel-plugin` `css` `css-in-js` `emotion` `react` `reactjs`
 
 - [lerna/lerna](https://github.com/lerna/lerna)
-  - ⭐: 36,025
+  - ⭐: 36,018
   - 📖: Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository.
   - 💡: `lerna` `monorepo` `npm` `package` `publishing`
 
 - [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms)
-  - ⭐: 196,769
+  - ⭐: 196,801
   - 📖: 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
   - 💡: `algorithm` `algorithms` `computer-science` `data-structures` `interview` `interview-preparation` `javascript` `javascript-algorithms`
 
 - [eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee](https://github.com/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee)
-  - ⭐: 10,536
+  - ⭐: 10,532
   - 📖: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
   - 💡: `e` `eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee`
 
 - [jpush/jpush-react-native](https://github.com/jpush/jpush-react-native)
-  - ⭐: 1,379
+  - ⭐: 1,380
   - 📖: JPush's officially supported React Native plugin (Android & iOS). 极光推送官方支持的 React Native 插件（Android & iOS）。
   - 💡: `android` `ios` `jpush` `react` `react-native`
 
 - [software-mansion/react-native-gesture-handler](https://github.com/software-mansion/react-native-gesture-handler)
-  - ⭐: 6,814
+  - ⭐: 6,820
   - 📖: Declarative API exposing platform native touch and gesture system to React Native.
   - 💡: `gesture` `javascript` `react-native`
 
 - [animate-css/animate.css](https://github.com/animate-css/animate.css)
-  - ⭐: 83,159
+  - ⭐: 83,176
   - 📖: 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing.
   - 💡: `animation` `css` `css-animations` `stylesheets`
 
 - [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby)
-  - ⭐: 55,903
+  - ⭐: 55,890
   - 📖: React-based framework with performance, scalability, and security built in.
   - 💡: `blog` `compiler` `gatsby` `graphql` `react` `static-site-generator` `web-app`
 
@@ -4453,36 +4468,36 @@
   - 💡: `css-animations` `css3` `css3-animations`
 
 - [nostalgic-css/NES.css](https://github.com/nostalgic-css/NES.css)
-  - ⭐: 21,877
+  - ⭐: 21,872
   - 📖: NES-style CSS Framework | ファミコン風CSSフレームワーク
   - 💡: `8bit` `css` `css-framework` `nes` `scss`
 
 - [alibaba/BizCharts](https://github.com/alibaba/BizCharts)
-  - ⭐: 6,180
+  - ⭐: 6,176
   - 📖: Powerful data visualization library based on G2 and React.
   - 💡: `chart` `data-visualization` `es6` `grammar` `html5-canvas` `react`
 
 - [nhn/tui.editor](https://github.com/nhn/tui.editor)
-  - ⭐: 17,973
+  - ⭐: 17,968
   - 📖: 🍞📝 Markdown WYSIWYG Editor. GFM Standard + Chart & UML Extensible.
   - 💡: `chart` `commonmark` `documentation` `editor` `frontend` `gfm` `html` `jquery` `jquery-plugin` `markdown` `uml` `wysiwyg`
 
 - [MicrosoftEdge/MSEdge](https://github.com/MicrosoftEdge/MSEdge)
-  - ⭐: 2,882
+  - ⭐: 2,881
   - 📖: Microsoft Edge
 
 - [microsoft/TypeScript](https://github.com/microsoft/TypeScript)
-  - ⭐: 112,137
+  - ⭐: 112,256
   - 📖: TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
   - 💡: `javascript` `language` `typechecker` `typescript`
 
 - [material-components/material-components-web](https://github.com/material-components/material-components-web)
-  - ⭐: 17,017
+  - ⭐: 17,013
   - 📖: Modular and customizable Material Design UI components for the web
   - 💡: `css` `javascript` `material-components` `material-design` `web`
 
 - [apache/echarts](https://github.com/apache/echarts)
-  - ⭐: 68,008
+  - ⭐: 68,081
   - 📖: Apache ECharts is a powerful, interactive charting and data visualization library for browser
   - 💡: `apache` `canvas` `charting-library` `charts` `data-visualization` `data-viz` `echarts` `svg` `visualization`
 
@@ -4491,26 +4506,26 @@
   - 📖: Echarts for react-native. The react-naitve chart.
 
 - [software-mansion/react-native-svg](https://github.com/software-mansion/react-native-svg)
-  - ⭐: 8,016
+  - ⭐: 8,022
   - 📖: SVG library for React Native, React Native Web, and plain React web projects.
 
 - [JesperLekland/react-native-svg-charts](https://github.com/JesperLekland/react-native-svg-charts)
-  - ⭐: 2,393
+  - ⭐: 2,391
   - 📖: 📈 One library to rule all charts for React Native 📊
   - 💡: `charts` `d3` `react-native` `react-native-charts` `react-native-d3` `react-native-svg` `svg`
 
 - [wuxudong/react-native-charts-wrapper](https://github.com/wuxudong/react-native-charts-wrapper)
-  - ⭐: 2,491
+  - ⭐: 2,490
   - 📖: a react native charts wrapper (support android & iOS)
   - 💡: `chart` `charts` `mpandroidchart` `react-native`
 
 - [spaceship-prompt/spaceship-prompt](https://github.com/spaceship-prompt/spaceship-prompt)
-  - ⭐: 20,620
+  - ⭐: 20,621
   - 📖: 🚀✨ Minimalistic, powerful and extremely customizable Zsh prompt
   - 💡: `oh-my-zsh` `prompt` `shell` `shell-prompt` `shell-theme` `spaceship` `terminal` `zsh` `zsh-theme` `zsh-users`
 
 - [shadowsocks/shadowsocks-android](https://github.com/shadowsocks/shadowsocks-android)
-  - ⭐: 36,899
+  - ⭐: 36,918
   - 📖: A shadowsocks client for Android
   - 💡: `android` `shadowsocks`
 
@@ -4520,11 +4535,11 @@
   - 💡: `css` `kotlin` `kotlin-js` `react` `react-router-dom` `styled-components`
 
 - [haoel/haoel.github.io](https://github.com/haoel/haoel.github.io)
-  - ⭐: 13,083
+  - ⭐: 13,081
   - 📖: 
 
 - [infinitered/reactotron](https://github.com/infinitered/reactotron)
-  - ⭐: 15,607
+  - ⭐: 15,605
   - 📖: A desktop app for inspecting your React JS and React Native projects. macOS, Linux, and Windows.
   - 💡: `debugging` `desktop` `react-native` `reactjs` `reactnative` `reactotron` `redux` `redux-saga`
 
@@ -4534,31 +4549,31 @@
   - 💡: `angular` `angular-components` `material` `material-design`
 
 - [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub)
-  - ⭐: 47,748
+  - ⭐: 47,854
   - 📖: 🧡 Everything is RSSible
   - 💡: `bilibili` `douban` `dribbble` `instagram` `lofter` `magpie-plugin` `pixiv` `rss` `rsshub` `spotify` `telegram` `tiktok` `twitter` `v2ex` `wechat` `weibo` `ximalaya` `youtube` `zhihu`
 
 - [microsoft/monaco-editor](https://github.com/microsoft/monaco-editor)
-  - ⭐: 47,081
+  - ⭐: 47,101
   - 📖: A browser based code editor
   - 💡: `browser` `editor` `monaco-editor` `typescript` `vscode`
 
 - [bvaughn/progress-estimator](https://github.com/bvaughn/progress-estimator)
-  - ⭐: 2,118
+  - ⭐: 2,116
   - 📖: Logs a progress bar and estimation for how long a Promise will take to complete
 
 - [mrdoob/three.js](https://github.com/mrdoob/three.js)
-  - ⭐: 121,989
+  - ⭐: 123,259
   - 📖: JavaScript 3D Library.
   - 💡: `3d` `augmented-reality` `canvas` `html5` `javascript` `svg` `virtual-reality` `webaudio` `webgl` `webgl2` `webgpu` `webxr`
 
 - [braydie/HowToBeAProgrammer](https://github.com/braydie/HowToBeAProgrammer)
-  - ⭐: 16,333
+  - ⭐: 16,332
   - 📖: A guide on how to be a Programmer - originally published by Robert L Read
   - 💡: `learning` `programming`
 
 - [moment/luxon](https://github.com/moment/luxon)
-  - ⭐: 16,462
+  - ⭐: 16,459
   - 📖: ⏱ A library for working with dates and times in JS
   - 💡: `dates` `datetime` `intl` `times` `timezones`
 
@@ -4581,12 +4596,12 @@
   - 💡: `asyncstorage` `localstorage` `react-native` `reactjs` `sync`
 
 - [imba/imba](https://github.com/imba/imba)
-  - ⭐: 6,516
+  - ⭐: 6,517
   - 📖: 🐤 The friendly full-stack language
   - 💡: `declarative` `dom` `framework` `frontend` `imba` `javascript` `programming-language` `ui`
 
 - [addyosmani/critical](https://github.com/addyosmani/critical)
-  - ⭐: 10,320
+  - ⭐: 10,323
   - 📖: Extract & Inline Critical-path CSS in HTML pages
   - 💡: `critical-css` `critical-path-css` `critical-path-styles` `css` `inline-css` `inline-styles`
 
@@ -4600,17 +4615,17 @@
   - 📖: 🎉 整理我平时关注的前端库。
 
 - [MVIG-SJTU/AlphaPose](https://github.com/MVIG-SJTU/AlphaPose)
-  - ⭐: 8,641
+  - ⭐: 8,642
   - 📖: Real-Time and Accurate Full-Body Multi-Person Pose Estimation&Tracking System
   - 💡: `accurate` `alpha-pose` `alphapose` `crowdpose` `full-body` `gpu` `human-computer-interaction` `human-joints` `human-pose-estimation` `human-pose-tracking` `human-tracking` `keypoints` `person-pose-estimation` `pose-estimation` `posetracking` `pytorch` `realtime` `skeleton` `tracking` `whole-body`
 
 - [fram-x/FluidTransitions](https://github.com/fram-x/FluidTransitions)
-  - ⭐: 2,908
+  - ⭐: 2,905
   - 📖: Fluid Transitions for React Navigation
   - 💡: `animation` `react-native` `react-navigation` `shared-element-transition` `transition`
 
 - [AhsanAyaz/ngx-device-detector](https://github.com/AhsanAyaz/ngx-device-detector)
-  - ⭐: 559
+  - ⭐: 558
   - 📖: An Angular v7+ library to detect the device, OS, and browser details. 
   - 💡: `angular` `device-detection` `device-detector` `ng5` `ngx-device-detector`
 
@@ -4620,17 +4635,17 @@
   - 💡: `react-native` `react-native-doc` `react-native-lesson` `react-native-resources` `react-native-study` `react-native-tutorial`
 
 - [handcraftsman/GeneticAlgorithmsWithPython](https://github.com/handcraftsman/GeneticAlgorithmsWithPython)
-  - ⭐: 1,260
+  - ⭐: 1,259
   - 📖: source code from the book Genetic Algorithms with Python by Clinton Sheppard
   - 💡: `genetic-algorithms` `python` `python3`
 
 - [DefinitelyTyped/DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped)
-  - ⭐: 51,534
+  - ⭐: 51,546
   - 📖: The repository for high quality TypeScript type definitions.
   - 💡: `definition` `dts` `hacktoberfest` `types` `typescript` `typescript-definitions` `typings`
 
 - [yasoob/intermediatePython](https://github.com/yasoob/intermediatePython)
-  - ⭐: 3,893
+  - ⭐: 3,895
   - 📖: 
 
 - [Raathigesh/retoggle](https://github.com/Raathigesh/retoggle)
@@ -4638,12 +4653,12 @@
   - 📖: 🎨 UI controls as React Hooks to control your component state from outside
 
 - [styled-components/styled-components](https://github.com/styled-components/styled-components)
-  - ⭐: 40,997
+  - ⭐: 41,006
   - 📖: Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API.
   - 💡: `css` `css-in-js` `react` `reactnative` `rsc` `styled-components`
 
 - [ai/easings.net](https://github.com/ai/easings.net)
-  - ⭐: 8,746
+  - ⭐: 8,747
   - 📖: Easing Functions Cheat Sheet
 
 - [NervJS/nerv](https://github.com/NervJS/nerv)
@@ -4656,21 +4671,21 @@
   - 📖: A library to help you design your react-native app for notched iPhones
 
 - [douglasjunior/react-native-keyboard-manager](https://github.com/douglasjunior/react-native-keyboard-manager)
-  - ⭐: 999
+  - ⭐: 1,000
   - 📖: (DEPRECATED) ⚛ Library to prevent issues of keyboard sliding up and cover inputs on React-Native iOS projects.
   - 💡: `hacktoberfest` `ios` `iqkeyboardmanager` `keyboard` `react-native`
 
 - [stephentian/33-js-concepts](https://github.com/stephentian/33-js-concepts)
-  - ⭐: 15,207
+  - ⭐: 15,199
   - 📖: :scroll: 每个 JavaScript 工程师都应懂的33个概念 @leonardomso
 
 - [nativefier/nativefier](https://github.com/nativefier/nativefier)
-  - ⭐: 35,161
+  - ⭐: 35,151
   - 📖: Make any web page a desktop application
   - 💡: `desktop-application` `electron` `linux` `macos` `nodejs` `windows`
 
 - [leonardomso/33-js-concepts](https://github.com/leonardomso/33-js-concepts)
-  - ⭐: 66,531
+  - ⭐: 66,519
   - 📖: 📜 33 JavaScript concepts every developer should know.
   - 💡: `angular` `concepts` `es6` `es6-javascript` `hacktoberfest` `javascript` `javascript-closures` `javascript-engines` `javascript-programming` `nodejs` `primitive-types` `programming` `react`
 
@@ -4680,76 +4695,76 @@
   - 💡: `bash` `javascript` `node` `nodejs` `shell` `shelljs` `unix`
 
 - [reduxjs/redux](https://github.com/reduxjs/redux)
-  - ⭐: 61,400
+  - ⭐: 61,415
   - 📖: A JS library for predictable global state management
   - 💡: `redux`
 
 - [gregberge/svgr](https://github.com/gregberge/svgr)
-  - ⭐: 11,061
+  - ⭐: 11,060
   - 📖: Transform SVGs into React components 🦁
   - 💡: `inline-svg` `loader` `react` `react-native` `react-svg` `react-svg-creator` `react-svg-loader` `svg` `svg-react` `svg-to-react` `svg2react` `svgo` `webpack` `webpack-loader`
 
 - [NervJS/taro](https://github.com/NervJS/taro)
-  - ⭐: 37,779
+  - ⭐: 37,783
   - 📖: 开放式跨端跨框架解决方案，支持使用 React/Vue 等框架来开发微信/京东/百度/支付宝/字节跳动/ QQ 小程序/H5/React Native 等应用。
   - 💡: `javascript` `jquery` `nerv` `nervjs` `react` `react-native` `reactjs` `taro` `typescript` `vue` `vue3` `wechat` `wechat-mini-program` `weixin` `wxapp`
 
 - [wangshub/Douyin-Bot](https://github.com/wangshub/Douyin-Bot)
-  - ⭐: 9,656
+  - ⭐: 9,654
   - 📖: 😍 Python 抖音机器人，论如何在抖音上找到漂亮小姐姐？ 
 
 - [sindresorhus/meow](https://github.com/sindresorhus/meow)
-  - ⭐: 3,723
+  - ⭐: 3,722
   - 📖: 🐈 CLI app helper
   - 💡: `cli` `command-line` `javascript` `kitten` `meow` `nodejs`
 
 - [flutter/flutter](https://github.com/flutter/flutter)
-  - ⭐: 181,757
+  - ⭐: 181,910
   - 📖: Flutter makes it easy and fast to build beautiful apps for mobile and beyond
   - 💡: `android` `app-framework` `cross-platform` `dart` `dart-platform` `desktop` `flutter` `flutter-package` `fuchsia` `ios` `linux-desktop` `macos` `material-design` `mobile` `mobile-development` `skia` `web` `web-framework` `windows`
 
 - [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code)
-  - ⭐: 129,807
+  - ⭐: 129,905
   - 📖: Coding articles to level up your development skills
   - 💡: `astro` `awesome-list` `css` `education` `es6-javascript` `git` `html` `javascript` `learn-to-code` `learning-resources` `nodejs` `programming` `snippets`
 
 - [DIYgod/APlayer](https://github.com/DIYgod/APlayer)
-  - ⭐: 7,696
+  - ⭐: 7,698
   - 📖: :lollipop: Wow, such a beautiful HTML5 music player
   - 💡: `aplayer` `html` `html5` `music` `player`
 
 - [jhen0409/react-native-debugger](https://github.com/jhen0409/react-native-debugger)
-  - ⭐: 10,425
+  - ⭐: 10,426
   - 📖: The standalone app based on official debugger of React Native, and includes React Inspector / Redux DevTools
   - 💡: `debugger` `electron` `react-devtools` `react-native` `redux-devtools-extension`
 
 - [react-navigation/react-navigation](https://github.com/react-navigation/react-navigation)
-  - ⭐: 24,545
+  - ⭐: 24,549
   - 📖: Routing and navigation for React Native and Web apps
   - 💡: `navigation` `react` `react-native` `react-navigation`
 
 - [mobxjs/mobx-state-tree](https://github.com/mobxjs/mobx-state-tree)
-  - ⭐: 7,049
+  - ⭐: 7,048
   - 📖: Full-featured reactive state management without the boilerplate
   - 💡: `hacktoberfest` `mobx` `mobx-state-tree` `mst` `observable` `redux` `snapshot` `state-management` `state-tree`
 
 - [wix/Detox](https://github.com/wix/Detox)
-  - ⭐: 12,066
+  - ⭐: 12,067
   - 📖: Gray box end-to-end testing and automation framework for mobile apps
   - 💡: `android` `automation` `e2e-tests` `hacktoberfest` `hacktoberfest2024` `ios` `javascript` `react-native` `test-automation` `testing` `testing-tools`
 
 - [jestjs/jest](https://github.com/jestjs/jest)
-  - ⭐: 45,467
+  - ⭐: 45,473
   - 📖: Delightful JavaScript Testing.
   - 💡: `easy` `expectation` `facebook` `immersive` `javascript` `painless` `painless-javascript-testing` `snapshot` `testing`
 
 - [react/react-native](https://github.com/react/react-native)
-  - ⭐: 127,195
+  - ⭐: 127,261
   - 📖: A framework for building native applications using React
   - 💡: `android` `app-framework` `cross-platform` `ios` `mobile` `mobile-development` `react` `react-native`
 
 - [reactnativecn/react-native-guide](https://github.com/reactnativecn/react-native-guide)
-  - ⭐: 17,801
+  - ⭐: 17,797
   - 📖: React Native指南汇集了各类react-native学习资源、开源App和组件
 
 - [Tunnelblick/Tunnelblick](https://github.com/Tunnelblick/Tunnelblick)
@@ -4757,44 +4772,44 @@
   - 📖: The official Tunnelblick website is at https://tunnelblick.net; the official Tunnelblick GitHub repository is at https://github.com/Tunnelblick
 
 - [tc39/proposals](https://github.com/tc39/proposals)
-  - ⭐: 19,208
+  - ⭐: 19,206
   - 📖: Tracking ECMAScript Proposals
   - 💡: `committee` `ecmascript` `javascript` `language` `language-design` `proposal` `spec` `specification`
 
 - [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games)
-  - ⭐: 10,388
+  - ⭐: 10,393
   - 📖: 🎮 Chinese DOS games collections.
   - 💡: `dos` `game`
 
 - [facebookarchive/draft-js](https://github.com/facebookarchive/draft-js)
-  - ⭐: 22,527
+  - ⭐: 22,524
   - 📖: A React framework for building text editors.
 
 - [frank-lam/fullstack-tutorial](https://github.com/frank-lam/fullstack-tutorial)
-  - ⭐: 11,689
+  - ⭐: 11,682
   - 📖: 🚀 fullstack tutorial 2022，后台技术栈/架构师之路/全栈开发社区，春招/秋招/校招/面试
   - 💡: `computer-science` `fullstack-developer` `interview` `java` `java-interview` `skill-tree`
 
 - [ruanyf/weekly](https://github.com/ruanyf/weekly)
-  - ⭐: 110,836
+  - ⭐: 111,660
   - 📖: 科技爱好者周刊，每周五发布
 
 - [shengxinjing/programmer-job-blacklist](https://github.com/shengxinjing/programmer-job-blacklist)
-  - ⭐: 28,369
+  - ⭐: 28,367
   - 📖: :see_no_evil:程序员找工作黑名单，换工作和当技术合伙人需谨慎啊 更新有赞
 
 - [Homebrew/brew](https://github.com/Homebrew/brew)
-  - ⭐: 50,644
+  - ⭐: 50,662
   - 📖: 🍺 The Package Manager for Everywhere
   - 💡: `brew` `homebrew` `macos` `package-manager` `ruby`
 
 - [viatsko/awesome-vscode](https://github.com/viatsko/awesome-vscode)
-  - ⭐: 29,317
+  - ⭐: 29,325
   - 📖: 🎨 A curated list of delightful VS Code packages and resources.
   - 💡: `awesome` `awesome-list` `list` `visual-studio` `visual-studio-code` `visual-studio-code-extension` `visual-studio-code-theme` `visualstudio` `vscode` `vscode-extension` `vscode-theme`
 
 - [lorien/awesome-web-scraping](https://github.com/lorien/awesome-web-scraping)
-  - ⭐: 8,292
+  - ⭐: 8,309
   - 📖: List of libraries, tools and APIs for web scraping and data processing.
   - 💡: `awesome` `awesome-list` `crawler` `crawling` `crawling-framework` `crawling-python` `crawling-tool` `scraping` `scraping-framework` `scraping-python` `scraping-tool` `spider` `web-scraping` `webscraping`
 
@@ -4804,11 +4819,11 @@
   - 💡: `async` `async-functions` `optimistic-updates` `promises` `redux`
 
 - [camsong/You-Dont-Need-jQuery](https://github.com/camsong/You-Dont-Need-jQuery)
-  - ⭐: 20,115
+  - ⭐: 20,111
   - 📖: Examples of how to do query, style, dom, ajax, event etc like jQuery with plain javascript.
 
 - [casesandberg/react-color](https://github.com/casesandberg/react-color)
-  - ⭐: 12,331
+  - ⭐: 12,329
   - 📖: :art: Color Pickers from Sketch, Photoshop, Chrome, Github, Twitter & more
   - 💡: `chrome` `color-picker` `inline-styles` `photoshop` `react` `react-component` `sketch`
 
@@ -4826,7 +4841,7 @@
   - 📖: An easy to use color manipulation plugin for jQuery
 
 - [xenv/gushici](https://github.com/xenv/gushici)
-  - ⭐: 1,388
+  - ⭐: 1,389
   - 📖: 一言·古诗词 API (Hitokoto API)，随机返回一条古诗词名句。采用  Vert.x + Redis 全异步开发，毫秒级稳定响应。
   - 💡: `api` `hitokoto` `vertx`
 
@@ -4846,12 +4861,12 @@
   - 💡: `framework` `icejs` `microfrontends` `mpa` `nodejs` `react` `react-router` `serverless` `spa` `ssr` `typescript` `vite` `webpack`
 
 - [react/react](https://github.com/react/react)
-  - ⭐: 251,545
+  - ⭐: 251,684
   - 📖: The library for web and native user interfaces.
   - 💡: `declarative` `frontend` `javascript` `library` `react` `ui`
 
 - [angular-schule/angular-cli-ghpages](https://github.com/angular-schule/angular-cli-ghpages)
-  - ⭐: 980
+  - ⭐: 981
   - 📖: 🚀 Deploy your 🅰️Angular app to GitHub pages, Cloudflare Pages or any other Git repo directly from the Angular CLI! Available on NPM.
   - 💡: `angular` `angular-cli` `angular-cli-ghpages` `circle-ci` `cloudflare-pages` `gh-pages` `github-actions` `github-pages` `ng-deploy` `travis-ci`
 
@@ -4860,16 +4875,16 @@
   - 📖: F(unctional) util(ities). Resistance is futile.
 
 - [Tencent/wepy](https://github.com/Tencent/wepy)
-  - ⭐: 22,485
+  - ⭐: 22,481
   - 📖: 小程序组件化开发框架 - 已归档
   - 💡: `weapp` `wepy`
 
 - [jezen/is-thirteen](https://github.com/jezen/is-thirteen)
-  - ⭐: 6,179
+  - ⭐: 6,178
   - 📖: Check if a number is equal to 13.
 
 - [airbnb/javascript](https://github.com/airbnb/javascript)
-  - ⭐: 148,010
+  - ⭐: 148,028
   - 📖: JavaScript Style Guide
   - 💡: `arrow-functions` `es2015` `es2016` `es2017` `es2018` `es6` `eslint` `javascript` `linting` `naming-conventions` `style-guide` `style-linter` `styleguide` `tc39`
 
@@ -4883,26 +4898,26 @@
   - 💡: `jsonp` `jsonp-request` `polyfill`
 
 - [ajv-validator/ajv](https://github.com/ajv-validator/ajv)
-  - ⭐: 14,907
+  - ⭐: 14,916
   - 📖: The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2020-12 and JSON Type Definition (RFC8927)
   - 💡: `ajv` `json-schema` `validator`
 
 - [rmosolgo/graphql-ruby](https://github.com/rmosolgo/graphql-ruby)
-  - ⭐: 5,439
+  - ⭐: 5,441
   - 📖: Ruby implementation of GraphQL 
   - 💡: `graphql` `graphql-ruby` `hacktoberfest` `rails` `relay` `ruby`
 
 - [nuysoft/Mock](https://github.com/nuysoft/Mock)
-  - ⭐: 19,535
+  - ⭐: 19,538
   - 📖: A simulation data generator
 
 - [bvaughn/react-virtualized](https://github.com/bvaughn/react-virtualized)
-  - ⭐: 27,075
+  - ⭐: 27,076
   - 📖: React components for efficiently rendering large lists and tabular data
   - 💡: `grid` `list` `listview` `performance` `react` `react-components` `tabular-data` `virtualization` `windowing`
 
 - [capistrano/capistrano](https://github.com/capistrano/capistrano)
-  - ⭐: 13,007
+  - ⭐: 13,012
   - 📖: A deployment automation tool built on Ruby, Rake, and SSH.
   - 💡: `capistrano` `deployment` `ruby` `ssh`
 
@@ -4911,12 +4926,12 @@
   - 📖: Runtime type checking for React props and similar objects
 
 - [microsoft/vscode](https://github.com/microsoft/vscode)
-  - ⭐: 194,618
+  - ⭐: 194,840
   - 📖: Visual Studio Code
   - 💡: `editor` `electron` `microsoft` `typescript` `visual-studio-code`
 
 - [iawia002/lux](https://github.com/iawia002/lux)
-  - ⭐: 31,893
+  - ⭐: 31,929
   - 📖: 👾 Fast and simple video download library and CLI tool written in Go
   - 💡: `bilibili` `crawler` `download` `downloader` `go` `golang` `iqiyi` `qq` `scraper` `tumblr` `video` `youku` `youtube`
 
@@ -4925,16 +4940,16 @@
   - 📖: 
 
 - [sorrycc/blog](https://github.com/sorrycc/blog)
-  - ⭐: 4,442
+  - ⭐: 4,441
   - 📖: 💡
 
 - [umijs/umi](https://github.com/umijs/umi)
-  - ⭐: 16,057
+  - ⭐: 16,063
   - 📖: A framework in react community ✨
   - 💡: `react` `react-framework` `umi` `umijs`
 
 - [nightwatchjs/nightwatch](https://github.com/nightwatchjs/nightwatch)
-  - ⭐: 11,955
+  - ⭐: 11,952
   - 📖: Integrated end-to-end testing framework written in Node.js and using W3C Webdriver API. Developed at @browserstack
   - 💡: `automated-testing` `chromedriver` `end-to-end-testing` `hacktoberfest` `javascript` `nightwatch` `nightwatchjs` `nodejs` `selenium` `selenium-server` `selenium-webdriver` `testing` `w3c-webdriver` `webdriver`
 
@@ -4958,7 +4973,7 @@
   - 💡: `rubocop` `ruby` `style-guide`
 
 - [dvajs/dva](https://github.com/dvajs/dva)
-  - ⭐: 16,118
+  - ⭐: 16,117
   - 📖: 🌱 React and redux based, lightweight and elm-style framework. (Inspired by elm and choo)
   - 💡: `dva` `elm` `framework` `redux` `redux-saga`
 
@@ -4968,30 +4983,30 @@
   - 💡: `angular` `angular-components` `angular-directives` `angular-ui-components` `ant` `ant-design` `antd` `enterprise` `frontend` `ivy` `ng-zorro` `ngx` `typescript` `ui-components`
 
 - [js-cookie/js-cookie](https://github.com/js-cookie/js-cookie)
-  - ⭐: 22,551
+  - ⭐: 22,550
   - 📖: A simple, lightweight JavaScript API for handling cookies, client-side.
   - 💡: `cookie` `javascript`
 
 - [jashkenas/underscore](https://github.com/jashkenas/underscore)
-  - ⭐: 27,268
+  - ⭐: 27,265
   - 📖: JavaScript's utility _ belt
 
 - [moment/moment](https://github.com/moment/moment)
-  - ⭐: 47,842
+  - ⭐: 47,839
   - 📖: Parse, validate, manipulate, and display dates in javascript.
 
 - [ReactiveX/rxjs](https://github.com/ReactiveX/rxjs)
-  - ⭐: 31,746
+  - ⭐: 31,758
   - 📖: A reactive programming library for JavaScript
   - 💡: `javascript` `rxjs`
 
 - [cytoscape/cytoscape.js](https://github.com/cytoscape/cytoscape.js)
-  - ⭐: 11,343
+  - ⭐: 11,350
   - 📖: Graph theory (network) library for visualisation and analysis
   - 💡: `analysis` `cytoscapejs` `graph-theory` `javascript` `network` `visualisation` `visualization`
 
 - [redux-saga/redux-saga](https://github.com/redux-saga/redux-saga)
-  - ⭐: 22,393
+  - ⭐: 22,390
   - 📖: An alternative side effect model for Redux apps
   - 💡: `effects` `middleware` `redux` `redux-saga` `sagas`
 
@@ -5005,39 +5020,39 @@
   - 💡: `editor` `vim` `wasm` `webassembly`
 
 - [phobal/ivideo](https://github.com/phobal/ivideo)
-  - ⭐: 11,807
+  - ⭐: 11,805
   - 📖: 一个可以观看国内主流视频平台所有视频的客户端（Mac、Windows、Linux） A client that can watch video of domestic(China) mainstream video platform
 
 - [w3c/css-houdini-drafts](https://github.com/w3c/css-houdini-drafts)
-  - ⭐: 1,884
+  - ⭐: 1,886
   - 📖: 
 
 - [shadowsocks/shadowsocks](https://github.com/shadowsocks/shadowsocks)
-  - ⭐: 33,476
+  - ⭐: 33,468
   - 📖: 
 
 - [you-dont-need/You-Dont-Need-Lodash-Underscore](https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore)
-  - ⭐: 19,089
+  - ⭐: 19,087
   - 📖: List of JavaScript methods which you can use natively + ESLint Plugin
   - 💡: `alternatives` `eslint-plugin` `findindex` `hacktoberfest` `isnan` `javascript` `javascript-methods` `lastindexof` `lodash` `native` `reduceright` `underscore` `utilities`
 
 - [lodash/lodash](https://github.com/lodash/lodash)
-  - ⭐: 61,387
+  - ⭐: 61,557
   - 📖: A modern JavaScript utility library delivering modularity, performance, & extras.
   - 💡: `javascript` `lodash` `modules` `utilities`
 
 - [rbenv/rbenv](https://github.com/rbenv/rbenv)
-  - ⭐: 16,757
+  - ⭐: 16,759
   - 📖: Manage your app's Ruby environment
   - 💡: `bash` `ruby` `ruby-installation` `ruby-versions` `shell`
 
 - [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)
-  - ⭐: 191,470
+  - ⭐: 191,790
   - 📖: 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.
   - 💡: `cli` `cli-app` `oh-my-zsh` `oh-my-zsh-plugin` `oh-my-zsh-theme` `ohmyzsh` `plugin-framework` `plugins` `productivity` `shell` `terminal` `theme` `themes` `zsh` `zsh-configuration`
 
 - [rails/webpacker](https://github.com/rails/webpacker)
-  - ⭐: 5,263
+  - ⭐: 5,264
   - 📖: Use Webpack to manage app-like JavaScript modules in Rails
   - 💡: `frontend` `hacktoberfest` `javascript` `rails` `webpack` `yarn`
 
@@ -5047,25 +5062,25 @@
   - 💡: `datepicker` `javascript` `jquery-datepicker-plugin` `jquery-plugin`
 
 - [slim-template/slim-rails](https://github.com/slim-template/slim-rails)
-  - ⭐: 717
+  - ⭐: 716
   - 📖: Slim templates generator for Rails
 
 - [rails/rails](https://github.com/rails/rails)
-  - ⭐: 59,148
+  - ⭐: 59,299
   - 📖: Ruby on Rails
   - 💡: `activejob` `activerecord` `framework` `html` `mvc` `rails` `ruby`
 
 - [slim-template/slim](https://github.com/slim-template/slim)
-  - ⭐: 5,374
+  - ⭐: 5,373
   - 📖: Slim is a template language whose goal is to reduce the syntax to the essential parts without becoming cryptic.
   - 💡: `ruby` `slim` `template-engines`
 
 - [codemirror/codemirror5](https://github.com/codemirror/codemirror5)
-  - ⭐: 27,166
+  - ⭐: 27,160
   - 📖: In-browser code editor (version 5, legacy)
 
 - [Dogfalo/materialize](https://github.com/Dogfalo/materialize)
-  - ⭐: 38,748
+  - ⭐: 38,746
   - 📖: Materialize, a CSS Framework based on Material Design
   - 💡: `css` `css-framework` `design` `framework` `javascript` `material` `material-design`
 
@@ -5080,7 +5095,7 @@
   - 💡: `chromium` `converter` `html` `pdf-document` `pug` `scss`
 
 - [github/gemoji](https://github.com/github/gemoji)
-  - ⭐: 4,536
+  - ⭐: 4,537
   - 📖: Emoji images and names.
   - 💡: `emoji` `ruby` `rubygem` `unicode`
 
@@ -5090,34 +5105,34 @@
   - 💡: `browser` `javascript` `qr` `qrcode` `qrcode-generator`
 
 - [standard/standard](https://github.com/standard/standard)
-  - ⭐: 29,433
+  - ⭐: 29,432
   - 📖: 🌟 JavaScript Style Guide, with linter & automatic code fixer
   - 💡: `development` `ecmascript` `es6` `eslint` `javascript` `linter` `nodejs` `standard` `static-code-analysis` `style-guide`
 
 - [xgrommx/awesome-redux](https://github.com/xgrommx/awesome-redux)
-  - ⭐: 12,309
+  - ⭐: 12,307
   - 📖: Awesome list of Redux examples and middlewares
   - 💡: `awesome` `awesome-list` `redux` `redux-documentation`
 
 - [ruanyf/react-demos](https://github.com/ruanyf/react-demos)
-  - ⭐: 16,410
+  - ⭐: 16,405
   - 📖: a collection of simple demos of React.js
 
 - [Soundnode/soundnode-app](https://github.com/Soundnode/soundnode-app)
-  - ⭐: 5,288
+  - ⭐: 5,290
   - 📖: Soundnode App is the Soundcloud for desktop. Built with Electron, Angular.js and Soundcloud API.
   - 💡: `angular` `desktop-app` `electron` `javascript` `music-player` `nodejs` `soundcloud`
 
 - [madrobby/zepto](https://github.com/madrobby/zepto)
-  - ⭐: 15,044
+  - ⭐: 15,037
   - 📖: Zepto.js is a minimalist JavaScript library for modern browsers, with a jQuery-compatible API
 
 - [lukehoban/es6features](https://github.com/lukehoban/es6features)
-  - ⭐: 28,966
+  - ⭐: 28,961
   - 📖: Overview of ECMAScript 6 features
 
 - [rime/squirrel](https://github.com/rime/squirrel)
-  - ⭐: 6,618
+  - ⭐: 6,633
   - 📖: 【鼠鬚管】Rime for macOS
 
 - [oklai/koala](https://github.com/oklai/koala)
@@ -5125,10 +5140,10 @@
   - 📖: Koala is a GUI application for less, sass and coffeescript compilation, to help web developers to the development more efficient.
 
 - [Foveluy/Dragact](https://github.com/Foveluy/Dragact)
-  - ⭐: 757
+  - ⭐: 758
   - 📖: a dragger layout system with React style . 
   - 💡: `drag-and-drop` `drag-drop` `draggable` `grid` `grid-layout` `grid-system` `react` `reactjs` `sortable` `sortable-lists`
 
 - [jquery/jquery-color](https://github.com/jquery/jquery-color)
-  - ⭐: 1,636
+  - ⭐: 1,635
   - 📖: jQuery plugin for color manipulation and animation support.
